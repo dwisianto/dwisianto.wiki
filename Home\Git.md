@@ -37,7 +37,7 @@ Host git-codecommit.*.amazonaws.com
 | a| b| c| d|
 |-|-|-|-|
 | | | | |
-| | | | |
-| | | | |
+| | | local | git branch -a|
+| | | local | git branch ---delete myBranch |
 | | | | |
 | | | | |
