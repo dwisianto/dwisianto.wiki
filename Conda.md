@@ -1,0 +1,8 @@
+
+## 
+
+```
+- conda create --name ie22g python==3.9
+- conda install -y -c conda-forge pydantic
+- conda env export --from-history > environment.yml
+```
