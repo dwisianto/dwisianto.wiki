@@ -3,7 +3,9 @@
 
 ## GitHub Configuration
 
-- to list current configuration
+
+- ssh-keygen -C "username@email.com"
+- to list the current configuration
   - git config --list
 - git clone a project 
   - git clone git@github.com.do:dwisianto/dwisianto.git
