@@ -42,6 +42,13 @@ Host git-codecommit.*.amazonaws.com
 | | | | |
 | | | | |
 
+### Naming Convention
+
+
+https://codingsight.com/git-branching-naming-convention-best-practices/
+<author>_<branch-type>_<branch-name>
+
+
 ### Branch New
 
 $ git checkout -b iss53
