@@ -1,2 +1,2 @@
 - home
-  - [home-git]
+  - [home-git](home\git)
