@@ -33,4 +33,4 @@ Host git-codecommit.*.amazonaws.com
 ## Clone Directory
 
 - git clone 
-  - git clone git@github.com:dwisianto/dwisianto.git
+  - git clone git@github.com.do:dwisianto/dwisianto.git
