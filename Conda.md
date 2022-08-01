@@ -1,4 +1,12 @@
 
+
+## Routine
+
+```
+conda info
+conda clean --all
+```
+
 ## 
 
 ```
