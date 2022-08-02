@@ -1,3 +1,3 @@
 - [home](home)
-  - [home-git](home\git)
+  - [home-git](git)
 - [Conda](conda)
