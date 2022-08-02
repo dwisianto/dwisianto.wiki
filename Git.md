@@ -89,6 +89,7 @@ It’s like you’re pushing—sending—the order to delete the branch to the r
 ```
 git status
 git fetch --all --tag
-git tag -a
-git checkout tag
+git tag -l
+git checkout <myTag>
+git switch -c <myTagmyBranch>
 ```
