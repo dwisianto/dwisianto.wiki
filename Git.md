@@ -1,5 +1,8 @@
 # Git
 
+- [branch](#branch)
+- [tag](#tag)
+
 
 ## GitHub Configuration
 
@@ -81,4 +84,11 @@ git push --delete <remote name> <branch name>
 
 It’s like you’re pushing—sending—the order to delete the branch to the remote repository.
 
+## Tag
 
+```
+git status
+git fetch --all --tag
+git tag -a
+git checkout tag
+```
