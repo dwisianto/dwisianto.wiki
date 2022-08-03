@@ -14,5 +14,13 @@ conda clean --all
 - conda install -y -c conda-forge pydantic
 - conda env export --from-history > environment.yml
 - conda env create --name envname --file=environments.yml
+```
 
+# Env
+
+#### lstudio2
+
+```
+- conda install -y -c conda-forge pydantic 
+- pip install datamodel-code-generator
 ```
