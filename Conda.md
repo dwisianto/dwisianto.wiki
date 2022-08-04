@@ -5,6 +5,7 @@
 ```
 conda info
 conda clean --all
+conda search -f <myPackage>
 ```
 
 ## 
