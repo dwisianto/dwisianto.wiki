@@ -11,6 +11,8 @@
   - label-studio init mine
   - label-studio start mine
 - label-studio --data-dir studio-directory
+  - export L_S_PASS=my-pass
+  - label-studio --data-dir my-dir --username my_name --password $L_S_PASS
 - label-studio -db
 - label-studio -p PORT
 - label-studio -h
