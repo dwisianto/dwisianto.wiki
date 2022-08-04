@@ -10,6 +10,9 @@
 - projects
   - label-studio init mine
   - label-studio start mine
-
+- label-studio --data-dir studio-directory
+- label-studio -db
+- label-studio -p PORT
+- label-studio -h
 
 # DOCCANOlab
