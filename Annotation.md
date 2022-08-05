@@ -68,3 +68,9 @@ act() {
 act $*
 
 ```
+
+
+#### Spacy NER
+
+- https://labelstud.io/blog/Evaluating-Named-Entity-Recognition-parsers-with-spaCy-and-Label-Studio.html
+- 
