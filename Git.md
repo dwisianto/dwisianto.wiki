@@ -84,6 +84,11 @@ git push --delete <remote name> <branch name>
 
 It’s like you’re pushing—sending—the order to delete the branch to the remote repository.
 
+
+## Branch 
+
+- https://linuxize.com/post/how-to-rename-local-and-remote-git-branch/
+
 ## Tag
 
 ```
