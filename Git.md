@@ -88,6 +88,7 @@ It’s like you’re pushing—sending—the order to delete the branch to the r
 ## Branch Rename
 
 - https://linuxize.com/post/how-to-rename-local-and-remote-git-branch/
+- [remote repository](https://linuxize.com/post/how-to-add-git-remotes/)
 
 ```
 # Start by switching to the local branch which you want to rename:
@@ -97,7 +98,8 @@ git checkout <old_name>
 git branch -m <new_name>
 
 # At this point, you have renamed the local branch.
-# If you’ve already pushed the <old_name> branch to the [remote repository](https://linuxize.com/post/how-to-add-git-remotes/) , perform the next steps to rename the remote branch.
+# If you’ve already pushed the <old_name> branch to the [remote repository](https://linuxize.com/post/how-to-add-git-remotes/) , 
+perform the next steps to rename the remote branch.
 
 # Push the <new_name> local branch and reset the upstream branch:
 git push origin -u <new_name>
