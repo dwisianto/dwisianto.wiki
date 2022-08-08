@@ -65,6 +65,9 @@ act $*
 
 - https://labelstud.io/blog/Evaluating-Named-Entity-Recognition-parsers-with-spaCy-and-Label-Studio.html
 - https://labelstud.io/guide/manage_data.html
+- Anaconda
+  - conda install -c conda-forge spacy-model-en_core_web_sm
+  - conda install -c conda-forge spacy
 - Dataset
   - https://data.world/cjewell/this-american-life-transcripts
   - Download the [This American Life dataset from data.world](https://data.world/cjewell/this-american-life-transcripts). It contains transcripts of every episode since November 1995. You need a data.world account to download the dataset.
