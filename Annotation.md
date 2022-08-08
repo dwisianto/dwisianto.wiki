@@ -63,10 +63,12 @@ act $*
 
 #### Spacy NER
 
+- https://labelstud.io/blog/Evaluating-Named-Entity-Recognition-parsers-with-spaCy-and-Label-Studio.html
+- https://labelstud.io/guide/manage_data.html
 - Dataset
-- https://data.world/cjewell/this-american-life-transcripts
-- Download the [This American Life dataset from data.world](https://data.world/cjewell/this-american-life-transcripts). It contains transcripts of every episode since November 1995. You need a data.world account to download the dataset.
-- The text corpus is available in two files in CSV format. Download the lines_clean.csv version of the file, ordered by line of text. This file is formatted in a way that is easier to analyze the raw text of the podcast transcripts.
+  - https://data.world/cjewell/this-american-life-transcripts
+  - Download the [This American Life dataset from data.world](https://data.world/cjewell/this-american-life-transcripts). It contains transcripts of every episode since November 1995. You need a data.world account to download the dataset.
+  - The text corpus is available in two files in CSV format. Download the lines_clean.csv version of the file, ordered by line of text. This file is formatted in a way that is easier to analyze the raw text of the podcast transcripts.
 
 ```
 import spacy
@@ -142,5 +144,27 @@ with open('named_entities.txt', mode='w') as f:
 
 #### ToDo
 
-- https://labelstud.io/blog/Evaluating-Named-Entity-Recognition-parsers-with-spaCy-and-Label-Studio.html
-- https://labelstud.io/guide/manage_data.html
+
+
+
+
+```
+import json
+from collections import defaultdict
+
+tasks = json.load(open('annotations.json'))
+model_hits = defaultdict(int)
+
+for task in tasks:
+    annotation_result = task['annotations'][0]['result']
+    for r in annotation_result:
+        r.pop('id')
+    for prediction in task['predictions']:
+        model_hits[prediction['model_version']] += int(prediction['result'] == annotation_result)
+
+num_task = len(tasks)
+for model_name, num_hits in model_hits.items():
+    acc = num_hits / num_task
+    print(f'Accuracy for {model_name}: {acc:.2f}%')
+```
+
