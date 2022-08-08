@@ -1,6 +1,10 @@
 Welcome to the dwisianto wiki!
 
-
+- spacy
+```
+conda install -c conda-forge spacy
+conda install -c conda-forge spacy-model-en_core_web_sm
+```
 - http://www.javanibble.com
 - slack
 
