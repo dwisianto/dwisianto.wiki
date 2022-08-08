@@ -1,7 +1,9 @@
 
 # Label Studio
 
-- conda create --name myEnv --clone base
+- conda create -y --name myEnv --clone base
+  - conda create --name ls22Py38
+  - conda create --name ls22py38 python==3.8
 - ls ~/.local/share/label-studio/
   - sqlite3 label_studio.sqlite3
 - Disable Signup Page
@@ -16,20 +18,9 @@
 - label-studio -db
 - label-studio -p PORT
 - label-studio -h
-
 ```
-# conda create --name ls22Py38
-#
-# conda create --name ls22py38 python==3.8
-#
 
-
-
-#
-# label-studio init mine
-# label-studio start mine
-
-ANA_ENV=/mlstorage/service/ana/envs/ls22
+ANA_ENV=$(which label-studio)
 LS_BIN=${ANA_ENV}/bin/label-studio
 LS_HOST=localhost
 LS_PORT=8090
