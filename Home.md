@@ -1,5 +1,6 @@
 Welcome to the dwisianto wiki!
 
+- regex
 - spacy
 ```
 conda install -c conda-forge spacy
