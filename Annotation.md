@@ -1,6 +1,8 @@
 
 # Label Studio
 
+- datasaur.ai
+  - label-studio vs datasaur.ai
 - conda create -y --name myEnv --clone base
   - conda create --name ls22Py38
   - conda create --name ls22py38 python==3.8
