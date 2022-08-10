@@ -19,9 +19,7 @@ The variety of topics, presentation modalities, and stakeholders will allow the 
 
 
 
-# neuro-symbolic AI
-
-https://ibm.github.io/neuro-symbolic-ai/events/ns-summerschool2022/
+# [neuro-symbolic AI](https://ibm.github.io/neuro-symbolic-ai/events/ns-summerschool2022/)
 
 A new era of AI is rapidly emerging: neuro-symbolic AI combines knowledge-driven, symbolic AI with more traditional data-driven machine learning approaches. IBM is a leader in the research and development of neuro-symbolic AI technologies and we invite graduate students, AI practitioners, and anyone interested in this emerging field to participate in the 2022 IBM Neuro-Symbolic AI Summer School, to take place online on August 8-9 of this year.
 
@@ -34,23 +32,31 @@ Learning with less and zero-shot learning; the system needs to be able to reason
 Generalization of the solutions to unseen tasks and unforeseen data distributions.
 IBM has demonstrated that natural language processing via the neuro-symbolic approach can achieve quantitatively and qualitatively state-of-the-art results, including handling more complex examples than is possible with today’s AI.
 
-The summer school will include talks from over 25 IBMers in various areas of theory and the application of neuro-symbolic AI. We will also have a distinguished external speaker to share an overview of neuro-symbolic AI and its history. The agenda is a balance of educational content on neuro-symbolic AI and a discussion of recent results.
+The summer school will include talks from over 25 IBMers in various areas of theory and the application of neuro-symbolic AI. 
+We will also have a distinguished external speaker to share an overview of neuro-symbolic AI and its history. 
+The agenda is a balance of educational content on neuro-symbolic AI and a discussion of recent results.
 
-This is a virtual event and the registration for the event is free. The registered participants will get access to the recording of all sessions after the event.
+This is a virtual event and the registration for the event is free. 
+The registered participants will get access to the recording of all sessions after the event.
 
 ##
 
+Opening 20 minutes
+Welcome (Alexander Gray - IBM)
+Motivation and Objective (Francesca Rossi - IBM)
+Summer School Overview (Jon Lenchner - IBM)
+Neuro-Symbolic AI Essentials Badge (Asim Munawar - IBM)
+Neurosymbolic AI: The Third Wave (Artur d'Avila Garcez - City University of London) 1 hour
+IBM’s Perspective (Alexander Gray - IBM) 40 minutes
 
-###
-
-Session 1: Machine Learning
-08:30 - 10:30ET
+### Session 1: Machine Learning (08:30 - 10:30ET)
 
 
 Tutorial: What can Transformers do? (Mark Wegman - IBM, Hans Florian - IBM) 1 hour 30 minutes
 Computational power of transformers
 What limits their power and what means there are around those limits?
 Theoretical power of a transformer and the relation to their behavior in practice
+
 IBM Research
 Inductive Logic Programming with LNN (Prithviraj Sen - IBM, Sanjeeb Dash - IBM) 20 minutes
 Intro to Inductive Logic Programming (ILP)
