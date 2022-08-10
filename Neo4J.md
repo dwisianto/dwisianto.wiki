@@ -32,3 +32,7 @@ $NEO/bin/neo4j-admin set-initial-password abcde
 # To disable authentication, uncomment this line
 dbms.security.auth_enabled=false
 ```
+1. Start the server
+```
+bin/neo4j console 1> n.log 2> n.err
+```
