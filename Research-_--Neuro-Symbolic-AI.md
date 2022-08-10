@@ -86,10 +86,10 @@ The registered participants will get access to the recording of all sessions aft
 
 ### Session 4: Theory of Reasoning (16:00 - 18:00ET)
 
-
 Tutorial: Theory of Reasoning
+
 Foundations of Reasoning with Classical Logic (Marco Carmosino - IBM) 30 minutes
-- Desiderata: what is a logic, and what makes a logic "good"?
+- Desiderata: what is logic, and what makes logic "good"?
 - Example: First-Order Logic on finite graphs.
 - Game-based semantics for First-Order Logic
 
@@ -98,6 +98,17 @@ Computational Complexity (Jon Lenchner - IBM) 30 minutes
 - Descriptive Complexity
 - Bridging from Descriptive Complexity to Time and Space Complexity via Games
 
+IBM Research Overview: Complexity
+
+Part I: Theory of Real-Valued Logics (Ron Fagin - IBM) 30 minutes
+- Allowing sentences to take values other than “true” or “false”
+- A rich class of real-valued logic sentences
+- A sound and complete axiomatization
+
+Part II: Games and Complexity Classes (Rik Sengupta - IBM) 30 minutes
+- From Ehrenfecht-Fraisse Games to Multi-Structural Games
+- From Multi-Structural Games to Syntactic Games
+- Open Questions
 
 
 ## Day 2 (August 9)
