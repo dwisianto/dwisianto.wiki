@@ -70,6 +70,26 @@ The registered participants will get access to the recording of all sessions aft
   - Minimal recursive semantics and abstract meaning representation
   - Open source tooling
 
+
+### Session 3: Reasoning (13:30 - 15:30ET)
+
+> Tutorial: A Very Brief Introduction to Logic and Reasoning (Achille Fokoue - IBM) 1 hour
+  - First order logic (FOL) syntax and model-theoretic semantics
+  - FOL reasoning and deductive systems
+  - FOL Extensions
+
+
+- IBM Research Overview: Learnable Reasoning (Ndivhuwo Makondo - IBM, Hima Karanam - IBM) 1 hour
+  - Overview of Learning to Reason (e.g., neural theorem provers, MLNs, LTNs, etc)
+  - Introduction to LNNs - our framework for Learnable Reasoning
+  - Applications of LNNS
+
+
+### Session 4: Theory of Reasoning (16:00 - 18:00ET)
+
+
+
+
 ## Day 2 (August 9)
 
 ### Session 1
