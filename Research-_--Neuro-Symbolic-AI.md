@@ -1,8 +1,8 @@
 
 
-# 
+# [IBM Neuro-Symbolic AI Workshop 2022](https://researcher.watson.ibm.com/researcher/view_group.php?id=10897)
 
-https://researcher.watson.ibm.com/researcher/view_group.php?id=10897
+
 
 Neuro-symbolic AI combines knowledge-driven symbolic AI and data-driven machine learning approaches.  
 In this workshop we will show our recent progress toward some of the most outstanding issues in today's AI:
