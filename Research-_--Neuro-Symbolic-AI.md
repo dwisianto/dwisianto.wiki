@@ -59,25 +59,24 @@ The registered participants will get access to the recording of all sessions aft
   - Semantic Web
   - Logic for AI
 
-> IBM Research Overview: Knowledge
-- Part 1: Universal Logic Knowledge Base (Rosario Uceda-Sosa - IBM) 25 minutes
-  - Interlinked KBs for broad encyclopedic, linguistic, and commonsense knowledge
-  - Supporting foundation for neuro-symbolic reasoning
-- Part 2: ULKB Logic Language (Guilherme Lima - IBM) 25 minutes
-  - Higher order logic and simple type theory
-  - The ULKB Logic Language and its Python API
-- Part 3: Deep linguistic processing (Alexandre Rademaker - IBM) 10 minutes
-  - Minimal recursive semantics and abstract meaning representation
-  - Open source tooling
+-  IBM Research Overview: Knowledge
+  - Part 1: Universal Logic Knowledge Base (Rosario Uceda-Sosa - IBM) 25 minutes
+    - Interlinked KBs for broad encyclopedic, linguistic, and commonsense knowledge
+    - Supporting foundation for neuro-symbolic reasoning
+  - Part 2: ULKB Logic Language (Guilherme Lima - IBM) 25 minutes
+    - Higher order logic and simple type theory
+    - The ULKB Logic Language and its Python API
+  - Part 3: Deep linguistic processing (Alexandre Rademaker - IBM) 10 minutes
+    - Minimal recursive semantics and abstract meaning representation
+    - Open source tooling
 
 
 ### Session 3: Reasoning (13:30 - 15:30ET)
 
-> Tutorial: A Very Brief Introduction to Logic and Reasoning (Achille Fokoue - IBM) 1 hour
+- Tutorial: A Very Brief Introduction to Logic and Reasoning (Achille Fokoue - IBM) 1 hour
   - First order logic (FOL) syntax and model-theoretic semantics
   - FOL reasoning and deductive systems
   - FOL Extensions
-
 
 - IBM Research Overview: Learnable Reasoning (Ndivhuwo Makondo - IBM, Hima Karanam - IBM) 1 hour
   - Overview of Learning to Reason (e.g., neural theorem provers, MLNs, LTNs, etc)
@@ -87,6 +86,17 @@ The registered participants will get access to the recording of all sessions aft
 
 ### Session 4: Theory of Reasoning (16:00 - 18:00ET)
 
+
+Tutorial: Theory of Reasoning
+Foundations of Reasoning with Classical Logic (Marco Carmosino - IBM) 30 minutes
+- Desiderata: what is a logic, and what makes a logic "good"?
+- Example: First-Order Logic on finite graphs.
+- Game-based semantics for First-Order Logic
+
+Computational Complexity (Jon Lenchner - IBM) 30 minutes
+- Time and Space Complexity: P vs. NP and Related Questions
+- Descriptive Complexity
+- Bridging from Descriptive Complexity to Time and Space Complexity via Games
 
 
 
