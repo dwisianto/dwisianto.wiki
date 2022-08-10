@@ -27,9 +27,9 @@ The Summer School is a follow-on to the IBM Neuro-Symbolic AI Workshop held onli
 
 The key properties of a neuro-symbolic system include:
 
-Explainability by construction; the reasons a model makes its decisions should be open to inspection, without the need to do explanatory data analysis;
-Learning with less and zero-shot learning; the system needs to be able to reason over the domain and over acquired knowledge;
-Generalization of the solutions to unseen tasks and unforeseen data distributions.
+- Explainability by construction; the reasons a model makes its decisions should be open to inspection, without the need to do explanatory data analysis;
+- Learning with less and zero-shot learning; the system needs to be able to reason over the domain and over acquired knowledge;
+- Generalization of the solutions to unseen tasks and unforeseen data distributions.
 IBM has demonstrated that natural language processing via the neuro-symbolic approach can achieve quantitatively and qualitatively state-of-the-art results, including handling more complex examples than is possible with today’s AI.
 
 The summer school will include talks from over 25 IBMers in various areas of theory and the application of neuro-symbolic AI. 
