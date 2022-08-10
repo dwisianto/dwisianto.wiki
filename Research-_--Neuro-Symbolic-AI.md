@@ -54,6 +54,21 @@ The registered participants will get access to the recording of all sessions aft
 
 ### Session 2: Knowledge (11:00 - 13:00ET)
 
+- Tutorial: Knowledge Foundations for AI Applications (Maria Chang - IBM) 1 hour
+  - Knowledge Acquisition and Induction
+  - Semantic Web
+  - Logic for AI
+
+> IBM Research Overview: Knowledge
+- Part 1: Universal Logic Knowledge Base (Rosario Uceda-Sosa - IBM) 25 minutes
+  - Interlinked KBs for broad encyclopedic, linguistic, and commonsense knowledge
+  - Supporting foundation for neuro-symbolic reasoning
+- Part 2: ULKB Logic Language (Guilherme Lima - IBM) 25 minutes
+  - Higher order logic and simple type theory
+  - The ULKB Logic Language and its Python API
+- Part 3: Deep linguistic processing (Alexandre Rademaker - IBM) 10 minutes
+  - Minimal recursive semantics and abstract meaning representation
+  - Open source tooling
 
 ## Day 2 (August 9)
 
