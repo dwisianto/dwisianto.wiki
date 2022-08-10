@@ -1,5 +1,19 @@
 # TOC
 
+## OpenJdk
+
+Download jdk-11 from https://jdk.java.net/archive/. 
+Jdk-11 is the LTS release according to the oracle roadmap https://www.oracle.com/java/technologies/java-se-support-roadmap.html . 
+Set the JAVA_HOME, JAVA_CMD, PATH and LD_LIBRARY_PATH variables in the .bashrc file ($HOME/.bashrc) 
+
+```
+export JAVA_HOME=<path>/<to>/jdk11
+export JAVA_CMD=$JAVA_HOME/bin/java
+export PATH=$HOME/bin:$JAVA_HOME/bin:$PATH
+export LD_LIBRARY_PATH="$JAVA_HOME/lib:$LD_LIBRARY_PATH"
+```
+
+
 ## Installation
 
 1. Download
