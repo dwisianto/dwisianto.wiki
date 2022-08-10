@@ -39,23 +39,30 @@ The agenda is a balance of educational content on neuro-symbolic AI and a discus
 This is a virtual event and the registration for the event is free. 
 The registered participants will get access to the recording of all sessions after the event.
 
-##
+## Day 1 (August 8)
 
-Opening 20 minutes
-Welcome (Alexander Gray - IBM)
-Motivation and Objective (Francesca Rossi - IBM)
-Summer School Overview (Jon Lenchner - IBM)
-Neuro-Symbolic AI Essentials Badge (Asim Munawar - IBM)
-Neurosymbolic AI: The Third Wave (Artur d'Avila Garcez - City University of London) 1 hour
-IBM’s Perspective (Alexander Gray - IBM) 40 minutes
+## Session 1: Opening (08:30 - 10:30ET)
 
-### Session 1: Machine Learning (08:30 - 10:30ET)
+- Opening 20 minutes
+  - Welcome (Alexander Gray - IBM)
+  - Motivation and Objective (Francesca Rossi - IBM)
+  - Summer School Overview (Jon Lenchner - IBM)
+  - Neuro-Symbolic AI Essentials Badge (Asim Munawar - IBM)
+- Neurosymbolic AI: The Third Wave (Artur d'Avila Garcez - City University of London) 1 hour
+- IBM’s Perspective (Alexander Gray - IBM) 40 minutes
 
 
-Tutorial: What can Transformers do? (Mark Wegman - IBM, Hans Florian - IBM) 1 hour 30 minutes
-Computational power of transformers
-What limits their power and what means there are around those limits?
-Theoretical power of a transformer and the relation to their behavior in practice
+### Session 2: Knowledge (11:00 - 13:00ET)
+
+
+## Day 2 (August 9)
+
+### Session 1
+
+- Tutorial: What can Transformers do? (Mark Wegman - IBM, Hans Florian - IBM) 1 hour 30 minutes
+- Computational power of transformers
+- What limits their power and what means there are around those limits?
+- Theoretical power of a transformer and the relation to their behavior in practice
 
 IBM Research
 Inductive Logic Programming with LNN (Prithviraj Sen - IBM, Sanjeeb Dash - IBM) 20 minutes
