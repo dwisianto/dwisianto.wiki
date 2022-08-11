@@ -33,13 +33,18 @@ While this is not exactly "cloning" the base environment, you should be able to 
 
 # Env
 
+#### Jupyter
+
+```
+conda install -c conda-forge jupyter, 
+jupyter_contrib_nbextensions
+jupyter notebook
+```
 
 #### JupyterLab
 
 ```
 conda install -c conda-forge jupyterlab
-conda install -c conda-forge jupyter_contrib_nbextensions
-jupyter notebook
 ```
 
 First, install nb_conda_kernels in your base environment. Once this is installed any notebook running from the base environment will automatically show the kernel from any other environment which has ipykernel installed.
