@@ -8,7 +8,7 @@ conda clean --all
 conda search -f <myPackage>
 ```
 
-## 
+## Routine
 
 ```
 - conda create --name <myEnv> --clone base
@@ -34,14 +34,46 @@ While this is not exactly "cloning" the base environment, you should be able to 
 # Env
 
 
-#### Jupyter
-
+#### JupyterLab
 
 ```
 conda install -c conda-forge jupyterlab
-conda install -c conda-forge nb_conda_kernels
 conda install -c conda-forge jupyter_contrib_nbextensions
 jupyter notebook
+```
+
+First, install nb_conda_kernels in your base environment. Once this is installed any notebook running from the base environment will automatically show the kernel from any other environment which has ipykernel installed.
+```
+(base)$ conda install nb_conda_kernels
+```
+
+Activate the environment you want to use in your notebook and install iypkernel. My environment is called new-env. If you already have an environment substitute your environment nane for new-env
+```
+(base)$ conda activate new-env
+(new-env)$ conda install ipykernel
+```
+
+#### Jupyter Method 2: “The Usual Way”
+
+It is not that much harder to individually register each environment you want to show in your kernels list. If you have many environments this might be preferable because it allows you to register and un-register your environment kernels which could help keep that list tidy.
+
+In your new environment install ipykernel
+```
+(new-env)$ conda install ipykernel
+```
+
+2. Register the kernel spec with Jupyter using the following command. The--name= argument will set the name you see in Jupyter Notebooks for this environment’s kernel (so you can call it whatever you want but using the environment’s name might be wise).
+
+```
+(new-env)$ipython kernel install --user --name=new-env
+```
+
+3. Now new-env will be displayed in your list of kernels (no need to restart Jupyter Notebook — just reload the page in your browser).
+
+4. When you want to un-register that kernel spec (remove the environment’s kernel from the list of available kernels) use the following command:
+
+```
+$jupyter kernelspec uninstall new-env
 ```
 
 #### Pydantic
