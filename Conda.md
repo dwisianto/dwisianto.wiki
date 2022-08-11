@@ -7,6 +7,7 @@ conda info
 conda clean --all
 conda search -f <myPackage>
 ```
+- Download from https://repo.anaconda.com/archive/
 
 ## Routine
 
