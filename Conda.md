@@ -33,6 +33,17 @@ While this is not exactly "cloning" the base environment, you should be able to 
 
 # Env
 
+
+#### Jupyter
+
+
+```
+conda install -c conda-forge jupyterlab
+conda install -c conda-forge nb_conda_kernels
+conda install -c conda-forge jupyter_contrib_nbextensions
+jupyter notebook
+```
+
 #### Pydantic
 
 ```
