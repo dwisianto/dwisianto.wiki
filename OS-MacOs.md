@@ -1,7 +1,7 @@
 # Mac OS X setup
 
 - https://github.com/alexramirez/mac-setup
-- 
+- rosetta : https://support.apple.com/en-us/HT211861
 - 
 - Homebrew
 - Mac App Store 
