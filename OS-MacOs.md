@@ -11,7 +11,9 @@
   - chromium plugin
 - Miniforge
   - 
-
+- zoom, webex
+  - brew install zoom
+  - brew install webex
 
 
 
