@@ -6,6 +6,7 @@
 conda info
 conda clean --all
 conda search -f <myPackage>
+conda config --set auto_active_base false
 ```
 - Download from https://repo.anaconda.com/archive/
 
