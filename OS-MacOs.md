@@ -17,11 +17,7 @@
   - brew install mas
 - KeePassXC
   - chromium plugin
-- Miniforge
-  - 
-- zoom, webex
-  - brew install --cask zoom
-  - brew install --cask webex
+- Miniforge 
 - Efficiency booster
   - brew install alfred
 - CloudApp
@@ -32,28 +28,13 @@
   - brew install miro
 
 
-# Notes 
-
-mas install 1091189122 #Bear
-brew install evernote
-brew install notion
-brew install obsidian
-brew install skitch
-brew install typora
 
 
 
 
 
-### Browsers
 
-| | | | | 
-|-|-|-|-|
-| brew install --cask surfshark | | | |
-| firefox | | | |
-| google-chrome | | | |
-| chromium | | | |
-| brave | | | |
+
 
 ### Utilities
 
@@ -68,6 +49,31 @@ brew install typora
 - Time Machine
 - Keychain
 - KeePassX
+- zoom, webex
+  - brew install --cask zoom
+  - brew install --cask webex
+
+#### Browsers
+
+| | | | | 
+|-|-|-|-|
+| brew install --cask surfshark | | | |
+| firefox | | | |
+| google-chrome | | | |
+| chromium | | | |
+| brave | | | |
+
+#### Notes 
+
+| |
+|-|
+| mas install 1091189122  #Bear | 
+| brew install evernote | 
+| brew install notion | 
+| brew install obsidian |
+| brew install skitch |
+| brew install typora |
+
 
 ### Cloud
 
