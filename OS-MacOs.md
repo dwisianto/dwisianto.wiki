@@ -32,7 +32,8 @@
   - brew install miro
 
 
-# Notes & related
+# Notes 
+
 mas install 1091189122 #Bear
 brew install evernote
 brew install notion
@@ -42,12 +43,6 @@ brew install typora
 
 
 
-- Amphetamine
-  - mas install 937984704
-- Bartender
-  - brew install bartender
-- Magnet
-  - mas install 441258766
 
 
 ### Browsers
@@ -62,17 +57,23 @@ brew install typora
 
 ### Utilities
 
-#### iterm2
 
-#### Time Machine
-
-#### Keychain
-
-#### KeePassX
+- Amphetamine
+  - mas install 937984704
+- Bartender
+  - brew install bartender
+- Magnet
+  - mas install 441258766
+- iterm2
+- Time Machine
+- Keychain
+- KeePassX
 
 ### Cloud
 
-#### Synology 
+#### Synology Drive
+ 
+- install from internet - synology drive client
 
 #### Google Drive
 
@@ -94,8 +95,9 @@ brew install typora
 |-|-|-|-|
 | pycharm | brew install --cask pycharm-ce | | |
 | conda.  |.                               | | | 
-| conda.  |.                               | | | 
-| conda.  |.                               | | | 
+| jupyter |. | | | 
+| tensorflow  |.                               | | | 
+| pytorch  |.                               | | | 
 
 
 ## Java
