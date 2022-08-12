@@ -7,6 +7,10 @@
 - Mac App Store 
   - mas
   - brew install mas
+- KeePassXC
+  - chromium plugin
+- Miniforge
+  - 
 
 
 
