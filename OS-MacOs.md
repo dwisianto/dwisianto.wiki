@@ -1,5 +1,8 @@
 # Mac OS X setup
 
+- [cloud](#cloud)
+
+
 - https://github.com/alexramirez/mac-setup
 - rosetta : https://support.apple.com/en-us/HT211861
 - 
