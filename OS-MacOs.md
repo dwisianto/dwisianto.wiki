@@ -52,7 +52,7 @@ mas install 441258766
 ####
 
 ```
-brew install pycharm
+
 ``` 
 
 ####
@@ -62,7 +62,12 @@ brew install pycharm
 ```
 
 
-
+|-|-|-|-|
+| brew install --cask surfshark | | | 
+| firefox | | | 
+| google-chrome | | | 
+| chromium | | | 
+| brave | | | 
 
 
 
@@ -93,6 +98,12 @@ brew install pycharm
 
 #### PyTorch
 
+| | | | |
+|-|-|-|-|
+| pycharm | brew install --cask pycharm-ce | | |
+| conda.  |.                               | | | 
+| conda.  |.                               | | | 
+| conda.  |.                               | | | 
 
 
 
