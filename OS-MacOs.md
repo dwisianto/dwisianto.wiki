@@ -61,25 +61,31 @@ brew install pycharm
 
 ```
 
-#### Google Drive
 
 
-#### Synology 
 
-### 
 
-#### Amazon Photos
 
-#### S3 Bucket
 
-### Mac Time Machine
+### MacOs
 
-#### Mac Keychain
+#### iterm2
+
+#### Time Machine
+
+#### Keychain
 
 
 
 ### Cloud
 
+#### Synology 
+
+#### Google Drive
+
+#### Amazon Photos
+
+#### S3 Bucket
 
 ### Conda
 
