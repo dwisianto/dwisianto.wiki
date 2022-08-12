@@ -1,7 +1,18 @@
-# 
+# Mac OS X setup
 
 - https://github.com/alexramirez/mac-setup
 - 
+
+# Homebrew
+
+# mas
+
+
+
+
+```
+brew install mas
+```
 
 #
 
@@ -35,3 +46,33 @@ brew install bartender
 # Magnet
 mas install 441258766
 ```
+
+
+
+####
+
+```
+brew install pycharm
+``` 
+
+####
+
+```
+
+```
+
+#### Google Drive
+
+
+#### Synology 
+
+### 
+
+#### Amazon Photos
+
+#### S3 Bucket
+
+### Mac Time Machine
+
+#### Mac Keychain
+
