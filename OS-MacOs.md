@@ -1,12 +1,17 @@
 # Mac OS X setup
 
+- 
 - [cloud](#cloud)
+- [python](#python)
+  - [pycharm](#pycharm)
+  - [conda](#conda)
+- [java](#java)
 
 
 - https://github.com/alexramirez/mac-setup
 - rosetta : https://support.apple.com/en-us/HT211861
-- 
 - Homebrew
+  - homebrew 
 - Mac App Store 
   - mas
   - brew install mas
@@ -17,23 +22,15 @@
 - zoom, webex
   - brew install --cask zoom
   - brew install --cask webex
+- Efficiency booster
+  - brew install alfred
+- CloudApp
+  - mas install 417602904
+- Slack
+  - brew install slack
+- Miro
+  - brew install miro
 
-
-
-#
-
-```
-# Efficiency booster
-brew install alfred
-
-# CloudApp
-mas install 417602904
-
-# Slack
-brew install slack
-
-# Miro
-brew install miro
 
 # Notes & related
 mas install 1091189122 #Bear
@@ -43,7 +40,7 @@ brew install obsidian
 brew install skitch
 brew install typora
 
-```
+
 
 - Amphetamine
   - mas install 937984704
@@ -53,18 +50,7 @@ brew install typora
   - mas install 441258766
 
 
-
-####
-
-```
-
-``` 
-
-####
-
-```
-
-```
+### Browsers
 
 | | | | | 
 |-|-|-|-|
@@ -74,11 +60,7 @@ brew install typora
 | chromium | | | |
 | brave | | | |
 
-
-
-
-
-### MacOs
+### Utilities
 
 #### iterm2
 
@@ -86,7 +68,7 @@ brew install typora
 
 #### Keychain
 
-
+#### KeePassX
 
 ### Cloud
 
@@ -97,6 +79,10 @@ brew install typora
 #### Amazon Photos
 
 #### S3 Bucket
+
+## Python
+
+### Pycharm
 
 ### Conda
 
@@ -112,4 +98,4 @@ brew install typora
 | conda.  |.                               | | | 
 
 
-
+## Java
