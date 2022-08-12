@@ -77,6 +77,16 @@
 
 ### Cloud
 
+#### Sharing
+
+| | | 
+|-|-|
+| | | 
+| ssh | https://superuser.com/questions/104929/how-do-you-run-a-ssh-server-on-mac-os-x |
+| x-windows | |
+
+
+
 #### Synology Drive
  
 - install from internet - synology drive client
