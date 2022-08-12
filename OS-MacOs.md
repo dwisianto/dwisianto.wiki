@@ -1,25 +1,22 @@
 # Mac OS X setup
 
-- 
+- [alex-mac-setup](https://github.com/alexramirez/mac-setup)
 - [cloud](#cloud)
 - [python](#python)
   - [pycharm](#pycharm)
   - [conda](#conda)
 - [java](#java)
 
+## ToDo
 
-- https://github.com/alexramirez/mac-setup
-- rosetta : https://support.apple.com/en-us/HT211861
 - Homebrew
   - homebrew 
-- Mac App Store 
-  - mas
-  - brew install mas
+  - Mac App Store 
+    - mas
+    - brew install mas
 - KeePassXC
   - chromium plugin
 - Miniforge 
-- Efficiency booster
-  - brew install alfred
 - CloudApp
   - mas install 417602904
 - Slack
@@ -30,22 +27,20 @@
 
 
 
-
-
-
-
-
-
 ### Utilities
 
 
 - Amphetamine
   - mas install 937984704
+- alfred - Efficiency booster
+  - brew install alfred
+  - Shortcut: Option Space
 - Bartender
   - brew install bartender
 - Magnet
   - mas install 441258766
 - iterm2
+  - Shortcut
 - Time Machine
 - Keychain
 - KeePassX
@@ -90,6 +85,8 @@
 #### Synology Drive
  
 - install from internet - synology drive client
+  - rosetta : https://support.apple.com/en-us/HT211861
+  
 
 #### Google Drive
 
