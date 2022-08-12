@@ -12,8 +12,8 @@
 - Miniforge
   - 
 - zoom, webex
-  - brew install zoom
-  - brew install webex
+  - brew install --cask zoom
+  - brew install --cask webex
 
 
 
