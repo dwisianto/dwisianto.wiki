@@ -2,17 +2,14 @@
 
 - https://github.com/alexramirez/mac-setup
 - 
+- 
+- Homebrew
+- Mac App Store 
+  - mas
+  - brew install mas
 
-# Homebrew
-
-# mas
 
 
-
-
-```
-brew install mas
-```
 
 #
 
@@ -37,15 +34,14 @@ brew install obsidian
 brew install skitch
 brew install typora
 
-# Amphetamine
-mas install 937984704
-
-# Bartender
-brew install bartender
-
-# Magnet
-mas install 441258766
 ```
+
+- Amphetamine
+  - mas install 937984704
+- Bartender
+  - brew install bartender
+- Magnet
+  - mas install 441258766
 
 
 
@@ -61,13 +57,14 @@ mas install 441258766
 
 ```
 
-
+| | | | | 
 |-|-|-|-|
-| brew install --cask surfshark | | | 
-| firefox | | | 
-| google-chrome | | | 
-| chromium | | | 
-| brave | | | 
+| brew install --cask surfshark | | | |
+| firefox | | | |
+| google-chrome | | | |
+| chromium | | | |
+| brave | | | |
+
 
 
 
