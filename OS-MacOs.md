@@ -1,6 +1,8 @@
 # Mac OS X setup
 
-- [alex-mac-setup](https://github.com/alexramirez/mac-setup)
+- [ToDo](#todo)
+  - [alex-mac-setup](https://github.com/alexramirez/mac-setup)
+- [Utilities](#utilities)
 - [cloud](#cloud)
 - [python](#python)
   - [pycharm](#pycharm)
