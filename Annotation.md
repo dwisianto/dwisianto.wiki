@@ -6,26 +6,32 @@
 - conda create -y --name myEnv --clone base
   - conda create --name ls22Py38
   - conda create --name ls22py38 python==3.8
-- ls ~/.local/share/label-studio/
-  - sqlite3 label_studio.sqlite3
+- Label Studio Server uses port 808
+  - netstat -nlp | grep 8080
+- Start the Label Studio Server
+  - label-studio &
+  - The data directory is located at ~/.local/share/label-studio/
+    - sqlite3 label_studio.sqlite3
 - Disable Signup Page
   - export LABEL_STUDIO_DISABLE_SIGNUP_WITHOUT_LINK=true 
   - label-studio start --username name@gmail.com --password myPass
-- projects
-  - label-studio init mine
-  - label-studio start mine
 - label-studio --data-dir studio-directory
   - export L_S_PASS=my-pass
   - label-studio --data-dir my-dir --username my_name --password $L_S_PASS
+- projects
+  - label-studio init mine
+  - label-studio start mine
 - label-studio -db
 - label-studio -p PORT
 - label-studio -h
-```
 
+
+```
 ANA_ENV=$(which label-studio)
 LS_BIN=${ANA_ENV}/bin/label-studio
 LS_HOST=localhost
 LS_PORT=8090
+
 
 export LS0_USER_PASS=abcde
 export LS1_USER_NAME=d1@gmail.com
@@ -33,7 +39,6 @@ export LS2_USER_NAME=d1@gmail.com
 export LS0_DAT_DIR=~/.local/share/label-studio
 export LS1_DAT_DIR=${LS0_DAT_DIR}1
 export LS2_DAT_DIR=${LS0_DAT_DIR}2
-
 
 
 # Disable Signup Page
@@ -59,8 +64,9 @@ act() {
 }
 
 act $*
-
 ```
+
+
 
 
 #### Spacy NER
@@ -74,6 +80,7 @@ act $*
   - https://data.world/cjewell/this-american-life-transcripts
   - Download the [This American Life dataset from data.world](https://data.world/cjewell/this-american-life-transcripts). It contains transcripts of every episode since November 1995. You need a data.world account to download the dataset.
   - The text corpus is available in two files in CSV format. Download the lines_clean.csv version of the file, ordered by line of text. This file is formatted in a way that is easier to analyze the raw text of the podcast transcripts.
+
 
 ```
 import spacy
