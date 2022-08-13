@@ -1,8 +1,15 @@
 
-# Label Studio
+- [references](#references)
+- [quick start](#quick-start)
+
+
+# References
 
 - datasaur.ai
   - label-studio vs datasaur.ai
+
+# Quick Starts
+
 - conda create -y --name myEnv --clone base
   - conda create --name ls22Py38
   - conda create --name ls22py38 python==3.8
@@ -27,18 +34,19 @@
 
 
 ```
-ANA_ENV=$(which label-studio)
-LS_BIN=${ANA_ENV}/bin/label-studio
+#ANA_ENV=$(which label-studio)
+#LS_BIN=${ANA_ENV}/bin/label-studio
+LS_BIN=$(which label-studio)
 LS_HOST=localhost
 LS_PORT=8090
 
-
-export LS0_USER_PASS=abcde
-export LS1_USER_NAME=d1@gmail.com
-export LS2_USER_NAME=d1@gmail.com
-export LS0_DAT_DIR=~/.local/share/label-studio
-export LS1_DAT_DIR=${LS0_DAT_DIR}1
-export LS2_DAT_DIR=${LS0_DAT_DIR}2
+#
+LS0_USER_PASS=abcde
+LS1_USER_NAME=d1@gmail.com
+LS2_USER_NAME=d2@gmail.com
+LS0_DAT_DIR=~/.local/share/label-studio
+LS1_DAT_DIR=${LS0_DAT_DIR}"-2022-08-14"
+LS2_DAT_DIR=${LS0_DAT_DIR}"-2022-08-15"
 
 
 # Disable Signup Page
@@ -51,16 +59,15 @@ act() {
 
     case $* in
         a )
-            echo "${LS_BIN} start --data-dir $LS1_DAT_DIR --username ${LS1_USER_NAME} "${LS_ARG}
+            echo "export LABEL_STUDIO_DISABLE_SIGNUP_WITHOUT_LINK=true; ${LS_BIN} start --data-dir ${LS1_DAT_DIR} --username ${LS1_USER_NAME} "${LS_ARG}
             ;;
         b )
-            echo "${LS_BIN} start --data-dir $LS2_DAT_DIR --username ${LS2_USER_NAME} "${LS_ARG}
+            echo "${LS_BIN} start --data-dir ${LS2_DAT_DIR} --username ${LS2_USER_NAME} "${LS_ARG}
             ;;
         h )
             echo "${LS_BIN} help"
             ;;
     esac
-
 }
 
 act $*
