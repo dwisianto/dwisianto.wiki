@@ -98,13 +98,18 @@
 
 ## Python
 
-### Pycharm
+### PyCharm
 
-### Conda
+- brew install pycharm-ce
+- brew info pycharm-ce
+
+### Conda and PyCharm
 
 - brew install miniforge
-- brew install pycharm-ce
-- brew infor pycharm-ce
+- brew install miniforge
+- conda init zsh
+- echo $PATH
+- /opt/homebrew/Caskroom/miniforge/base/condabin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin
 
 #### TensorFlow
 
