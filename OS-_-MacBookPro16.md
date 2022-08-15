@@ -111,6 +111,11 @@
 - echo $PATH
 - /opt/homebrew/Caskroom/miniforge/base/condabin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin
 
+## Jupyter
+
+- conda create --name jupy39 --clone base
+- conda install jupyter
+
 #### TensorFlow
 
 #### PyTorch
