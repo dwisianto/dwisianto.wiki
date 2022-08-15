@@ -1,8 +1,8 @@
 
 
-- Anaconda: conda, miniconda
-- Miniforge
-- brew install --cask miniforge
+- Anaconda: conda, miniconda, Miniforge
+  - brew install --cask miniforge
+- [miniforge](#miniforge)
 
 
 ## Routine
