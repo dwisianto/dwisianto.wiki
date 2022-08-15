@@ -118,8 +118,10 @@
 - conda install jupyter
 - conda install jupyterlab
   - jupyter kernelspec list
-  - import numpy
-  - numpy.__path__
+  - import json
+    - json.__path__
+    - /opt/homebrew/Caskroom/miniforge/base/envs/jupy39/lib/python3.9/json
+- 
 
 #### TensorFlow
 
