@@ -1,5 +1,10 @@
 
 
+- Anaconda: conda, miniconda
+- Miniforge
+- brew install --cask miniforge
+
+
 ## Routine
 
 ```
