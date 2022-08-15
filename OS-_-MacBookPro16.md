@@ -7,6 +7,7 @@
 - [python](#python)
   - [pycharm](#pycharm)
   - [conda](#conda)
+  - [jupyter](#jupyter)
 - [java](#java)
 
 ## ToDo
@@ -115,6 +116,10 @@
 
 - conda create --name jupy39 --clone base
 - conda install jupyter
+- conda install jupyterlab
+  - jupyter kernelspec list
+  - import numpy
+  - numpy.__path__
 
 #### TensorFlow
 
