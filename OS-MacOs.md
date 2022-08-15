@@ -102,6 +102,10 @@
 
 ### Conda
 
+- brew install miniforge
+- brew install pycharm-ce
+- brew infor pycharm-ce
+
 #### TensorFlow
 
 #### PyTorch
