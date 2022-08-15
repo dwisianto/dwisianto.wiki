@@ -1,7 +1,5 @@
 
 
-- Anaconda: conda, miniconda, Miniforge
-  - brew install --cask miniforge
 - [miniforge](#miniforge)
 
 
@@ -36,6 +34,15 @@ conda create --name myenv --file spec-file.txt
 While this is not exactly "cloning" the base environment, you should be able to reproduce a virtual environment identical to the base through this process.
 
 [Share](https://stackoverflow.com/a/60067635)
+
+
+# Miniforge
+
+- https://github.com/conda-forge/miniforge
+- https://formulae.brew.sh/cask/miniforge
+- conda init zsh
+- Anaconda: conda, miniconda, Miniforge
+  - brew install --cask miniforge
 
 
 # Env
