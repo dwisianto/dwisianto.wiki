@@ -1,8 +1,27 @@
 
+- Location 
+  - cd d2/s2/c2/pj
+  - jupy.sh
+  - conda activate jupy39
+  - jupy.sh
+- Organization
+  - j22
+    - src
+    - jnb
+    - tst
+  - j22_
+    - dat
+  - j22-
+    - out
+    - tst
 - Logging
   - https://gist.github.com/wassname/d17325f36c36fa663dd7de3c09a55e74
 - Toolbox
   - 
+- Environment Variables
+  - 
+
+# Toolbox
 
 
 # Logging One
