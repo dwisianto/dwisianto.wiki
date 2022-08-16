@@ -23,8 +23,9 @@
 
 # Toolbox
 
+# Logging
 
-# Logging One
+## One
 
 ```
 """
@@ -69,7 +70,7 @@ logger.info('So should this')
 logger.warning('And this, too')
 ```
 
-# Three
+# Logging Three
 
 ```
 """
