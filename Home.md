@@ -1,5 +1,8 @@
 Welcome to the dwisianto wiki!
 
+- sec - first day - dec 7, 2020
+- Special Act Award - August 2022 - 22-DERA-AWARD-2095
+
 - regex
 - spacy
 ```
