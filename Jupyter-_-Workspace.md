@@ -16,10 +16,13 @@
     - tst
 - Logging
   - https://gist.github.com/wassname/d17325f36c36fa663dd7de3c09a55e74
-- Toolbox
+- FAQ
+  - Skipping Certain Cells
+  - https://stackoverflow.com/questions/19309287/how-to-intermittently-skip-certain-cells-when-running-ipython-notebook
+  - Environment Variables
   - 
-- Environment Variables
-  - 
+
+
 
 # Toolbox
 
