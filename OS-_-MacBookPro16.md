@@ -121,7 +121,9 @@
   - import json
     - json.__path__
     - /opt/homebrew/Caskroom/miniforge/base/envs/jupy39/lib/python3.9/json
-- 
+- jupyter-lab-passwor
+  - alias runjupyter="jupyter lab --NotebookApp.token='' --port 6006 --no-browser --ip=\"0.0.0.0\" --allow-root --NotebookApp.iopub_msg_rate_limit=1000000.0 --NotebookApp.iopub_data_rate_limit=100000000.0 --NotebookApp.notebook_dir=/"
+
 
 #### TensorFlow
 
