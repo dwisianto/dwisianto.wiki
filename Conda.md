@@ -1,6 +1,10 @@
 
 
 - [miniforge](#miniforge)
+- Envs
+- [pydanctic](#pydantic)
+- [airflow](#airflow)
+- [lstudio](#lstudio)
 
 
 ## Routine
@@ -102,8 +106,14 @@ $jupyter kernelspec uninstall new-env
 - pip install datamodel-code-generator
 ```
 
+#### airflow
 
-#### lstudio2
+
+- https://kirenz.github.io/codelabs/
+- https://airflow.apache.org/docs/apache-airflow/stable/start/local.html
+
+
+#### lstudio
 
 ```
 
