@@ -1,5 +1,7 @@
 # 
 
+- 
+- [regex-induction](https://stackoverflow.com/questions/616292/is-it-possible-for-a-computer-to-learn-a-regular-expression-by-user-provided-e)
 - https://ibm.github.io/neuro-symbolic-ai/events/ns-summerschool2022/
 - https://labuladong.gitbook.io/algo-en/
 - https://people.cs.ksu.edu/~rhowell/algorithms-text/text/
