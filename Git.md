@@ -51,9 +51,9 @@ Host git-codecommit.*.amazonaws.com
 
 ### Naming Convention
 
-
-https://codingsight.com/git-branching-naming-convention-best-practices/
-<author>_<branch-type>_<branch-name>
+- https://stackoverflow.com/questions/2527355/using-the-slash-character-in-git-branch-name
+- https://codingsight.com/git-branching-naming-convention-best-practices/
+- <author>_<branch-type>_<branch-name>
 
 
 ### Branch New
