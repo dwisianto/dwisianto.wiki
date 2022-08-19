@@ -1,6 +1,6 @@
 
-
-https://github.com/dglai/Graph-Neural-Networks-in-Life-Sciences
+- https://www.pyg.org/
+- https://github.com/dglai/Graph-Neural-Networks-in-Life-Sciences
 
 ```
 If you missed our Sunday [#kdd2022](https://www.linkedin.com/feed/hashtag/?keywords=kdd2022&highlightedUpdateUrns=urn%3Ali%3Aactivity%3A6965660632821989377) tutorial entitled "Graph Neural Networks in Life Sciences: Opportunities and Solutions", please check out our materials at this GitHub repo: https://lnkd.in/ewNcYMSc.
