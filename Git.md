@@ -9,6 +9,7 @@
 
 - cd ~/.ssh
 - ssh-keygen -C "username@email.com"
+  - pbcopy < id_rsa.pub
 - to list the current configuration
   - git config --list
 - git clone a project 
