@@ -7,6 +7,7 @@
 ## GitHub Configuration
 
 
+- cd ~/.ssh
 - ssh-keygen -C "username@email.com"
 - to list the current configuration
   - git config --list
