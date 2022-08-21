@@ -10,6 +10,10 @@
 
 # Quick Starts
 
+- https://stackoverflow.com/questions/20170895/mac-virtualenv-pip-postgresql-error-pg-config-executable-not-found
+  - export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/<current_version>/bin
+
+  - 
 - conda create -y --name myEnv --clone base
   - conda create --name ls22py38 python==3.8
   - conda install virtualenv
