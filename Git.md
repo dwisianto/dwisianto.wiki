@@ -6,6 +6,11 @@
 - [tag](#tag)
 - [github](#github)
 
+- git fetch
+- git push
+- merge
+- rebase
+
 ## Commit
 
 | a| b| c| d|
