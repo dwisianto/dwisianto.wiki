@@ -1,6 +1,7 @@
 # Git
 
 - [commit](#commit)
+- [stash](#stash)
 - [branch](#branch)
 - [tag](#tag)
 - [github](#github)
@@ -79,7 +80,9 @@ git branch -D <branch-name>
 
 You don’t use the git branch command to delete a remote branch. You use git push, even if that sounds weird. Here’s how you do it:
 
+```
 git push --delete <remote name> <branch name>
+```
 
 It’s like you’re pushing—sending—the order to delete the branch to the remote repository.
 
