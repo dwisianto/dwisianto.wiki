@@ -11,9 +11,11 @@
 # Quick Starts
 
 - conda create -y --name myEnv --clone base
-  - conda create --name ls22Py38
   - conda create --name ls22py38 python==3.8
-- Label Studio Server uses port 808
+  - conda install virtualenv
+  - virtualenv ls22a
+  - pip install label-studio
+- Label Studio Server uses port 8080
   - netstat -nlp | grep 8080
 - Start the Label Studio Server
   - label-studio &
