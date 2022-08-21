@@ -9,6 +9,7 @@
   - [conda](#conda)
   - [jupyter](#jupyter)
 - [java](#java)
+- [database](#database)
 
 ## ToDo
 
@@ -139,3 +140,13 @@
 
 
 ## Java
+
+## Database
+
+### Postgres
+
+```
+brew install postgress
+emacs -nw ~/.zshrc
+export PATH="/opt/homebrew/opt/postgres/bin:$PATH"
+```
