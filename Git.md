@@ -72,16 +72,21 @@ $ git checkout iss5
 
 To delete a local branch in Git, you simply run:
 
+```
 git branch -d <branch-name>
+```
 
 If the branch contains unmerged changes, though, Git will refuse to delete it. If you’re sure you want to do it, you’ll have to force the deletion by replacing the -d parameter with an uppercase D:
 
+```
 git branch -D <branch-name>
+```
 
 You don’t use the git branch command to delete a remote branch. You use git push, even if that sounds weird. Here’s how you do it:
 
 ```
 git push --delete <remote name> <branch name>
+git push origin --delete myBranchName
 ```
 
 It’s like you’re pushing—sending—the order to delete the branch to the remote repository.
