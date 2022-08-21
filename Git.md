@@ -1,8 +1,27 @@
 # Git
 
+- [commit]#commit)
 - [branch](#branch)
 - [tag](#tag)
 - [github](#github)
+
+## Commit
+
+| a| b| c| d|
+|-|-|-|-|
+| | | | |
+| | | git add all | |
+| | | | |
+| | | git remove | |
+| | | | git rm |
+| | | | git rm -r |
+| | | | git rm -rf |
+| | | | 
+| | | | 
+| | | merge multiple commit | 
+| | | | 
+| | | | 
+
 
 
 
@@ -18,12 +37,11 @@
 | | | | |
 | | | | git branch iss53 |
 | | | | git checkout iss5 |
+| | | | |
+| | | | |
 
-### Naming Convention
 
-- https://stackoverflow.com/questions/2527355/using-the-slash-character-in-git-branch-name
-- https://codingsight.com/git-branching-naming-convention-best-practices/
-- <author>_<branch-type>_<branch-name>
+
 
 
 ### Branch New
@@ -90,6 +108,13 @@ git push origin --delete <old_name>
 
 # That’s it. You have successfully renamed the local and remote Git branch.
 ```
+
+### Naming Convention
+
+- https://stackoverflow.com/questions/2527355/using-the-slash-character-in-git-branch-name
+- https://codingsight.com/git-branching-naming-convention-best-practices/
+- <author>_<branch-type>_<branch-name>
+
 
 
 ## Tag
