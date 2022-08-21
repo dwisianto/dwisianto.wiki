@@ -1,4 +1,6 @@
 - [home](home)
-  - [home-git](git)
-- [Conda](conda)
+  - [git](git)
+  - [Conda](conda)
 - [MacOs16](os-_-macbookpro16)
+- [Research](research)
+  - regex
