@@ -1,6 +1,6 @@
 # Git
 
-- [commit]#commit)
+- [commit](#commit)
 - [branch](#branch)
 - [tag](#tag)
 - [github](#github)
@@ -18,7 +18,7 @@
 | | | | git rm -rf |
 | | | | 
 | | | | 
-| | | merge multiple commit | 
+| | | merge multiple commits | 
 | | | | 
 | | | | 
 
