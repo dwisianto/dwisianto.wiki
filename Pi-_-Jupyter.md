@@ -4,16 +4,16 @@
   - jupy.sh
   - conda activate jupy39
   - jupy.sh
-    ```
+```
 #
 # JUPY
 #
-export JUPY_HOME=/dsw/software/anaconda3/envs/jp38/
-export JUPY_WORK=/home/mansjurd@AD.SEC.GOV/d/s/m/wk/
+export JUPY_HOME=/conda/env/jp38/
+export JUPY_WORK=~/d/s/m/wk/
 alias jpl=$JUPY_HOME/bin/jupyter-lab
 echo "   JUPY: JUPY_HOME $JUPY_HOME"
 echo "         JUPY_WORK $JUPY_WORK"
-    ```
+```
 - Organization
   - j22
     - src
