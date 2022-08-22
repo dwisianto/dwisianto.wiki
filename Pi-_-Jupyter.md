@@ -4,6 +4,9 @@
   - jupy.sh
   - conda activate jupy39
   - jupy.sh
+    ```
+    Pi-_-Jupyter
+    ```
 - Organization
   - j22
     - src
