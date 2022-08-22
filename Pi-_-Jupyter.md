@@ -8,9 +8,9 @@
 #
 # JUPY
 #
-export JUPY_HOME=/conda/env/jp38/
+export JUPY_HOME=/anaconda3/envs/jupy39/
 export JUPY_WORK=~/d/s/m/wk/
-alias jpl=$JUPY_HOME/bin/jupyter-lab
+alias jpl="cd $JUPY_WORK; $JUPY_HOME/bin/jupyter-lab"
 echo "   JUPY: JUPY_HOME $JUPY_HOME"
 echo "         JUPY_WORK $JUPY_WORK"
 ```
