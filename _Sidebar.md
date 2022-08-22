@@ -3,6 +3,7 @@
   - [Conda](conda)
 - [MacOs16](os-_-macbookpro16)
 - [Flow](#home)
+  - [Jupyter](pi-_jupyter)
   - [Annotation](annotation)
   - [Airflow](airflow)
 - [Research](research)
