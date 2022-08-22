@@ -10,6 +10,9 @@
   - [jupyter](#jupyter)
 - [java](#java)
 - [database](#database)
+- https://benohead.com/blog/2013/07/31/mac-netstat-list-ports-programs/
+  - netstat -an -ptcp | grep LISTEN
+  - lsof -i -P | grep -i "listen"
 
 ## ToDo
 
