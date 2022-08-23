@@ -2,7 +2,7 @@
   - [git](git)
   - [Conda](conda)
 - [MacOs16](os-_-macbookpro16)
-- [Flow](#home)
+- [Journey22](journey22)
   - [Jupyter](pi-_-jupyter)
   - [Annotation](annotation)
   - [Airflow](airflow)
