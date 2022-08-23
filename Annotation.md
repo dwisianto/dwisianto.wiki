@@ -13,7 +13,7 @@
 
   - 
 - conda create -y --name myEnv --clone base
-  - conda create --name ls22py38 python==3.8
+  - conda create --name ls22py39 python==3.9
   - conda install virtualenv
   - virtualenv ls22a
   - pip install label-studio
@@ -26,6 +26,7 @@
       - export PATH=$PATH:/opt/homebrew/opt/postgres/bin
 - Label Studio Server uses port 8080
   - netstat -nlp | grep 8080
+  - lsof -i -P | grep -i "listen"
 - Start the Label Studio Server
   - label-studio &
   - The data directory is located at ~/.local/share/label-studio/
