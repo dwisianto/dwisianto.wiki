@@ -22,4 +22,4 @@ $ brew info --cask slack                # Displays information about the given C
 $ brew install --cask slack             # Install the given cask.
 $ brew cleanup    
 ```
-
+- https://www.mtsamples.com
