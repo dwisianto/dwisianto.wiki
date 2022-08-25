@@ -34,7 +34,19 @@ echo "         JUPY_WORK $JUPY_WORK"
 
 
 
-# Toolbox
+# Convert Notebook to python script
+
+
+```
+pyt_exe="/mlstorage/mansjurd/d21/apps/ana/c202106a/envs/og21a/bin/pytest"
+jupy_exe="/mlstorage/mansjurd/d21/apps/ana/c202106a/envs/og21a/bin/jupyter"
+work_dir=""
+
+
+echo "find .  -name '*.ipynb' ! -name '*checkpoint.ipynb' -exec ${jupy_exe} nbconvert --to python {} \;"
+find .  -name '*.ipynb' ! -name '*checkpoint.ipynb' -exec ${jupy_exe} nbconvert --to python {} \;
+pytest
+```
 
 # Logging
 
