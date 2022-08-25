@@ -13,6 +13,13 @@ export PATH=$HOME/bin:$JAVA_HOME/bin:$PATH
 export LD_LIBRARY_PATH="$JAVA_HOME/lib:$LD_LIBRARY_PATH"
 ```
 
+## Bashrc
+
+```
+export NEO_HOME
+export PATH=$NEO_HOME/bin:$PATH
+```
+
 
 ## Installation
 
