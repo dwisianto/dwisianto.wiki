@@ -16,7 +16,9 @@ export LD_LIBRARY_PATH="$JAVA_HOME/lib:$LD_LIBRARY_PATH"
 ## Bashrc
 
 ```
-export NEO_HOME
+export NEO_HOME=$HOME/d/s/m/wk
+export NEO_USER="admin"
+export NEO_PASS="abcde"
 export PATH=$NEO_HOME/bin:$PATH
 ```
 
