@@ -1,5 +1,10 @@
 
 
+# Courses
+
+- https://bnmin.github.io/nlp2021sp/index.html
+- 
+
 # August
 
 - /Users/dwyk/d/s/m6/wk
