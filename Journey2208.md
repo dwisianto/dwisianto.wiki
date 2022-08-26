@@ -1,5 +1,10 @@
 ## macos
 
+- /Users/dwyk/d2/s2/m6
+- 
+
+
+
 ## dwisianto.github.io
 
 - 
