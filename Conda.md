@@ -1,10 +1,16 @@
 
-
+- [routine](#routine)
+- [configuration)(#configuration)
 - [miniforge](#miniforge)
 - Envs
 - [pydanctic](#pydantic)
 - [airflow](#airflow)
 - [lstudio](#lstudio)
+- version
+  - Miniforge : brew install miniforge
+  - Download from https://repo.anaconda.com/archive/
+
+
 
 
 ## Routine
@@ -15,9 +21,9 @@ conda clean --all
 conda search -f <myPackage>
 conda config --set auto_active_base false
 ```
-- Download from https://repo.anaconda.com/archive/
 
-## Routine
+
+## Routine2
 
 ```
 - conda create --name <myEnv> --clone base
@@ -38,6 +44,13 @@ conda create --name myenv --file spec-file.txt
 While this is not exactly "cloning" the base environment, you should be able to reproduce a virtual environment identical to the base through this process.
 
 [Share](https://stackoverflow.com/a/60067635)
+
+# Configuration
+
+- Disable Base Env
+- conda config --set auto_activate_base false
+- conda config email
+- conda config username
 
 
 # Miniforge
