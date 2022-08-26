@@ -16,11 +16,6 @@
 
 ## ToDo
 
-- Homebrew
-  - homebrew 
-  - Mac App Store 
-    - mas
-    - brew install mas
 - KeePassXC
   - chromium plugin
 - Miniforge 
@@ -36,6 +31,13 @@
 
 ### Utilities
 
+- Homebrew
+  - Homebrew for multiuser
+    - https://www.codejam.info/2021/11/homebrew-multi-user.html
+  - homebrew 
+  - Mac App Store 
+    - mas
+    - brew install mas
 - brew install coreutils
   - realpath `pwd`
   - realpath .
