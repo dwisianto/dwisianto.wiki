@@ -53,8 +53,9 @@
 - iterm2
   - Shortcut
 - Time Machine
-- Keychain
 - KeePassX
+  - brew install --cask keepassx
+  - Keychain
 - zoom, webex
   - brew install --cask zoom
   - brew install --cask webex
