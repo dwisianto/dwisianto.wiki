@@ -16,7 +16,7 @@
 | a| b| c| d|
 |-|-|-|-|
 | | | | |
-| | | git add all | |
+| | | git add all uncommited files | git add -A |
 | | | | |
 | | | git remove | |
 | | | | git rm |
