@@ -2,6 +2,7 @@
   - [git](git)
   - [Conda](conda)
 - [Journey22](journey22)
+  - [jn2208](journey2208)
 - [MacOs16](os-_-macbookpro16)
   - [Jupyter](pi-_-jupyter)
   - [Annotation](annotation)
