@@ -36,7 +36,9 @@
 
 ### Utilities
 
-
+- brew install coreutils
+  - realpath `pwd`
+  - realpath .
 - Amphetamine
   - mas install 937984704
 - alfred - Efficiency booster
