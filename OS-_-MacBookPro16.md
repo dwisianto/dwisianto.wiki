@@ -2,6 +2,7 @@
 
 - [ToDo](#todo)
   - [alex-mac-setup](https://github.com/alexramirez/mac-setup)
+  - [mac-setup](https://sourabhbajaj.com/mac-setup)
 - [Core](#core)
   - [Utilities](#utilities)
 - [cloud](#cloud)
