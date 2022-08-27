@@ -5,12 +5,13 @@
 - [branch](#branch)
 - [tag](#tag)
 - [github](#github)
-- [github configuration](#gitHub_configuration)
+- [github configuration](#github-configuration)
 - git fetch
 - git push
 - merge
 - rebase
 
+https://github.com/dwisianto/dwisianto/wiki/Git
 
 ## Commit
 
