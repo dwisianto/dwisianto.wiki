@@ -5,11 +5,12 @@
 - [branch](#branch)
 - [tag](#tag)
 - [github](#github)
-
+- [github configuration](#gitHub_configuration)
 - git fetch
 - git push
 - merge
 - rebase
+
 
 ## Commit
 
