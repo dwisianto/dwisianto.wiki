@@ -178,3 +178,12 @@ Host git-codecommit.*.amazonaws.com
  IdentityFile ~/.ssh/id_rsa_d_aws_debeans2
 ```
 
+# Work
+
+#### d23
+
+- /Users/dwyk/d/s/m/wk/d23/ie3
+-
+- 
+
+##### dwisianto.github.io
