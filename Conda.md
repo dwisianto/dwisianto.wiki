@@ -3,9 +3,10 @@
 - [configuration)(#configuration)
 - [miniforge](#miniforge)
 - Envs
-- [pydanctic](#pydantic)
-- [airflow](#airflow)
-- [lstudio](#lstudio)
+  - [ie](#ie)
+  - [pydanctic](#pydantic)
+  - [airflow](#airflow)
+  - [lstudio](#lstudio)
 - version
   - Miniforge : brew install miniforge
   - Download from https://repo.anaconda.com/archive/
@@ -63,6 +64,13 @@ While this is not exactly "cloning" the base environment, you should be able to 
 
 
 # Env
+
+#### ie39
+
+```
+conda create --name ie39 --clone base
+conda install pytest pytest-order
+```
 
 #### Jupyter
 
