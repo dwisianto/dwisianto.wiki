@@ -9,6 +9,24 @@
 
 - 
 
+## dwisianto.github.io.nlp
+
+- 
+
+
+## Information Extraction
+
+- conda create --name ie39 --clone base
+- conda install pytest pytest-order
+- 
+
+## Label Studio
+
+- label-studio
+  - localhost:8080
+  - ~/d/s/m/pj/ls22
+
+
 ## Jupyter
 
 - jupyter
@@ -116,10 +134,5 @@ Enable the example_bash_operator dag in the home page
 
 
 
-## Label Studio
-
-- label-studio
-  - localhost:8080
-  - ~/d/s/m/pj/ls22
 
 
