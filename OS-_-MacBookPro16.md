@@ -2,7 +2,8 @@
 
 - [ToDo](#todo)
   - [alex-mac-setup](https://github.com/alexramirez/mac-setup)
-- [Utilities](#utilities)
+- [Core](#core)
+  - [Utilities](#utilities)
 - [cloud](#cloud)
 - [python](#python)
   - [pycharm](#pycharm)
@@ -26,10 +27,7 @@
 - Miro
   - brew install miro
 
-
-
-
-### Utilities
+## Core 
 
 - Homebrew
   - Homebrew for multiuser
@@ -41,6 +39,13 @@
 - brew install coreutils
   - realpath `pwd`
   - realpath .
+- tree
+  - tree
+  - brew install as-tree
+  - brew install tree
+
+### Utilities
+
 - Amphetamine
   - mas install 937984704
 - alfred - Efficiency booster
