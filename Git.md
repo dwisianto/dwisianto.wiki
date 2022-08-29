@@ -1,5 +1,6 @@
 # Git
 
+- [bashrc](#bashrc)
 - [commit](#commit)
 - [stash](#stash)
 - [branch](#branch)
@@ -14,8 +15,26 @@
 ## Bashrc
 
 ```
-
+#                                                                               
+# [] Git                                                                        
+# alias gt-br-new="f(){ git checkout -b $1 }; f"                                
+#                                                                               
+alias gt-="git status"
+gt-br-new() {
+    echo "git checkout -b $1"
+}
+gt-all() {
+    git add .
+    if [ "$1" != "" ] # or better, if [ -n "$1" ]                               
+    then
+        git commit -m "$1"
+    else
+        git commit -m update
+    fi
+    #git push                                                                   
+}
 ```
+
 
 ## Commit
 
@@ -148,6 +167,19 @@ git switch -c <myTagmyBranch>
 
 
 ## GitHub Configuration
+
+
+- Username 
+  - git config --global --edit
+```
+# This is Git's per-user configuration file.
+[user]
+# Please adapt and uncomment the following lines:
+name = dwisianto
+email = dwyk@dwyk16.lan
+```
+  - Amend
+  -  git commit --amend --reset-author
 
 
 - cd ~/.ssh
