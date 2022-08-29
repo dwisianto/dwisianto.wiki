@@ -48,10 +48,12 @@ gt-all() {
 | | | | git rm -r |
 | | | | git rm -rf |
 | | | | 
-| | | | 
+| | | set-upstream |  
+| | | git push --set-upstream origin ie3ts | 
 | | | merge multiple commits | 
 | | | | 
 | | | | 
+
 
 
 
