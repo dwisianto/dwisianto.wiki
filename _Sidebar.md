@@ -1,12 +1,14 @@
 - [home](home)
-  - [git](git)
+  - [Journey22](journey22)
+    - [jn2208](journey2208)
+- OS
+  - [MacOs16](os-_-macbookpro16)
+  - [Git](git)
   - [Conda](conda)
-- [Journey22](journey22)
-  - [jn2208](journey2208)
-- [MacOs16](os-_-macbookpro16)
+- Services
   - [Jupyter](pi-_-jupyter)
   - [Annotation](annotation)
-  - [Airflow](airflow)
+  - [Airflow](s-_-airflow)
   - [Neo4J](neo4j)
 - [Research](research)
   - regex
