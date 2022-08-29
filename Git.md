@@ -11,7 +11,11 @@
 - merge
 - rebase
 
-https://github.com/dwisianto/dwisianto/wiki/Git
+## Bashrc
+
+```
+
+```
 
 ## Commit
 
