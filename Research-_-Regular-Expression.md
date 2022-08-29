@@ -6,6 +6,7 @@
 - https://labuladong.gitbook.io/algo-en/
 - https://people.cs.ksu.edu/~rhowell/algorithms-text/text/
 - https://www.quora.com/How-is-dynamic-programming-used-in-machine-learning
+- https://github.com/google-research/deduplicate-text-datasets
 - Anything involving search, state compression and pruning.
 
 Usually, it used in inference stage.
