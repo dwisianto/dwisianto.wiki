@@ -231,6 +231,11 @@ https://stackoverflow.com/questions/59714347/semi-linear-merge
 
 # Worktree
 
+- https://schustudios.com/blog/git-worktree
+- git worktree specific_branch 
+- git worktree specific_tag
+- git worktree path_to_dir specific_commit
+
 ```
 git worktree add
 git worktree list
