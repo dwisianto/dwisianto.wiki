@@ -9,8 +9,10 @@
 - [github configuration](#github-configuration)
 - git fetch
 - git push
-- merge
+- [merge](#merge)
+  - https://stackoverflow.com/questions/59714347/semi-linear-merge
 - rebase
+
 
 ## Bashrc
 
@@ -215,6 +217,12 @@ Host git-codecommit.*.amazonaws.com
  User abcdefgthijiklmnop
  IdentityFile ~/.ssh/id_rsa_d_aws_debeans2
 ```
+
+
+## Merge
+
+https://stackoverflow.com/questions/59714347/semi-linear-merge
+
 
 # Work
 
