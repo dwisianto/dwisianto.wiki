@@ -223,6 +223,11 @@ Host git-codecommit.*.amazonaws.com
 
 https://stackoverflow.com/questions/59714347/semi-linear-merge
 
+# Bare
+
+
+- https://stackoverflow.com/questions/3382679/how-do-i-update-my-bare-repo
+- 
 
 # Worktree
 
@@ -231,6 +236,7 @@ git worktree add
 git worktree list
 git worktree remove
 ```
+
 
 
 # Work
