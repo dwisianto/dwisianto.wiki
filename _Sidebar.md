@@ -6,7 +6,7 @@
   - [Git](git)
   - [Conda](conda)
 - Python
-  - [Pytest Coverage Sphinx](Pi-_-Pyteest-_-Coverage-_-Sphinx]
+  - [Pytest Coverage Sphinx](Pi-_-Pytest-_-Coverage-_-Sphinx)
 - Java
 - Services
   - [Jupyter](pi-_-jupyter)
