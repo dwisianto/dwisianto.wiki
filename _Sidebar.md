@@ -5,6 +5,9 @@
   - [MacOs16](os-_-macbookpro16)
   - [Git](git)
   - [Conda](conda)
+- Python
+  - [Pytest Coverage Sphinx](Pi-_-Pyteest-_-Coverage-_-Sphinx]
+- Java
 - Services
   - [Jupyter](pi-_-jupyter)
   - [Annotation](annotation)
