@@ -224,6 +224,15 @@ Host git-codecommit.*.amazonaws.com
 https://stackoverflow.com/questions/59714347/semi-linear-merge
 
 
+# Worktree
+
+```
+git worktree add
+git worktree list
+git worktree remove
+```
+
+
 # Work
 
 #### d23
