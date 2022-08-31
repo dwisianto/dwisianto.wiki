@@ -310,13 +310,13 @@ git fetch origin
 - git worktree path_to_dir specific_commit
 
 
-To check out the branch into a new worktree, you can run the command git worktree add <path> <branch>. 
-This will checkout <branch> into the directory at <path>. 
-Make sure that <path> is not an existing directory containing file. 
-Now, you should see a new directory with the contents of <branch> freshly checked out. 
+To check out the branch into a new worktree, you can run the command git worktree add [path] [branch]. 
+This will checkout [branch] into the directory at [path]. 
+Make sure that [path] is not an existing directory containing file. 
+Now, you should see a new directory with the contents of [branch] freshly checked out. 
 Make sure to run any project initialization steps, like initializing submodules or installing pods, just like you would if you had just pulled the repository down onto a new computer.
 
-Once you are done with the worktree, you can run git worktree remove <path>, and Git will delete the directory, and all of its contents. If you delete the directory yourself, you can also run git worktree prune to remove the linked worktrees in directories that no longer exist.
+Once you are done with the worktree, you can run git worktree remove [path], and Git will delete the directory, and all of its contents. If you delete the directory yourself, you can also run git worktree prune to remove the linked worktrees in directories that no longer exist.
 
 To see a list of all the current worktrees, run git worktree list. This will print out a list of the current worktrees, the commit, and the branch currently checked out on each worktree. It is important to remember that you cannot checkout the same branch into multiple worktrees.
 
