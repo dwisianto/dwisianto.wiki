@@ -305,6 +305,7 @@ git fetch origin
 # Worktree
 
 - https://schustudios.com/blog/git-worktree
+- https://williamdurand.fr/2021/05/05/an-introduction-to-git-worktree/
 - git worktree specific_branch 
 - git worktree specific_tag
 - git worktree path_to_dir specific_commit
