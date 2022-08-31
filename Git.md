@@ -226,12 +226,14 @@ https://stackoverflow.com/questions/59714347/semi-linear-merge
 # Bare
 
 
+## Clean Bare Repo
+
 - https://stackoverflow.com/questions/3382679/how-do-i-update-my-bare-repo
 - https://morgan.cugerone.com/blog/workarounds-to-git-worktree-using-bare-repository-and-cannot-fetch-remote-branches/
 - https://morgan.cugerone.com/blog/how-to-use-git-worktree-and-in-a-clean-way/
 
 
-#### 
+#### Short-term soluction
 
 In the repository's directory, open up your $GIT_DIR/config file (e.g. .git/config or in my case .bare/config) and add a new line under [remote "origin"]:
 
@@ -256,6 +258,48 @@ Below is an excerpt of the configuration file with the remote.origin.fetch prope
 Now, any git fetch origin or git worktree add... command will, when necessary, retrieves the remote branches that are missing locally.
 
 
+### Long-term Solution
+
+
+
+bare.sh
+
+```
+#!/usr/bin/env bash
+set -e
+
+# Examples of call:
+# git-clone-bare-for-worktrees git@github.com:name/repo.git
+# => Clones to a /repo directory
+#
+# git-clone-bare-for-worktrees git@github.com:name/repo.git my-repo
+# => Clones to a /my-repo directory
+
+url=$1
+basename=${url##*/}
+name=${2:-${basename%.*}}
+
+mkdir $name
+cd "$name"
+
+# Moves all the administrative git files (a.k.a $GIT_DIR) under .bare directory.
+#
+# Plan is to create worktrees as siblings of this directory.
+# Example targeted structure:
+# .bare
+# main
+# new-awesome-feature
+# hotfix-bug-12
+# ...
+git clone --bare "$url" .bare
+echo "gitdir: ./.bare" > .git
+
+# Explicitly sets the remote origin fetch so we can fetch remote branches
+git config remote.origin.fetch "+refs/heads/*:refs/remotes/origin/*"
+
+# Gets all branches from origin
+git fetch origin
+```
 
 
 # Worktree
