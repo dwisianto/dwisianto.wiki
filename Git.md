@@ -330,6 +330,8 @@ One which I use to checkout Pull Requests, or other developer’s work
 git worktree add
 git worktree list
 git worktree remove
+git worktree add -b [branch-name] [path] [remote]/[branch-name]
+git worktree add -b feature-zzz ../feature origin/feature-zzz
 ```
 
 
