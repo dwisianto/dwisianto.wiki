@@ -227,7 +227,36 @@ https://stackoverflow.com/questions/59714347/semi-linear-merge
 
 
 - https://stackoverflow.com/questions/3382679/how-do-i-update-my-bare-repo
-- 
+- https://morgan.cugerone.com/blog/workarounds-to-git-worktree-using-bare-repository-and-cannot-fetch-remote-branches/
+- https://morgan.cugerone.com/blog/how-to-use-git-worktree-and-in-a-clean-way/
+
+
+#### 
+
+In the repository's directory, open up your $GIT_DIR/config file (e.g. .git/config or in my case .bare/config) and add a new line under [remote "origin"]:
+
+```
+fetch = +refs/heads/*:refs/remotes/origin/*
+```
+
+In the event you do not fancy editing manually the configuration file you can also run the following command:
+
+```
+git config remote.origin.fetch "+refs/heads/*:refs/remotes/origin/*" 
+```
+
+Below is an excerpt of the configuration file with the remote.origin.fetch property correctly configured:
+
+```
+[remote "origin"]
+    url = …
+    fetch = +refs/heads/*:refs/remotes/origin/*
+```
+
+Now, any git fetch origin or git worktree add... command will, when necessary, retrieves the remote branches that are missing locally.
+
+
+
 
 # Worktree
 
