@@ -36,4 +36,19 @@ done
 ```
 
 
+```
+export rc="/Users/dwyk/d2/s2/m6/rc/rc23"
+export rc_list=( d23 ac gt ac_path jp pg air )
+for name in ${rc_list[@]} ; do
+    full=${rc}/${name}
+    if [ -f ${full} ]; then
+        echo "[ok]: $full"
+        source $full
+    else
+        echo "[err]: $full"
+    fi
+done
+```
+
+
 # zshrc
