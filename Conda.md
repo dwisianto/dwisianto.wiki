@@ -63,6 +63,134 @@ While this is not exactly "cloning" the base environment, you should be able to 
   - brew install --cask miniforge
 
 
+# Duplication Script
+
+```
+ana_id='og22dash3'
+
+
+#
+#
+#
+reset_=(
+  "conda env remove --name ${ana_id}"
+)
+reset() {
+  nm1=${FUNCNAME[0]}
+  nm0=${nm1:0:1} # first character
+  # echo "#" $nm0 - $nm1 - "$@"
+
+  case "$@" in
+    ${nm0} | ${nm1} )
+      echo "${reset_[0]}"
+    ;;
+    ${nm0}- | ${nm1}- )
+      ${reset_[0]}
+    ;;
+  esac
+}
+
+
+#
+# Anaconda environment
+#
+start_sc0="conda create  --name=${ana_id} -y python==3.9"
+start_sc1="conda install --name=${ana_id} -y -c conda-forge "
+start_=(
+  "${start_sc0}"
+  "${start_sc1} dash pandas numpy matplotlib Werkzeug"
+  "${start_sc1}"
+)
+
+start() {
+  nm1=${FUNCNAME[0]}
+  nm0=${nm1:0:1} # first character
+
+  case "$@" in
+    ${nm0} | ${nm1} )
+      for i in {0..1}
+      do
+        echo " # ${start_[$i]} "
+      done
+    ;;
+    ${nm0}- | ${nm1}- )
+      for i in {0..1}
+      do
+        ${start_[$i]}
+      done
+    ;;
+  esac
+}
+
+#
+# Duplicate
+#
+d_0="${ana_id}.env.yaml"
+d_1="conda env export --name=${ana_id} --from-history "
+duplicate_=(
+  "${d_0}"
+  "${d_1}"
+)
+duplicate() {
+  nm1=${FUNCNAME[0]}
+  nm0=${nm1:0:1} # first character
+
+  case "$@" in
+    ${nm0} | ${nm1} )
+      echo " ${duplicate_[1]}"
+      echo " ${duplicate_[0]}"
+    ;;
+    ${nm0}- | ${nm1}- )
+      echo "# ${duplicate_[1]}"
+      echo "# ${d_0}"
+      ${duplicate_[1]} > ${d_0}
+      echo "# Done"
+    ;;
+  esac
+}
+
+
+#
+#
+#
+c_1="conda env create --name ${ana_id} --file=${d_0}"
+create_=(
+  "${c_1}"
+)
+create() {
+  nm1=${FUNCNAME[0]}
+  nm0=${nm1:0:1} # first character
+
+  case "$@" in
+     ${nm1} | ${nm0} )
+      echo "# ${nm0} : ${nm1} "
+      echo "# ${d_0}"
+      if [ -e ${d_0} ];
+        then
+          echo "# File exists: ${d_0} "
+        else
+          echo "# File missing: ${d_0} "
+      fi
+      echo "${create_[0]}"
+    ;;
+    ${nm1}- | ${nm0}- )
+      ${create_[0]}
+    ;;
+  esac
+}
+
+#
+#
+#
+act() {
+  reset "$@"
+  start "$@"
+  duplicate "$@"
+  create "$@"
+}
+act "$@"
+```
+
 # Env
 
 #### ie39
