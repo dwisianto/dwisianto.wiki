@@ -337,6 +337,14 @@ git worktree add -b feature-zzz ../feature origin/feature-zzz
 
 
 
+# Bundle
+
+```
+git clone --mirror git@some.origin/reponame reponame.git
+cd reponame.git
+git bundle create reponame.bundle --all
+```
+
 # Work
 
 #### d23
