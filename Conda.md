@@ -256,8 +256,10 @@ $jupyter kernelspec uninstall new-env
 ```
 
 
-#### lstudio
+#### Dash
 
-```
+- conda install --name=og22dash3 -y -c conda-forge
+- dash pandas numpy matplotlib Werkzeug 
+- dash-bootstrap-components
+- conda install -y -c conda-forge dash==2.1
 
-```
