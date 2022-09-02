@@ -255,6 +255,12 @@ $jupyter kernelspec uninstall new-env
 - pip install datamodel-code-generator
 ```
 
+```
+conda install -c anytree
+conda install -c treelib
+conda install pydantic
+```
+
 
 #### Dash
 
