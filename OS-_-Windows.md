@@ -39,9 +39,9 @@ echo %DATE%
 ::
 :: [] Constants
 ::
-set d_cmd=L:\_StaffPersonalFolders\MansjurD\d2\s2\c2\pj\og\o2\g22g\run\run.cmd
-set d_key=L:\_StaffPersonalFolders\MansjurD\d2\s2\c2\pj\og\o2\g22g\run\run.doskey
-SET G22G_TST_PATH="L:\_StaffPersonalFolders\MansjurD\d2\s2\c2\pj\og\o2\g22g_\tst"
+set d_cmd=C:\d2\s2\c2\pj\og\o2\g22g\run\run.cmd
+set d_key=C:\d2\s2\c2\pj\og\o2\g22g\run\run.doskey
+SET G22G_TST_PATH="C:\d2\s2\c2\pj\og\o2\g22g_\tst"
 :: doskey G22G_TST_PATH___rmdir = rm -rf %G22G_TST_PATH%
 :: doskey /macrofile=%d_key%
 echo %d_key%
