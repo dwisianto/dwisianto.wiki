@@ -87,7 +87,6 @@ def my_config(request):
 #
 from act.actions import ACT_CONFIG
 
-
 #
 # toolbox
 #
@@ -111,19 +110,19 @@ def pytest_runtest_setup(item):
     # organization by splitting the name with underscore
     name_raw = str(item._request.node.name)
     name_list = name_raw.split("_")
-    name4cat = name_list[1].lower() if len(name_list) > 1 else "" #category
-    name4dir = name_list[2].lower() if len(name_list) > 2 else "" #directory
-    name4act = name_list[3].lower() if len(name_list) > 3 else "" #action
+    name4cat = name_list[1].lower() if len(name_list) > 1 else ""  # category
+    name4dir = name_list[2].lower() if len(name_list) > 2 else ""  # directory
+    name4act = name_list[3].lower() if len(name_list) > 3 else ""  # action
     name4tst = "_".join(name_list[4:]) if len(name_list) > 4 else ""
     name4tst = name4tst.lower()
 
     # full name
-    filename=pathlib.Path(ACT_CONFIG['log_dir'],
-                          name4cat,name4dir,name4act,name4tst,
-                          f"{datetime.datetime.now().strftime('%Y%m%dT_%H%M%S')}.{name_raw}.log"
-                          )
-    pp.pprint( filename )
-    
+    filename = pathlib.Path(ACT_CONFIG['log_dir'],
+                            name4cat, name4dir, name4act, name4tst,
+                            f"{datetime.datetime.now().strftime('%Y%m%dT_%H%M%S')}.{name_raw}.log"
+                            )
+    pp.pprint(filename)
+
     config = item.config
     logging_plugin = config.pluginmanager.get_plugin('logging-plugin')
     logging_plugin.set_log_path(str(filename))
@@ -140,7 +139,7 @@ def my_config(request):
     """
 
     # ds1
-    my_dict = {'time_now':f"{datetime.datetime.now().strftime('%Y%m%dT_%H%M%S')}",
+    my_dict = {'time_now': f"{datetime.datetime.now().strftime('%Y%m%dT_%H%M%S')}",
                'test_name': str(request.function.__name__)
             }
     my_dict.update(ACT_CONFIG)
@@ -148,10 +147,10 @@ def my_config(request):
     #
     # [] environment variables
     #
+    os.environ['JAVA_HOME']  = my_dict['JAVA_HOME']
     os.environ['GRAPH_ROOT'] = my_dict['tool_dir']
 
     return my_dict
-
 ```
 
 ### h2-action
