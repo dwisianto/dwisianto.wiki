@@ -136,7 +136,73 @@ testpaths = tst
 #python_files = actions.py
 #python_functions =  test_*
 ```
+### Hi-Case1
 
+```
+#
+#
+#
+import pytest
+import logging
+LOG = logging.getLogger(__name__)
+
+
+#
+def test_hi_bare_b11_help(my_config):
+     
+    LOG.info(" my_config ")
+    LOG.info( my_config)
+```
+
+### Hi - Case2
+
+```
+import pytest
+import logging
+log = logging.getLogger(__name__)
+
+# @pytest.mark.skip()
+class Test_hello_world_core:
+
+    @pytest.mark.order(11)
+    def test_hello_world_core11_help(self, my_config):
+        log.info(" my_config ")
+        log.info(my_config)
+
+    @pytest.mark.order(12)
+    @pytest.mark.parametrize("num,output", [('a', 'bcd'), ('e', 'fgh')])
+    def test_hello_world_core11_param(self, num, output):
+        log.info(" my_config ")
+        log.info(num)
+        log.info(output)
+
+
+#
+#
+#
+@pytest.mark.skip()
+@pytest.mark.order(after="Test_hello_world_core")
+class Test_hello_world_export:
+
+    @pytest.mark.order(21)
+    def test_hello_world_export21_help(self, my_config):
+        my_argv = []
+        my_argv.append("--config")
+        my_argv.append(str(my_config["main_dir"]))
+        my_argv.append("--workflow")
+        my_argv.append("create_and_export")
+        log.info(my_argv)
+
+
+@pytest.mark.skip()
+@pytest.mark.order(after="Test_hello_world_export")
+class Test_hello_world_import:
+
+    @pytest.mark.order(31)
+    def test_hello_world_import31_help(self, my_config):
+        log.info(my_config)
+        
+```
 
 # Coverage
 
