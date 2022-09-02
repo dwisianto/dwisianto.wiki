@@ -147,3 +147,25 @@ neo() {
 }
 neo "$@"
 ```
+
+# M4
+
+``` neo M4
+act() {
+
+  case "$@" in
+    h | hlp | help )
+      echo "help"
+    ;;
+    cln )
+      echo "cleaning.."
+      find . -name ".cache"
+      find . -name ".pytest_cache"
+      find . -name ".cache" -exec rm -rf {} \;
+      find . -name ".pytest_cache" -exec rm -rf {} \;
+      echo "..done"
+    ;;
+  esac
+}
+act "$@"
+```
