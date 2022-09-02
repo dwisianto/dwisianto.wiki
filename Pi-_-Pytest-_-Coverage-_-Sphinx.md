@@ -2,19 +2,12 @@
 
 # Pytest
 
-## Hi-h2-act
+## Hi
+
+### h1-conftest.py
+
 
 ```
-
-```
-
-### Hi-h1
-
-
-conftest.py
-```
-
-
 #
 #
 #
@@ -86,7 +79,7 @@ def my_config(request):
 
 ```
 
-### Hi-h2
+### h2-conftest
 
 ```
 #
@@ -158,6 +151,110 @@ def my_config(request):
     os.environ['GRAPH_ROOT'] = my_dict['tool_dir']
 
     return my_dict
+
+```
+
+### h2-action
+
+```
+
+
+
+
+#
+# [] Constants
+#
+import os
+import pathlib
+
+
+#
+# [] Constants
+#
+TOP_WORK = pathlib.Path(__file__).parents[1].absolute().__str__()
+TOP_SPACE = pathlib.Path(__file__).resolve().parents[5].absolute().__str__()
+TOP_PROJECT, TOP_TST, TOP_LOT, TOP_EXP = "odiousgraph", "test2", "hi", "h2"
+TOP_LOG, TOP_OUT, TOP_DAT = "log", "out", "dat"
+ACT_CONFIG = {
+    'top_work': TOP_WORK,
+    'top_space': TOP_SPACE,
+    'main_dir': str(os.path.abspath(os.path.join(TOP_SPACE, TOP_PROJECT))),
+    'dat_dir': str(os.path.abspath(os.path.join(TOP_SPACE, TOP_PROJECT + "_", TOP_DAT, TOP_EXP))),
+    'log_dir': str(os.path.abspath(os.path.join(TOP_SPACE, TOP_PROJECT + "-", TOP_TST, TOP_LOT, TOP_EXP))),
+    'out_dir': str(os.path.abspath(os.path.join(TOP_SPACE, TOP_PROJECT + "_", TOP_OUT, TOP_LOT, TOP_EXP))),
+    'tool_dir': os.path.abspath(os.path.join(TOP_SPACE, TOP_PROJECT, 'og', 'ds1')),
+    'JAVA_HOME': os.getenv('JAVA_HOME')
+}
+
+
+
+#
+#
+#
+import pprint
+pp = pprint.PrettyPrinter(indent=4)
+
+def act_info():
+
+    pp.pprint(ACT_CONFIG)
+    print(" top_work  :  {} ".format(TOP_WORK))
+    print(" top_space :  {} ".format( TOP_SPACE))
+    
+
+    
+
+
+#
+#
+#
+def act_init():
+    # OUT Directory
+    for tmp_name in ['out_dir', 'log_dir']:
+        tmp_dir = ACT_CONFIG[tmp_name]
+
+
+#
+#
+#
+import shutil
+def act_reset():
+
+    # OUT Directory
+    for tmp_name in ['out_dir', 'log_dir']:
+        tmp_dir = ACT_CONFIG[tmp_name]
+
+        print( tmp_name + " :  "+ tmp_dir)
+        if not os.path.exists(tmp_dir):
+            continue 
+            
+        print( tmp_name + " (before) : " + str(os.listdir(tmp_dir) ))
+        shutil.rmtree( tmp_dir )
+        os.mkdir( tmp_dir )
+        print( tmp_name + " (after) : " + str(os.listdir(tmp_dir) ))
+        print("\n")
+    
+    
+#
+#
+#
+match_act1 = {
+    'info': act_info,
+    'reset': act_reset,
+    'init': act_init
+    }
+
+#
+#
+#
+import sys
+
+if __name__ == "__main__":
+    pp.pprint("act-action")
+    if len(sys.argv) == 1:
+        pp.pprint( match_act1.keys() )
+    elif len(sys.argv) > 1: 
+        tmp1 = sys.argv[1]
+        match_act1[tmp1]()
 
 ```
 
