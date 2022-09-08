@@ -45,6 +45,12 @@
 - label-studio -h
 
 
+# Anaconda Env
+
+
+
+# Script
+
 ```
 #ANA_ENV=$(which label-studio)
 #LS_BIN=${ANA_ENV}/bin/label-studio
