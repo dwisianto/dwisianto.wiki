@@ -7,20 +7,6 @@
 
 # Quick Starts
 
-
-  - 
-- conda create -y --name myEnv --clone base
-  - conda create --name ls22py39 python==3.9
-  - conda install virtualenv
-  - virtualenv ls22a
-  - pip install label-studio
-  - postgress
-    - https://www.moncefbelyamani.com/how-to-install-postgresql-on-a-mac-with-homebrew-and-lunchy/
-    - https://stackoverflow.com/questions/20170895/mac-virtualenv-pip-postgresql-error-pg-config-executable-not-found
-    - brew install postgres
-    - emacs -nw ~/.zshrc
-      - export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/<current_version>/bin    
-      - export PATH=$PATH:/opt/homebrew/opt/postgres/bin
 - Label Studio Server uses port 8080
   - netstat -nlp | grep 8080
   - lsof -i -P | grep -i "listen"
@@ -58,10 +44,25 @@ export ls_work=~/d/s/w/
 ```
 conda create --name ls22 python==3.9                                                                                                                                                                             
 conda install virtualenv                                                                                                                                                                                         
-virtualenv ls22a                                                                                                                                                                                                 
-                                                                                                                                                                                                                
+virtualenv ls22a                                                                                                                                                                                                                                                                                                                                                         
 
 echo "label-studio --data-dir ./my-dir --username admin@gmail.com --password admin"
+```
+
+
+```
+- conda create -y --name myEnv --clone base
+  - conda create --name ls22py39 python==3.9
+  - conda install virtualenv
+  - virtualenv ls22a
+  - pip install label-studio
+  - postgress
+    - https://www.moncefbelyamani.com/how-to-install-postgresql-on-a-mac-with-homebrew-and-lunchy/
+    - https://stackoverflow.com/questions/20170895/mac-virtualenv-pip-postgresql-error-pg-config-executable-not-found
+    - brew install postgres
+    - emacs -nw ~/.zshrc
+      - export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/<current_version>/bin    
+      - export PATH=$PATH:/opt/homebrew/opt/postgres/bin
 ```
 
 # Script
