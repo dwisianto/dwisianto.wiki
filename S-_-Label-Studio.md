@@ -1,9 +1,4 @@
 
-- [references](#references)
-- [quick start](#quick-start)
-
-
-
 
 # Quick Starts
 
@@ -41,20 +36,14 @@ export ls_work=~/d/s/w/
 
 # Anaconda Env
 
-```
-conda create --name ls22 python==3.9                                                                                                                                                                             
-conda install virtualenv                                                                                                                                                                                         
-virtualenv ls22a                                                                                                                                                                                                                                                                                                                                                         
-
-echo "label-studio --data-dir ./my-dir --username admin@gmail.com --password admin"
-```
 
 
 ```
 - conda create -y --name myEnv --clone base
-  - conda create --name ls22py39 python==3.9
+  - conda create -y --name ls22py39 python==3.9
   - conda install virtualenv
-  - virtualenv ls22a
+  - virtualenv ls22py39a
+  - source ls22py39a/bin/activate
   - pip install label-studio
   - postgress
     - https://www.moncefbelyamani.com/how-to-install-postgresql-on-a-mac-with-homebrew-and-lunchy/
@@ -64,6 +53,12 @@ echo "label-studio --data-dir ./my-dir --username admin@gmail.com --password adm
       - export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/<current_version>/bin    
       - export PATH=$PATH:/opt/homebrew/opt/postgres/bin
 ```
+
+
+```
+echo "label-studio --data-dir ./my-dir --username admin@gmail.com --password admin"
+```
+
 
 # Script
 
