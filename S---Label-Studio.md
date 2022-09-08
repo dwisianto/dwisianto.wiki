@@ -3,10 +3,7 @@
 - [quick start](#quick-start)
 
 
-# References
 
-- datasaur.ai
-  - label-studio vs datasaur.ai
 
 # Quick Starts
 
@@ -48,6 +45,18 @@
 # Anaconda Env
 
 
+```
+
+```
+
+# Bash os
+
+```
+export ls_home=~/d2/s2/w2-/wk-/lstudio22/ls22a
+export LS_HOME=~/d2/s2/w2-/wk-/lstudio22/ls22a
+export LS_CONF=$HOME/.local/share/label-studio
+export ls_work=~/d/s/w/
+```
 
 # Script
 
@@ -205,3 +214,7 @@ for model_name, num_hits in model_hits.items():
     print(f'Accuracy for {model_name}: {acc:.2f}%')
 ```
 
+# References
+
+- datasaur.ai
+  - label-studio vs datasaur.ai
