@@ -42,20 +42,26 @@
 - label-studio -h
 
 
-# Anaconda Env
-
-
-```
-
-```
 
 # Bash os
 
 ```
-export ls_home=~/d2/s2/w2-/wk-/lstudio22/ls22a
 export LS_HOME=~/d2/s2/w2-/wk-/lstudio22/ls22a
 export LS_CONF=$HOME/.local/share/label-studio
+export ls_home=$LS_HOME
+export ls_conf=$LS_CONF
 export ls_work=~/d/s/w/
+```
+
+# Anaconda Env
+
+```
+conda create --name ls22 python==3.9                                                                                                                                                                             
+conda install virtualenv                                                                                                                                                                                         
+virtualenv ls22a                                                                                                                                                                                                 
+                                                                                                                                                                                                                
+
+echo "label-studio --data-dir ./my-dir --username admin@gmail.com --password admin"
 ```
 
 # Script
