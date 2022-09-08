@@ -9,9 +9,6 @@
   - [Pytest Coverage Sphinx](Pi-_-Pytest-_-Coverage-_-Sphinx)
 - Java
 - Services
-  - [Jupyter](pi-_-jupyter)
-  - [Annotation](annotation)
-  - [Airflow](s-_-airflow)
-  - [Neo4J](neo4j)
+  - [Jupyter](pi-_-jupyter) - [Annotation](annotation) - [Airflow](s-_-airflow) - [Neo4J](neo4j)
 - [Research](research)
   - regex
