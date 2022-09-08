@@ -40,10 +40,10 @@ export ls_work=~/d/s/w/
 
 ```
 - conda create -y --name myEnv --clone base
-  - conda create -y --name ls22py39 python==3.9
+  - conda create -y --name ls22py39 python==3.8
   - conda install virtualenv
-  - virtualenv ls22py39a
-  - source ls22py39a/bin/activate
+  - virtualenv ls22py38a
+  - source ls22py38a/bin/activate
   - pip install label-studio
   - postgress
     - https://www.moncefbelyamani.com/how-to-install-postgresql-on-a-mac-with-homebrew-and-lunchy/
