@@ -159,6 +159,10 @@ git push origin --delete <old_name>
 
 
 
+### Git Branch from scratch
+
+- https://stackoverflow.com/questions/34100048/create-empty-branch-on-github
+
 ## Tag
 
 ```
@@ -344,6 +348,9 @@ git clone --mirror git@some.origin/reponame reponame.git
 cd reponame.git
 git bundle create reponame.bundle --all
 ```
+
+# 
+
 
 # Work
 
