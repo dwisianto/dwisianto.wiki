@@ -6,7 +6,7 @@
   - [Git](git)
   - [Conda](conda)
 - Python
-  - [Pytest Coverage Sphinx](Pi-_-Pytest-_-Coverage-_-Sphinx)
+  - [Pytest](Pi-_-Pytest-_-Coverage-_-Sphinx) - [Coverage](Pi-_-Coverage) - [Sphinx](Pi-_-Sphinx)
 - Java
 - Services
   - [Jupyter](pi-_-jupyter) - [Label Studio](s-_-label-studio) - [Airflow](s-_-airflow) - [Neo4J](neo4j)
