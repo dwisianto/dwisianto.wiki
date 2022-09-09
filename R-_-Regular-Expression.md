@@ -1,5 +1,6 @@
 # 
 
+- https://github.com/machinalis
 - https://github.com/learnbyexample/py_regular_expressions
 - https://github.com/asciimoo/exrex
 - [regex-induction](https://stackoverflow.com/questions/616292/is-it-possible-for-a-computer-to-learn-a-regular-expression-by-user-provided-e)
