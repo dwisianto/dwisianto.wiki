@@ -1,5 +1,6 @@
 # 
 
+- [norvig regular expression](https://nbviewer.ipython.org/url/norvig.com/ipython/xkcd1313.ipynb)
 - https://swtch.com/~rsc/regexp/
 - https://github.com/machinalis
 - https://github.com/learnbyexample/py_regular_expressions
