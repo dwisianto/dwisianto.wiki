@@ -1,6 +1,7 @@
 # 
 
 - [history](https://kottke.org/21/07/a-history-of-regular-expressions-and-artificial-intelligence)
+  - https://www.rand.org/content/dam/rand/pubs/research_memoranda/2008/RM704.pdf
 - [norvig regular expression](https://nbviewer.ipython.org/url/norvig.com/ipython/xkcd1313.ipynb)
 - https://swtch.com/~rsc/regexp/
 - https://github.com/machinalis
