@@ -1,5 +1,6 @@
 # 
 
+- https://swtch.com/~rsc/regexp/
 - https://github.com/machinalis
 - https://github.com/learnbyexample/py_regular_expressions
 - https://github.com/asciimoo/exrex
