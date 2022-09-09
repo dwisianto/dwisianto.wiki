@@ -11,4 +11,4 @@
 - Services
   - [Jupyter](pi-_-jupyter) - [Label Studio](s-_-label-studio) - [Airflow](s-_-airflow) - [Neo4J](neo4j)
 - [Research](research)
-  - regex
+  - [regex](r-_-regex)
