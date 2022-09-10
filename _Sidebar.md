@@ -1,6 +1,5 @@
 - [home](home)
-  - [Journey22](journey22)
-    - [jn2208](journey2208)
+  - [Journey](journey22) - [jn22q3](jn22q3)
 - OS
   - [MacOs16](os-_-macbookpro16)
   - [Git](git)
