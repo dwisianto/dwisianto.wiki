@@ -227,6 +227,11 @@ Host git-codecommit.*.amazonaws.com
 
 https://stackoverflow.com/questions/59714347/semi-linear-merge
 
+
+### merge squash
+
+https://stackoverflow.com/questions/36437912/how-to-properly-use-git-merge-squash
+
 # Bare
 
 
