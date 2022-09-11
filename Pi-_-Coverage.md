@@ -14,3 +14,8 @@ coverage html
 "C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" C:\_src\project\htmlcov\index.html
 
 ```
+
+# pytest-cov
+
+- https://921kiyo.com/code-coverage-level-with-pytest-cov/
+- https://improveandrepeat.com/2021/01/python-friday-53-code-coverage-for-pytest/
