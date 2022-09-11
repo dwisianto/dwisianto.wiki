@@ -19,3 +19,4 @@ coverage html
 
 - https://921kiyo.com/code-coverage-level-with-pytest-cov/
 - https://improveandrepeat.com/2021/01/python-friday-53-code-coverage-for-pytest/
+- https://improveandrepeat.com/2021/01/python-friday-53-code-coverage-for-pytest/
