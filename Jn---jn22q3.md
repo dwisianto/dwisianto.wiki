@@ -1,6 +1,9 @@
 ## macos
 
 - /Users/dwyk/d2/s2/m6
+  - /Users/dwyk/d2/s2/m6/wk/d23
+  - conda create --name ie39 --clone base
+  - conda install pytest pytest-order
 - dwisianto.github.io
 - dwisianto.github.io.nlp
 - 
@@ -8,9 +11,6 @@
 
 ## Information Extraction
 
-- conda create --name ie39 --clone base
-- conda install pytest pytest-order
-- 
 
 ## Label Studio
 
