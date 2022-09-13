@@ -12,3 +12,13 @@
   - https://michael-fuchs-sql.netlify.app/
 - https://www.geeksforgeeks.org/affinity-propagation-in-ml-to-find-the-number-of-clusters/
 - 
+
+
+
+# Conda Installation
+
+- https://scikit-learn.org/stable/install.html
+
+```
+conda create -n sklearn-env -c conda-forge scikit-learn
+```
