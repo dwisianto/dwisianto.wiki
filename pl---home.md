@@ -1,0 +1,13 @@
+- [prolog history](http://alain.colmerauer.free.fr/alcol/ArchivesPublications/PrologHistory/19november92.pdf)
+- [the-power-of-prolog](https://github.com/triska/the-power-of-prolog)
+- macos
+- eclipse
+- nlp
+  - https://cs.union.edu/~striegnk/courses/nlp-with-prolog/html/
+  - 
+- ai
+- lisp
+- ma
+- python
+  - https://pbrown.me/blog/quick_gui/
+  - 
