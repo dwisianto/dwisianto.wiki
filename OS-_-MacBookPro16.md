@@ -15,6 +15,8 @@
 - https://benohead.com/blog/2013/07/31/mac-netstat-list-ports-programs/
   - netstat -an -ptcp | grep LISTEN
   - lsof -i -P | grep -i "listen"
+- local ip address
+  - ifconfig | grep inet
 
 ## ToDo
 
