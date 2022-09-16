@@ -10,6 +10,7 @@
 - version
   - Miniforge : brew install miniforge
   - Download from https://repo.anaconda.com/archive/
+- https://stackoverflow.com/questions/58513745/create-virtual-environment-with-all-packages-shown-in-conda-list
 
 
 
