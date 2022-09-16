@@ -8,6 +8,6 @@
   - [Pytest](Pi-_-Pytest-_-Coverage-_-Sphinx) - [Coverage](Pi-_-Coverage) - [Sphinx](Pi-_-Sphinx)
 - Java
 - Services
-  - [Jupyter](pi-_-jupyter) - [Label Studio](s-_-label-studio) - [Airflow](s-_-airflow) - [Neo4J](s-_-neo)
+  - [Jupyter](pi-_-jupyter) - [Label Studio](S-_-label-studio) - [Airflow](S-_-Airflow) - [Neo4J](S-_-Neo)
 - [Research](research)
   - [regex](r-_-regex)
