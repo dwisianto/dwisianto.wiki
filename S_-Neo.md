@@ -2,9 +2,9 @@
 
 ## OpenJdk
 
-Download jdk-11 from https://jdk.java.net/archive/. 
-Jdk-11 is the LTS release according to the oracle roadmap https://www.oracle.com/java/technologies/java-se-support-roadmap.html . 
-Set the JAVA_HOME, JAVA_CMD, PATH and LD_LIBRARY_PATH variables in the .bashrc file ($HOME/.bashrc) 
+- Download jdk-11 from https://jdk.java.net/archive/. 
+- Jdk-11 is the LTS release according to the oracle roadmap https://www.oracle.com/java/technologies/java-se-support-roadmap.html . 
+- Set the JAVA_HOME, JAVA_CMD, PATH and LD_LIBRARY_PATH variables in the .bashrc file ($HOME/.bashrc) 
 
 ```
 export JAVA_HOME=<path>/<to>/jdk11
@@ -16,10 +16,14 @@ export LD_LIBRARY_PATH="$JAVA_HOME/lib:$LD_LIBRARY_PATH"
 ## Bashrc
 
 ```
-export NEO_HOME=$HOME/d/s/m/wk
-export NEO_USER="admin"
-export NEO_PASS="abcde"
+export neo=/loc/to/neo4j
+export NEO_HOME=$neo
+export NEO_USER=neo4j
+export NEO_PASS=neo4j
 export PATH=$NEO_HOME/bin:$PATH
+
+alias neo_="cd $neo"
+alias neo-="$neo/bin/neo4j console & 1>$rc/tmp/n1.log 2>$rc/tmp/n1.err "
 ```
 
 
