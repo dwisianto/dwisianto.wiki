@@ -21,7 +21,7 @@
 - label-studio -db
 - label-studio -p PORT
 - label-studio -h
-
+- [label-studio-ml](https://www.youtube.com/watch?v=43Ph805ukEc)
 
 
 # Bash os
