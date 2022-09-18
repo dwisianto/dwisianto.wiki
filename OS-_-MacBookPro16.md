@@ -159,6 +159,9 @@
 
 ## Database
 
+- brew install --cask dbeaver-community
+- emacs -nw 
+
 ### Postgres
 
 ```
