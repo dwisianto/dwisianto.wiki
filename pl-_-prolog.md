@@ -7,7 +7,12 @@
   - 
 - ai
 - lisp
-- ma
+- rust
+  - https://github.com/mthom/scryer-prolog
 - python
+  - https://github.com/topics/prolog-interpreter
+  - https://github.com/topics/prolog-implementation
+  - https://github.com/evertheylen/logicpy
   - https://pbrown.me/blog/quick_gui/
-  - 
+  
+  
