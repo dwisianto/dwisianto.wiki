@@ -1,15 +1,17 @@
 
-
-
-# Lunar Calendar
+- mbp16
+  - screen sharing
+  - finder go to network
+  - ifconfig | grep inet
+- Lunar Calendar
   - https://www.travelchinaguide.com/intro/focus/calendar.htm
   - https://www.bbgender.com/gregorian-lunar-calendar-converter/
-
-# Courses
-
-- https://bnmin.github.io/nlp2021sp/index.html
-- https://tinman.cs.gsu.edu/~raj/4330/sp20/
-
+- courses
+  - https://bnmin.github.io/nlp2021sp/index.html
+  - https://tinman.cs.gsu.edu/~raj/4330/sp20/
+- Etc
+  - one
+  - two
 
 # slack
 
