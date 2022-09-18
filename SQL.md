@@ -1,4 +1,5 @@
 
+- https://www.cl.cam.ac.uk/teaching/1920/Databases/materials.html
 - https://www.cl.cam.ac.uk/teaching/1920/Databases/relational-tutorial.html#download-hypersql
 - SQL is the backbone of data science and i have actually referred all these platforms to improve my SQL skill
 
