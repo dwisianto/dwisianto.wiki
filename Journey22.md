@@ -9,8 +9,8 @@
 - courses
   - https://bnmin.github.io/nlp2021sp/index.html
   - https://tinman.cs.gsu.edu/~raj/4330/sp20/
-- Etc
-  - one
+- Research
+  - http://plato.asu.edu/guide.html
   - two
 
 
