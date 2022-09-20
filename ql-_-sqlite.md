@@ -6,6 +6,8 @@
 - https://www.tutorialspoint.com/sqlite/index.htm
 - youtube
   - https://www.youtube.com/c/drprventura/videos
+  - [hello sql, dbeaver style](https://www.youtube.com/watch?v=a146s9ncFQA)
+  - 
 
 
 # [sqlitetutorial](https://www.sqlitetutorial.net/)
