@@ -4,6 +4,8 @@
 - https://www.quackit.com/sqlite/tutorial/
 - https://www.w3resource.com/sqlite/sqlite-create-alter-drop-table.php
 - https://www.tutorialspoint.com/sqlite/index.htm
+- dbeaver
+  - https://www.youtube.com/watch?v=LEx96-CkB1Q
 - youtube
   - [drprventura](https://www.youtube.com/c/drprventura/videos)
   - [hello sql, dbeaver style](https://www.youtube.com/watch?v=a146s9ncFQA)
