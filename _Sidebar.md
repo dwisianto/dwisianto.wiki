@@ -4,6 +4,7 @@
   - [MacOs16](os-_-macbookpro16)
   - [Git](git)
   - [Conda](conda)
+- [SQL](sql) - [sqlite](ql-_-sqlite) - [mysql](ql-_-mysql) - [postgres](ql-_-postgres)
 - Python
   - [Pytest](Pi-_-Pytest-_-Coverage-_-Sphinx) - [Coverage](Pi-_-Coverage) - [Sphinx](Pi-_-Sphinx)
 - Java
