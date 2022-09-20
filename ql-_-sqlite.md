@@ -7,6 +7,7 @@
 - youtube
   - https://www.youtube.com/c/drprventura/videos
   - [hello sql, dbeaver style](https://www.youtube.com/watch?v=a146s9ncFQA)
+  - https://www.youtube.com/watch?v=a146s9ncFQA&list=PL-T8yMY05_9B4ko3wjm4fwfMy38sjoebX
   - 
 
 
