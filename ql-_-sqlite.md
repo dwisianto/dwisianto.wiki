@@ -17,8 +17,8 @@
 |-|-|-|-|
 | | | | |
 | | |.tables | |
-| | |.databases | |
-| | | | | 
+| | |.databases | show databases|
+| | | | use dbName | 
 
 ### Create Table
 
