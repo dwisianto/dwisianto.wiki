@@ -4,7 +4,7 @@
 - https://www.quackit.com/sqlite/tutorial/
 - https://www.w3resource.com/sqlite/sqlite-create-alter-drop-table.php
 - https://www.tutorialspoint.com/sqlite/index.htm
-
+- https://github.com/dwisianto/dwisianto/wiki/ql-_-sqlite
 
 
 # [sqlitetutorial](https://www.sqlitetutorial.net/)
