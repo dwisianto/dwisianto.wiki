@@ -354,7 +354,11 @@ cd reponame.git
 git bundle create reponame.bundle --all
 ```
 
-# 
+# Synology
+
+- https://gist.github.com/walkerjeffd/374750c366605cd5123d
+- ~/.rc
+- 
 
 
 # Work
