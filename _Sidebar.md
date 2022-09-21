@@ -1,7 +1,7 @@
 - [home](home)
   - [Journey](journey22) - [jn22q3](jn22q3)
 - OS
-  - [MacOs16](os-_-macbookpro16)
+  - [MacOs16](os-_-macbookpro16) - [bashrc](OS-_-Bashrc)
   - [Git](git)
   - [Conda](conda)
 - [SQL](sql) - [sqlite](ql-_-sqlite) - [mysql](ql-_-mysql) - [postgres](ql-_-postgres)
