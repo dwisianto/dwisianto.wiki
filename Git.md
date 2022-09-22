@@ -363,7 +363,7 @@ git bundle create reponame.bundle --all
 - https://gist.github.com/walkerjeffd/374750c366605cd5123d
 - Set Up User and Folder
   - Create user gituser via Diskstation interface (with File Station and WebDAV privilages)
-  - Add new shared folder called git (located at /volume1/git) with read/write access for gituser and admin. This folder will hold all the repos.
+  - Add new shared folder to hold all repos; which is called git (located at /volume1/d2/s2/g5) with read/write access for gituser and admin. 
   - Install Git Server package via Diskstation
   - Open Git Server and allow gituser permissions
   - Enable SSH access on Diskstation (Control Panel > Terminal & SNMP > Enable SSH Service)
@@ -384,10 +384,10 @@ git bundle create reponame.bundle --all
 - Set Up New Repo on NAS
   - create bare repo as root
   - ssh root@diskstation.local
-  - cd /volume1/git/
-  - git --bare init <repo-name>.git
-  - chown -R gituser:users <repo-name>.git
-  - cd <repo-name>.git
+  - cd /volume1/d2/s2/g5
+  - git --bare init my-repo-name.git
+  - chown -R gituser:users my-repo-name.git
+  - cd my-repo-name.git
   - git update-server-info
   - NOTE: I'm not entirely sure if git update-server-info must be run for each repo or just initially. It seems to work without running this command, but I'm suspcicious that it might cause problems later.
 - git clone ssh://gituser@diskstation.local/volume1/git/<repo-name>.git
