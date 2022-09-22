@@ -359,9 +359,6 @@ git bundle create reponame.bundle --all
 # Synology
 
 - ~/.rc
-- ~/.rc
-- ~/.rc
-
 - https://gist.github.com/walkerjeffd/374750c366605cd5123d
 - Set Up User and Folder
   - Create user gituser via Diskstation interface (with File Station and WebDAV privilages)
@@ -384,7 +381,7 @@ git bundle create reponame.bundle --all
   - chmod 700 .ssh
   - chmod 644 .ssh/authorized_keys
 - Set Up New Repo on NAS
-  - create bare repo as root
+  - create a bare repo as root
   - ssh root@diskstation.local
   - cd /volume1/d2/s2/g5
   - git --bare init my-repo-name.git
@@ -392,9 +389,16 @@ git bundle create reponame.bundle --all
   - cd my-repo-name.git
   - git update-server-info
   - NOTE: I'm not entirely sure if git update-server-info must be run for each repo or just initially. It seems to work without running this command, but I'm suspcicious that it might cause problems later.
-- git clone ssh://gituser@diskstation.local/volume1/git/<repo-name>.git
 
+## Client clone the repository
 
+- git clone ssh://gituser@diskstation.local:portNumber/volume1/d2/s2/g5/repo-name.git
+
+### References
+
+- http://www.heidilux.com/2014/02/setup-git-server-synology-nas/
+- http://blog.osdev.org/git/2014/02/13/using-git-on-a-synology-nas.html 
+- http://stackoverflow.com/questions/20074692/set-up-git-on-a-nas-with-synologys-official-package
 
 # Work
 
