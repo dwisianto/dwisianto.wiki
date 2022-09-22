@@ -12,12 +12,17 @@
 - [merge](#merge)
   - https://stackoverflow.com/questions/59714347/semi-linear-merge
 - rebase
-
 - GuiClient
   - https://aurees.com/
   - smartgit
   - https://gitup.co/
   - https://www.fossmint.com/gui-git-clients-for-mac/
+- GitWeb
+  - gogs : brew install --cask gogs
+- Synology1
+- Synology2
+- Backup
+
 
 ## Bashrc
 
@@ -353,13 +358,20 @@ git worktree add -b feature-zzz ../feature origin/feature-zzz
 
 
 
-# Bundle
+# Backup Bundle
+
+- https://stackoverflow.com/questions/5578270/fully-backup-a-git-repo
 
 ```
 git clone --mirror git@some.origin/reponame reponame.git
 cd reponame.git
 git bundle create reponame.bundle --all
 ```
+
+After that you have a file called reponame.bundle that can be easily copied around. You can then create a new normal git repository from that using git clone reponame.bundle reponame.
+
+Note that git bundle only copies commits that lead to some reference (branch or tag) in the repository. So tangling commits are not stored to the bundle.
+
 
 # Synology
 
