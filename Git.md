@@ -19,9 +19,9 @@
   - https://www.fossmint.com/gui-git-clients-for-mac/
 - GitWeb
   - gogs : brew install --cask gogs
-- Synology1
-- Synology2
-- Backup
+- [Synology1](#synology1)
+- [Synology2](#synology2)
+- [Backup Bundle](#backup-bundle)
 
 
 ## Bashrc
