@@ -1,8 +1,5 @@
 
 
-# 
-
-- https://www.youtube.com/playlist?list=PLcUid3OP_4OVkl8WY9QtdRqPL0i9NrDLi
 
 - https://www.guru99.com/sqlite-tutorial.html
 - https://www.javatpoint.com/sqlite-tutorial
@@ -75,5 +72,8 @@ ORDER BY
 
 
 
+# Tutorial1
 
+# Tutorial2
 
+- https://www.youtube.com/playlist?list=PLcUid3OP_4OVkl8WY9QtdRqPL0i9NrDLi
