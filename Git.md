@@ -13,6 +13,11 @@
   - https://stackoverflow.com/questions/59714347/semi-linear-merge
 - rebase
 
+- GuiClient
+  - https://aurees.com/
+  - smartgit
+  - https://gitup.co/
+  - https://www.fossmint.com/gui-git-clients-for-mac/
 
 ## Bashrc
 
