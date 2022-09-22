@@ -405,6 +405,12 @@ git bundle create reponame.bundle --all
 - http://blog.osdev.org/git/2014/02/13/using-git-on-a-synology-nas.html 
 - http://stackoverflow.com/questions/20074692/set-up-git-on-a-nas-with-synologys-official-package
 
+
+## Synology2
+
+- https://www.stevestreeting.com/2018/11/29/self-hosting-vanilla-git-on-a-synology-nas/
+
+
 # Work
 
 #### d23
