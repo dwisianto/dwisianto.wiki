@@ -195,6 +195,8 @@ email = dwyk@dwyk16.lan
   - pbcopy < id_rsa.pub
 - to list the current configuration
   - git config --list
+- using main instead of master as the default branch
+  - git config --global init.defaultBranch main
 - git clone a project 
   - git clone git@github.com.do:dwisianto/dwisianto.git
 - ~/.ssh/config
