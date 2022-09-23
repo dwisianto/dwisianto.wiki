@@ -4,6 +4,8 @@
 - [commit](#commit)
 - [stash](#stash)
 - [branch](#branch)
+  - [orphan1](#orphan1)
+  - [orphan2](#orphan2)
 - [tag](#tag)
 - [github](#github)
 - [github configuration](#github-configuration)
@@ -169,9 +171,39 @@ git push origin --delete <old_name>
 
 
 
-### Git Branch from scratch
+
+
+
+### Orphan1
+
+Sometimes you want to create a completely empty git branch in a repository (for example for documentation, static site generation etc). Here is how to accomplish this. Replace empty-branch with the branch name you want to create.
+
+```
+git checkout --orphan empty-branch
+git rm -rf .
+git commit --allow-empty -m "root commit"
+git push origin empty-branch
+```
+
+### Orphan2
+
+Git Branch from scratch
 
 - https://stackoverflow.com/questions/34100048/create-empty-branch-on-github
+
+
+November 2021 Update: As of git version 2.27, you can now use git switch --orphan <new branch> to create an empty branch with no history.
+
+Unlike git checkout --orphan <new branch>, this branch won't have any files from your current branch (save for those which git doesn't track).
+
+This should be the preferred way to create empty branches with no prior history.
+
+Once you actually have commits on this branch, it can be pushed to github via git push -u origin <branch name>:
+
+git switch --orphan <new branch>
+git commit --allow-empty -m "Initial commit on orphan branch"
+git push -u origin <new branch>
+
 
 ## Tag
 
