@@ -1,5 +1,10 @@
+# ToDo
 
+- Dan Nguyen, Lorry I. Lokey Visiting Professor in Professional Journalism
+  - https://danwin.com/
+  - http://2015.padjo.org/
 
+# ToC
 
 - https://www.guru99.com/sqlite-tutorial.html
 - https://www.javatpoint.com/sqlite-tutorial
