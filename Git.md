@@ -4,11 +4,10 @@
 - [commit](#commit)
 - [stash](#stash)
 - [branch](#branch)
+  - [new](#new)
+  - [delete](#delete)
   - [orphan1](#orphan1)
   - [orphan2](#orphan2)
-- [tag](#tag)
-- [github](#github)
-- [github configuration](#github-configuration)
 - git fetch
 - git push
 - [merge](#merge)
@@ -16,6 +15,9 @@
   - https://stackoverflow.com/questions/59714347/semi-linear-merge
   - https://www.baeldung.com/ops/git-squash-commits
 - rebase
+- [tag](#tag)
+- [github](#github)
+  - [github configuration](#github-configuration)
 - GuiClient
   - https://aurees.com/
   - smartgit
@@ -78,6 +80,12 @@ gt-all() {
 
 | a| b| c| d|
 |-|-|-|-|
+| | | | |
+| | | | git checkout -b new_branch_name |
+| | | | git checkout branch_name |
+| | | | git switch -c new_branch_name |
+| | | | git switch branch_name |
+| | | | |
 | | | | |
 | | | local | git branch -a|
 | | | local | git branch ---delete myBranch |
