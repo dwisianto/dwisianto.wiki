@@ -1,3 +1,8 @@
+# ToDo
+
+- Michael Hunger 
+- https://neo4j.com/news/good-relationships/
+
 # TOC
 
 ## OpenJdk
