@@ -1,8 +1,9 @@
 
 - rc
 - rc_name
-
-
+- now 
+- now=$(date +"%m_%d_%Y_%M_%S")
+- 
 
 
 # bashrc
