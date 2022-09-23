@@ -12,7 +12,9 @@
 - git fetch
 - git push
 - [merge](#merge)
+  - [squash1](#squash1) - [squash2](#squash2)
   - https://stackoverflow.com/questions/59714347/semi-linear-merge
+  - https://www.baeldung.com/ops/git-squash-commits
 - rebase
 - GuiClient
   - https://aurees.com/
@@ -64,7 +66,7 @@ gt-all() {
 | | | | 
 | | | set-upstream |  
 | | | git push --set-upstream origin ie3ts | 
-| | | merge multiple commits | 
+| | | merge multiple commits : squash | 
 | | | | 
 | | | | 
 
@@ -272,9 +274,16 @@ Host git-codecommit.*.amazonaws.com
 https://stackoverflow.com/questions/59714347/semi-linear-merge
 
 
-### merge squash
+### squash1
 
-https://stackoverflow.com/questions/36437912/how-to-properly-use-git-merge-squash
+> https://stackoverflow.com/questions/36437912/how-to-properly-use-git-merge-squash
+
+### squash2
+
+> https://www.baeldung.com/ops/git-squash-commits
+
+
+
 
 # Bare
 
