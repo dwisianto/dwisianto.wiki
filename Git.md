@@ -210,10 +210,11 @@ This should be the preferred way to create empty branches with no prior history.
 
 Once you actually have commits on this branch, it can be pushed to github via git push -u origin <branch name>:
 
-git switch --orphan <new branch>
+```
+git switch --orphan new_branch
 git commit --allow-empty -m "Initial commit on orphan branch"
-git push -u origin <new branch>
-
+git push -u origin new_branch
+```
 
 ## Tag
 
