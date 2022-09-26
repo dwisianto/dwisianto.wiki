@@ -14,7 +14,11 @@
   - two
 
 
+# September
 
+It's kinda crazy that I use dp, tries, segment trees, Fibonacci heaps, binary search, linked lists, dfs, bfs, Fenwick trees, kmp, top sort, Edmonds-Karp, Floyd-Warshall, backtracking, sieve of Eratosthenes, union-find, Dijkstra's, and bitmasks every day on the job at Google.
+
+Thank goodness these are the kinds of things that are tested in coding interviews. But to be clear, something I never do on the job is glue frontends and backends together with APIs and pass protos around.
 
 # August
 
