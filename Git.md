@@ -2,10 +2,10 @@
 
 - [bashrc](#bashrc)
 - [commit](#commit)
-- [stash](#stash)
+
 - [branch](#branch)
-  - [new](#new)
-  - [delete](#delete)
+  - [new](#branch_new)
+  - [delete](#branch_del)
   - [orphan1](#orphan1)
   - [orphan2](#orphan2)
 - git fetch
@@ -15,7 +15,14 @@
   - https://stackoverflow.com/questions/59714347/semi-linear-merge
   - https://www.baeldung.com/ops/git-squash-commits
 - rebase
+- worktree - worktree1 - worktree2
+  - [list](#worktree-list) [new](#worktree-new) - [del](#worktree-del)
+  - [worktree1](#worktree1) - [worktree2](#worktree2)
+- [bundle](#bundle) 
+  - [list](#worktree-list) [new](#worktree-new) - [del](#worktree-del)
+  - bundle1 - bundle2
 - [tag](#tag)
+- [stash](#stash)
 - [github](#github)
   - [github configuration](#github-configuration)
 - GuiClient
@@ -375,6 +382,27 @@ git fetch origin
 
 # Worktree
 
+
+| | | | |
+|-|-|-|-|
+| | | | |
+| | | | |
+
+# Worktree List
+
+> Link
+
+# Worktree New
+
+> Link 
+
+# Worktree Del
+
+> Link
+
+
+# Worktree1
+
 - https://schustudios.com/blog/git-worktree
 - https://williamdurand.fr/2021/05/05/an-introduction-to-git-worktree/
 - git worktree specific_branch 
@@ -412,9 +440,11 @@ git worktree add -b feature-zzz ../feature origin/feature-zzz
 > https://opensource.com/article/21/4/git-worktree
 
 
-# Backup Bundle
 
-- https://stackoverflow.com/questions/5578270/fully-backup-a-git-repo
+
+# Bundle
+
+> https://stackoverflow.com/questions/5578270/fully-backup-a-git-repo
 
 ```
 git clone --mirror git@some.origin/reponame reponame.git
