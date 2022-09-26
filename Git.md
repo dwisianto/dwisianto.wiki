@@ -21,6 +21,9 @@
 - [bundle](#bundle) 
   - [list](#worktree-list) [new](#worktree-new) - [del](#worktree-del)
   - bundle1 - bundle2
+- [archive](#archive)
+  - archive1 - archive2
+  
 - [tag](#tag)
 - [stash](#stash)
 - [github](#github)
@@ -484,6 +487,14 @@ git bundle create reponame.bundle --all
 After that you have a file called reponame.bundle that can be easily copied around. You can then create a new normal git repository from that using git clone reponame.bundle reponame.
 
 Note that git bundle only copies commits that lead to some reference (branch or tag) in the repository. So tangling commits are not stored to the bundle.
+
+
+
+
+
+# Archive
+
+> https://mindmajix.com/git-tips-tricks
 
 
 # Synology
