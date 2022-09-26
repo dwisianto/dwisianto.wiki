@@ -15,8 +15,8 @@
   - https://stackoverflow.com/questions/59714347/semi-linear-merge
   - https://www.baeldung.com/ops/git-squash-commits
 - rebase
-- worktree - worktree1 - worktree2
-  - [list](#worktree-list) [new](#worktree-new) - [del](#worktree-del)
+- worktree : worktree1 - worktree2
+  - [list](#worktree-list) - [new](#worktree-new) - [add](#worktree-add) - [del](#worktree-del)
   - [worktree1](#worktree1) - [worktree2](#worktree2)
 - [bundle](#bundle) 
   - [list](#worktree-list) [new](#worktree-new) - [del](#worktree-del)
@@ -385,7 +385,10 @@ git fetch origin
 
 | | | | |
 |-|-|-|-|
-| | | | |
+| list | | | git worktree list |
+| new | | | |
+| del | | | |
+| add | | | git worktree ../brach_dir branch_name |
 | | | | |
 
 # Worktree List
@@ -395,6 +398,10 @@ git fetch origin
 # Worktree New
 
 > Link 
+
+# Worktree Add
+
+> Linke
 
 # Worktree Del
 
@@ -439,6 +446,28 @@ git worktree add -b feature-zzz ../feature origin/feature-zzz
 
 > https://opensource.com/article/21/4/git-worktree
 
+
+# Worktree3
+
+
+
+One obvious use is to simultaneously compare the behavior (not source) of different versions - for example different versions of a web site or just a web page.
+
+I tried this out locally.
+- create a directory page1.
+- inside create the directory src and git init it.
+- in src create page1.html with a little content and commit it.
+- $ git branch ver0
+- $ git worktree add ../V0 ver0
+- in src master add more text to page1.html and commit it.
+- $ git branch sty1
+- edit page1.html in the sty1 branch (add some distinctive CSS style) and add commit it.
+- $ git worktree add ../S1 sty1
+
+You can now use a web browser to open and view these 3 versions simultaneously:
+- ..\page1\src\page1.html // whatever git has as current
+- ..\page1\V0\page1.html // the initial version
+- ..\page1\S1\page1.html // the experimentally styled version
 
 
 
