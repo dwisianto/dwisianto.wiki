@@ -304,7 +304,7 @@ https://stackoverflow.com/questions/59714347/semi-linear-merge
 - https://morgan.cugerone.com/blog/how-to-use-git-worktree-and-in-a-clean-way/
 
 
-#### Short-term soluction
+#### Short-term solution
 
 In the repository's directory, open up your $GIT_DIR/config file (e.g. .git/config or in my case .bare/config) and add a new line under [remote "origin"]:
 
@@ -406,6 +406,10 @@ git worktree add -b [branch-name] [path] [remote]/[branch-name]
 git worktree add -b feature-zzz ../feature origin/feature-zzz
 ```
 
+
+# Worktree2
+
+> https://opensource.com/article/21/4/git-worktree
 
 
 # Backup Bundle
