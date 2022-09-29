@@ -38,9 +38,9 @@
 - [Synology1](#synology1)
 - [Synology2](#synology2)
 - [Backup Bundle](#backup-bundle)
-- ToDo
+- ToDo: GitFlow
   - [git flow](https://nvie.com/posts/a-successful-git-branching-model/)
-  - 
+  - https://danielkummer.github.io/git-flow-cheatsheet/
 
 
 ## Bashrc
