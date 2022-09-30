@@ -4,6 +4,9 @@
 - https://www.sqlitetutorial.net/
 - 
 
+# DBeaver
+
+- https://stackoverflow.com/questions/56561439/how-can-i-export-dbeaver-connection-configurations
 
 # References
 
