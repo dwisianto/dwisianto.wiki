@@ -25,7 +25,7 @@
   - archive1 - archive2
   
 - [tag](#tag)
-- [stash](#stash)
+- [stash](#stash) - [stash-patch](#stash-patch)
 - [github](#github)
   - [github configuration](#github-configuration)
 - GuiClient
@@ -539,11 +539,15 @@ Note that git bundle only copies commits that lead to some reference (branch or 
 
 
 
+# Stash
 
+https://gist.github.com/jioo/eebe4c39d800baf99c0db703ded4842c
 
 # Archive
 
 > https://mindmajix.com/git-tips-tricks
+
+
 
 
 # Synology
