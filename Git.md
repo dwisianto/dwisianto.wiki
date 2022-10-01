@@ -1,8 +1,8 @@
 # Git
 
+- [routine matter](#routine)
 - [bashrc](#bashrc)
 - [commit](#commit)
-
 - [branch](#branch)
   - [new](#branch_new)
   - [delete](#branch_del)
@@ -43,6 +43,38 @@
   - https://danielkummer.github.io/git-flow-cheatsheet/
   - https://gist.github.com/JamesMGreene/cdd0ac49f90c987e45ac
 
+
+## Routine
+
+### Config
+
+```
+git config -e
+```
+
+### Init
+
+```
+git clone _bare master
+cd master
+git worktree add ../local_dir remote_branch_name
+git worktree remove ../local_dir
+git worktree prune
+```
+
+### Bare
+
+> https://blog.jasonmeridth.com/posts/git-clone-mirror-vs-git-clone-bare/
+
+```
+da
+```
+
+### Bundle
+
+```
+git bundle
+```
 
 ## Bashrc
 
@@ -310,6 +342,10 @@ https://stackoverflow.com/questions/59714347/semi-linear-merge
 
 # Bare
 
+> https://saraford.net/2017/03/03/how-to-create-your-own-local-git-remote-repo-thats-not-hosted-on-a-git-server-bare-option-062/
+
+# Bare1
+
 
 ## Clean Bare Repo
 
@@ -392,11 +428,16 @@ git fetch origin
 
 | | | | |
 |-|-|-|-|
+| | | | |
 | list | | | git worktree list |
 | new | | | |
+| add | | | git worktree add ../brach_dir branch_name |
+| | | | git worktree add -b [branch-name] [path] [remote]/[branch-name] |
+| | | | git worktree add -b feature-zzz ../feature origin/feature-zzz |
 | del | | | |
-| add | | | git worktree ../brach_dir branch_name |
+| prune | | | git worktree prune list |
 | | | | |
+
 
 # Worktree List
 
