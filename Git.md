@@ -64,11 +64,13 @@ git worktree prune
 
 ### Bare
 
-> https://blog.jasonmeridth.com/posts/git-clone-mirror-vs-git-clone-bare/
-
-```
-da
-```
+- creating a bare repo from a master repo
+  - git clone --mirror master _bare_new
+  - git clone --bare
+  - git clone --miror
+  - mirror implies bare
+  - https://blog.jasonmeridth.com/posts/git-clone-mirror-vs-git-clone-bare/
+  
 
 ### Bundle
 
