@@ -52,18 +52,11 @@
 git config -e
 ```
 
-### Init
 
-```
-git clone _bare master
-cd master
-git worktree add ../local_dir remote_branch_name
-git worktree remove ../local_dir
-git worktree prune
-```
+### Bare & master
 
-### Bare
-
+- from a bare repo to a master repo
+  - git clone _bare master
 - creating a bare repo from a master repo
   - git clone --mirror master _bare_new
   - git clone --bare
@@ -71,6 +64,14 @@ git worktree prune
   - mirror implies bare
   - https://blog.jasonmeridth.com/posts/git-clone-mirror-vs-git-clone-bare/
   
+### Worktree
+
+```
+cd master
+git worktree add ../local_dir remote_branch_name
+git worktree remove ../local_dir
+git worktree prune
+```
 
 ### Bundle
 
