@@ -13,6 +13,9 @@
   - http://plato.asu.edu/guide.html
   - two
 
+# October
+
+- https://research.utk.edu/oried/2022/09/29/qa-with-artificial-intelligence-expert-lynne-parker/
 
 # September
 
