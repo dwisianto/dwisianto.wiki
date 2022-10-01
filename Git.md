@@ -39,6 +39,7 @@
 - [Synology2](#synology2)
 - [Backup Bundle](#backup-bundle)
 - ToDo: GitFlow
+  - https://docs.gitlab.com/ee/topics/gitlab_flow.html
   - [git flow](https://nvie.com/posts/a-successful-git-branching-model/)
   - https://danielkummer.github.io/git-flow-cheatsheet/
   - https://gist.github.com/JamesMGreene/cdd0ac49f90c987e45ac
