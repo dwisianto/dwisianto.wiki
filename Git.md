@@ -47,14 +47,27 @@
 
 ## Routine
 
-### Config
+### structure
+
+- _bare    : working bare directory
+- _info    : ln -s master/readme.md _info
+- _bundle  :
+- _archive : zip bundle without history
+- _stash   :
+- dot_git
+  - echo "gitdir: ./_bare" >> .git
+
+
+
+### bundle - bare -  master - bundle
+
 
 ```
-git config -e
+time_now=$(date +"%Y_%M_%S_%m_%d")
+git clone --mirror _bundle/b_latest _bare
+git clone _bare master
+cd master; git bundle create ../_bundle/b${time_now} --all
 ```
-
-
-### Bare & master
 
 - from a bare repo to a master repo
   - git clone _bare master
@@ -64,21 +77,23 @@ git config -e
   - git clone --miror
   - mirror implies bare
   - https://blog.jasonmeridth.com/posts/git-clone-mirror-vs-git-clone-bare/
-  
+
+
 ### Worktree
+
 
 ```
 cd master
+git config -e
 git worktree add ../local_dir remote_branch_name
+git worktree list
 git worktree remove ../local_dir
 git worktree prune
 ```
 
-### Bundle
 
-```
-git bundle
-```
+  
+
 
 ## Bashrc
 
