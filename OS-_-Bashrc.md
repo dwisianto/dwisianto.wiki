@@ -1,9 +1,13 @@
 
 - rc
 - rc_name
-- now 
-- now=$(date +"%m_%d_%Y_%M_%S")
-- 
+- time_now 
+  - time_now=$(date +"%m_%d_%Y_%M_%S")
+- date date_str
+  - emacs -nw $rc/os.sh
+  - export date_str='+"%Y_%M_%S_%m_%d"'
+  - echo ${date_str}
+  - echo $(date ${date_str})
 
 
 # bashrc
