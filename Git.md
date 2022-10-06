@@ -61,11 +61,8 @@
 
 ### RC
 
-- date date_str
-  - emacs -nw $rc/os.sh
-  - export date_str='+"%Y_%M_%S_%m_%d"'
-  - echo ${date_str}
-  - echo $(date ${date_str})
+alias gt-bd-new='git bundle create ../_bundle/b$(date +"%Y_%M_%S_%m_%d") --all'
+
 
 
 ### bundle - bare -  master - bundle
