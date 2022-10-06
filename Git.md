@@ -47,6 +47,8 @@
 
 ## Routine
 
+
+
 ### structure
 
 - _bare    : working bare directory
@@ -57,6 +59,13 @@
 - dot_git
   - echo "gitdir: ./_bare" >> .git
 
+### RC
+
+- date date_str
+  - emacs -nw $rc/os.sh
+  - export date_str='+"%Y_%M_%S_%m_%d"'
+  - echo ${date_str}
+  - echo $(date ${date_str})
 
 
 ### bundle - bare -  master - bundle
@@ -96,6 +105,8 @@ git worktree prune
 
 
 ## Bashrc
+
+
 
 ```
 #                                                                               
