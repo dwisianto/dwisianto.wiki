@@ -8,6 +8,10 @@
   - export date_str='+"%Y_%M_%S_%m_%d"'
   - echo ${date_str}
   - echo $(date ${date_str})
+- date_val & date_str
+  - export date_val='%Y%m%d_%H%S'
+  - alias date_str='date +${date_val}'
+
 
 
 # bashrc
