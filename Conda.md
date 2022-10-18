@@ -204,7 +204,7 @@ act "$@"
 
 ```
 # create environment only from Conda Forge
-conda create -n jpl39a --override-channels -c conda-forge jupyter nb_conda_kernels python=3.9
+conda create -n jpl39a --override-channels -c conda-forge jupyter jupyterlab nb_conda_kernels python=3.9 -y
 
 # activate
 conda activate -n jpl39a
