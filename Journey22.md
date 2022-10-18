@@ -11,7 +11,7 @@
   - https://tinman.cs.gsu.edu/~raj/4330/sp20/
 - Research
   - http://plato.asu.edu/guide.html
-  - two
+  - https://users.cs.duke.edu/~rongge/research.html
 
 # October
 
