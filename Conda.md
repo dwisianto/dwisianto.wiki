@@ -1,7 +1,8 @@
 
-- [routine](#routine)
+- [routine](#routine) [r1](#routine1) - [r2](#routine2)
 - [configuration)(#configuration)
 - [miniforge](#miniforge)
+- [jupyterlab](#jupyterlab)
 - Envs
   - [ie](#ie)
   - [pydanctic](#pydantic)
@@ -15,7 +16,7 @@
 
 
 
-## Routine
+## Routine1
 
 ```
 conda info
