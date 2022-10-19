@@ -41,8 +41,12 @@ https://go.neo4j.com/download-thanks.html?edition=community&release=4.4.6&flavou
 ```
 
 1.  Expand the package into the desired installation directory $NEO. 
-
 1.  Move all JAR files from the $NEO/labs to the $NEO/plugins subdirectory.
+  - read the $NEO/labs/readme.md
+  - Modify the $NEO/conf/neo4j.conf
+    - By default only procedures that don't use low-level APIs are enabled. 
+    - To enable all APOC procedures
+    - dbms.security.procedures.unrestricted=apoc.*
 
 ```
 cp $NEO/labs/apoc-4.3.0.0-core.jar $NEO/plugins/
@@ -55,6 +59,7 @@ cp $NEO/labs/apoc-4.3.0.0-core.jar $NEO/plugins/
 ```
 
 1. create the file **$NEO/conf/apoc.conf** containing the lines
+
 ```
 apoc.import.file.enabled=true
 apoc.export.file.enabled=true
