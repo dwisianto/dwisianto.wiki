@@ -5,7 +5,14 @@
 - http://www.cs.yale.edu/homes/vishnoi/Publications_files/approx-survey.pdf
 - passwd:dohwAj-serkiw-4gamny
 
-- Convex Matrix Factorization
+
+### Convex Factorization Machine
+
+- https://mblondel.org/
+- https://mblondel.org/publications/mblondel-ecmlpkdd2015.pdf
+
+### Convex Matrix Factorization
+
 - https://www.quora.com/Why-is-the-matrix-factorization-optimization-function-in-recommender-systems-not-convex
 ```
 The reason is that it is a non-constant function with more than one global minima. 
