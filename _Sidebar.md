@@ -8,5 +8,5 @@
 - Java
 - Services
   - [Jupyter](pi-_-jupyter) - [Label Studio](S-_-label-studio) - [Airflow](S-_-Airflow) - [Neo4J](S-_-Neo)
-- [Research](research)
-  - [regex](r-_-regex)
+- [Research](research) - [regex](r-_-regex)
+  - [opt](r-_-opt) - [cvx](r-_-cvx) - [cvx_non](r-_-cvx-non)
