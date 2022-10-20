@@ -1,9 +1,12 @@
-# ToDo
-
-- Michael Hunger 
-- https://neo4j.com/news/good-relationships/
-
 # TOC
+
+- neosemantics
+  - https://github.com/neo4j-labs/neosemantics
+- ToDo
+  - Michael Hunger 
+  - https://neo4j.com/news/good-relationships/
+
+
 
 ## OpenJdk
 
@@ -193,3 +196,9 @@ act() {
 }
 act "$@"
 ```
+
+## Neosemantics
+
+- https://neo4j.com/labs/neosemantics/
+- https://neo4j.com/labs/neosemantics/4.3/
+- https://github.com/neo4j-labs/neosemantics/releases
