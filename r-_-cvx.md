@@ -10,7 +10,9 @@
 - https://convex-optimization.github.io/
 - http://www.cs.yale.edu/homes/vishnoi/Publications_files/approx-survey.pdf
 - passwd:dohwAj-serkiw-4gamny
-
+- http://www.ifp.illinois.edu/~angelia/
+- https://sites.google.com/view/philpare
+- https://cauribe.rice.edu/elec570/
 
 ### Convex Factorization Machine
 
