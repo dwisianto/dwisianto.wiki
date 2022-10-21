@@ -12,6 +12,8 @@
 - Research
   - http://plato.asu.edu/guide.html
   - https://users.cs.duke.edu/~rongge/research.html
+- piano
+  - http://www.juliawu.me/about/#Voltaire
 
 # October
 
