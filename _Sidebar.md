@@ -1,12 +1,12 @@
 - [home](home)
   - [Journey](journey22) - [jn22q3](jn22q3)
 - OS - [win](OS-_-Windows) - [mac](os-_-macbookpro16) - [rc](OS-_-Bashrc)
-  - [Git](git) - [Conda](conda)
+  - [Git](git) - [Conda](conda) - [Jupyter](pi-_-jupyter)
 - [SQL](sql) - [sqlite](ql-_-sqlite) - [mysql](ql-_-mysql) - [postgres](ql-_-postgres)
 - Python
   - [Pytest](Pi-_-Pytest-_-Coverage-_-Sphinx) - [Coverage](Pi-_-Coverage) - [Sphinx](Pi-_-Sphinx)
 - Java
-- Services
-  - [Jupyter](pi-_-jupyter) - [Label Studio](S-_-label-studio) - [Airflow](S-_-Airflow) - [Neo4J](S-_-Neo)
+- Services - [neo](S-_-Neo) - [neo](s-_-neo_semantic)
+   - [Label Studio](S-_-label-studio) - [Airflow](S-_-Airflow) 
 - [Research](research) - [regex](r-_-regex)
   - [opt](r-_-opt) - [cvx](r-_-cvx) - [cvx_non](r-_-cvx-non)
