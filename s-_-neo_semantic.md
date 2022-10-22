@@ -9,9 +9,9 @@
       - [m1](https://www.youtube.com/watch?v=NQqWBnyQlS4)
       - [m2](https://www.youtube.com/watch?v=NQqWBnyQlS4)
       
-| | | |
-|-|-|-|
-| | | |
-| | | |
-| | | |
-| | | |
+| goingmeta | | | |
+|-|-|-|-|
+| [m1](https://www.youtube.com/watch?v=NQqWBnyQlS4) | [gh1](https://github.com/jbarrasa/goingmeta/tree/main/session1) | Session 1 [Feb 1, 2022]: Cypher and SPARQL on the British Library catalog | |
+| m2 | | | |
+| m3 | | | |
+| m4 | | | |
