@@ -8,8 +8,10 @@
     - [gh](https://github.com/jbarrasa/goingmeta)
       - [m1](https://www.youtube.com/watch?v=NQqWBnyQlS4)
       - [m2](https://www.youtube.com/watch?v=NQqWBnyQlS4)
+- [srl_mix](https://www.youtube.com/playlist?list=PLrn6fBguNT5PYEErcRxk2pOyBgkKgulx2)
+
       
-| goingmeta | | | |
+| | | [goingmeta](https://github.com/jbarrasa/goingmeta) | |
 |-|-|-|-|
 | [m1](https://www.youtube.com/watch?v=NQqWBnyQlS4) | [gh1](https://github.com/jbarrasa/goingmeta/tree/main/session1) | Session 1 [Feb 1, 2022]: Cypher and SPARQL on the British Library catalog | |
 | m2 | | | |
@@ -19,7 +21,7 @@
 
 
 British Library SPARQL: [https://bnb.data.bl.uk/flint-sparql](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbjZLNFBUeHNuZnJUWTYxUnJob1NlYjQybjNBUXxBQ3Jtc0tsNmFJYzdKNFRhVEtPRk9CR0tOd2RGTDItRG5sbDhBd3gyOHZkcnUtMjdJaDNyRjY4RmxQLXEtZFRwcVplZU94Z0V2Vm9kdE5qbXEzQ3dGNHRJNFNTWERNWm5neVBsSEVBTmY2MWp1alpra2ZhNXJWVQ&q=https%3A%2F%2Fbnb.data.bl.uk%2Fflint-sparql&v=NQqWBnyQlS4)
-Code: [https://github.com/jbarrasa/goingmeta](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbl84TExTVmhOVU1aZTRJS3JLS1Z4ZFVwcEpsUXxBQ3Jtc0trMjk2NUZMNGZMZTNlN2pXWWJweGxZWWVrMzJoOVIzMDRGN2NqMkFkbzZXOWc3LTNoTzZWM1NRLV9LY2lmMzYwR0FCb2NCNkZXN3VGZDcyM2h3TVluMjgwdDRjQUxRb21nQmJVbTBaV211R2lyQXhITQ&q=https%3A%2F%2Fgithub.com%2Fjbarrasa%2Fgoingmeta&v=NQqWBnyQlS4)
+Code: [](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbl84TExTVmhOVU1aZTRJS3JLS1Z4ZFVwcEpsUXxBQ3Jtc0trMjk2NUZMNGZMZTNlN2pXWWJweGxZWWVrMzJoOVIzMDRGN2NqMkFkbzZXOWc3LTNoTzZWM1NRLV9LY2lmMzYwR0FCb2NCNkZXN3VGZDcyM2h3TVluMjgwdDRjQUxRb21nQmJVbTBaV211R2lyQXhITQ&q=https%3A%2F%2Fgithub.com%2Fjbarrasa%2Fgoingmeta&v=NQqWBnyQlS4)
 
 Follow Jesús: [https://twitter.com/BarrasaDV](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbUpmYVUxQVA0R1BnemliUE1ka2JpUXBBZEIyUXxBQ3Jtc0ttSUprdVNJZ1M0cnhxODhHR19zQngwRzI1YlpYcDV2c3Y2dmVjMlVBX2Q1d25GM0t4aFc2TVNuMkhuXzFNRjdtMTd6aHdrZzd3Y2FPa05KbnN0Nkxyb1BmTVQwN2RQLWQ5Q2RtVlZFODNxRG53ZG5Hbw&q=https%3A%2F%2Ftwitter.com%2FBarrasaDV&v=NQqWBnyQlS4)
 Jesús blog: [https://jbarrasa.com/](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbkJ0LWExRmpfZDB6S0xfSi00R0pmTENIczJaUXxBQ3Jtc0tsZ2JETFJkd29NVGNrcm1MbWJEZHZNOWt0dnVULXAxbnRCTDBkdlk1MHBZTExVNXFCYmNYMTN4SXhkOHBXdk9EY1A5Mk1wZktJbUVqeG9OWjNUMWc2SENsRDhRaUNINGNCZV94U1BORmNCbEwzMG5NNA&q=https%3A%2F%2Fjbarrasa.com%2F&v=NQqWBnyQlS4) 
