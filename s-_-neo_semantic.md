@@ -9,6 +9,7 @@
       - [m1](https://www.youtube.com/watch?v=NQqWBnyQlS4)
       - [m2](https://www.youtube.com/watch?v=NQqWBnyQlS4)
 - [srl_mix](https://www.youtube.com/playlist?list=PLrn6fBguNT5PYEErcRxk2pOyBgkKgulx2)
+- https://www.cs.ox.ac.uk/people/dan.olteanu/
 
       
 | | | [goingmeta](https://github.com/jbarrasa/goingmeta) | |
