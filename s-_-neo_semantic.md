@@ -11,11 +11,17 @@
 - [srl_mix](https://www.youtube.com/playlist?list=PLrn6fBguNT5PYEErcRxk2pOyBgkKgulx2)
 - https://www.cs.ox.ac.uk/people/dan.olteanu/
 
+
+
       
-| | | [goingmeta](https://github.com/jbarrasa/goingmeta) | |
+- [goingmeta](https://github.com/jbarrasa/goingmeta)
+- Session 1 [Feb 1, 2022]: Cypher and SPARQL on the British Library catalog  [yt1](https://www.youtube.com/watch?v=NQqWBnyQlS4) [gh1](https://github.com/jbarrasa/goingmeta/tree/main/session1) 
+- Session 2 [Mar 1, 2022]: Semantic search. A worked example [yt2](https://www.youtube.com/watch?v=y6eCKIRsA64) [gh1](https://github.com/jbarrasa/goingmeta/tree/main/session1) 
+
+
+
+| | |  | |
 |-|-|-|-|
-| [m1](https://www.youtube.com/watch?v=NQqWBnyQlS4) | [gh1](https://github.com/jbarrasa/goingmeta/tree/main/session1) | Session 1 [Feb 1, 2022]: Cypher and SPARQL on the British Library catalog | |
-| m2 | | | |
 | m3 | | | |
 | m4 | | | |
 
