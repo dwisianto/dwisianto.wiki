@@ -1,6 +1,8 @@
 
 - https://airflowsummit.org/slides/j2-Ensuring-your-DAGs-work-before-going-to-production.pdf
-- 
+- drag-and-drop
+  - https://developer.ibm.com/articles/create-ai-pipelines-using-elyra-and-apache-airflow/
+  - https://stackoverflow.com/questions/61881956/why-airflow-does-not-have-features-for-building-dags-and-tasks-with-uis-like-dra
 
 
 ## Installation
