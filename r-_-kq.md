@@ -1,0 +1,2 @@
+- JSON-LD serialisation format
+- https://linked.art/
