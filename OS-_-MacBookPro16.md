@@ -157,6 +157,16 @@
 
 ## Java
 
+- https://gist.github.com/productinfo/ac0af7e776cd40aa7dbf62e08af807e3
+
+```
+brew update
+brew info java11
+brew install java11
+```
+
+
+
 ## Database
 
 - brew install --cask dbeaver-community
