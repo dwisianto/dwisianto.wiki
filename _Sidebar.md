@@ -6,7 +6,8 @@
 - Python
   - [Pytest](Pi-_-Pytest-_-Coverage-_-Sphinx) - [Coverage](Pi-_-Coverage) - [Sphinx](Pi-_-Sphinx)
 - Java
-- Services - [neo](S-_-Neo) - [neo](s-_-neo_semantic)
+- Services - [neo](S-_-Neo) - [neos](s-_-neo_semantic)
    - [Label Studio](S-_-label-studio) - [Airflow](S-_-Airflow) 
 - [Research](research) - [regex](r-_-regex)
+  - [kq](r-_-kq)
   - [opt](r-_-opt) - [cvx](r-_-cvx) - [cvx_non](r-_-cvx-non)
