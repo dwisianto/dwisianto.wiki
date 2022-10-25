@@ -21,6 +21,14 @@ export PATH=$HOME/bin:$JAVA_HOME/bin:$PATH
 export LD_LIBRARY_PATH="$JAVA_HOME/lib:$LD_LIBRARY_PATH"
 ```
 
+## Homebrew
+
+```
+brew update
+brew info jdk11
+brew install jdk11
+```
+
 ## Bashrc
 
 ```
