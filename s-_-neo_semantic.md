@@ -14,7 +14,9 @@
 
 
       
-- [goingmeta](https://github.com/jbarrasa/goingmeta)
+
+# [goingmeta](https://github.com/jbarrasa/goingmeta)
+
 - Session 1 [Feb 1, 2022]: Cypher and SPARQL on the British Library catalog  [yt1](https://www.youtube.com/watch?v=NQqWBnyQlS4) [gh1](https://github.com/jbarrasa/goingmeta/tree/main/session1) 
   - British Library SPARQL: [https://bnb.data.bl.uk/flint-sparql](https://bnb.data.bl.uk/flint-sparql)
   - Code: [](https://github.com/jbarrasa/goingmeta/tree/main/session1)
@@ -22,6 +24,9 @@
   - Jesús blog: [https://jbarrasa.com/]() 
   - Ontologies in Neo4j: Semantics and Knowledge Graphs: [https://neo4j.com/blog/ontologies-in-...]()
   - neosemantics: [https://neo4j.com/labs/neosemantics/](https://neo4j.com/labs/neosemantics/)
+  - https://corese.inria.fr/
+  - https://fr.dbpedia.org/sparqlEditor/index.html  
+  - https://www.bl.uk/collection-metadata/downloads
 - Session 2 [Mar 1, 2022]: Semantic search. A worked example [yt2](https://www.youtube.com/watch?v=y6eCKIRsA64) [gh1](https://github.com/jbarrasa/goingmeta/tree/main/session1) 
 
 
