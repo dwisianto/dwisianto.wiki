@@ -1,13 +1,13 @@
 # TOC
 
+- M1mac
+  - https://astr0baby.wordpress.com/2021/06/26/compiling-and-running-native-neo4j-on-apple-m1-arm64/
 - neosemantics
   - https://github.com/neo4j-labs/neosemantics
 - ToDo
   - Michael Hunger 
   - https://neo4j.com/news/good-relationships/
-
-
-
+ 
 ## OpenJdk
 
 - Download jdk-11 from https://jdk.java.net/archive/. 
