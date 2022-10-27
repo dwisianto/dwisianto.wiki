@@ -260,3 +260,13 @@ sudo softwareupdate --install --agree-to-license -aR
 ```
 
 ```
+
+
+# Java
+
+## Jdk11
+
+## Maven
+
+## Neo
+
