@@ -3,6 +3,7 @@
 - [ToDo](#todo)
   - [alex-mac-setup](https://github.com/alexramirez/mac-setup)
   - [mac-setup](https://sourabhbajaj.com/mac-setup)
+  - [wilsonmar](https://wilsonmar.github.io/)
 - [Core](#core)
   - [Utilities](#utilities)
 - [cloud](#cloud)
@@ -32,10 +33,14 @@
 
 ## Core 
 
+- 
 - Homebrew
   - Homebrew for multiuser
     - https://www.codejam.info/2021/11/homebrew-multi-user.html
   - homebrew 
+    - which brew
+    - brew --repository
+    - brew updated
   - Mac App Store 
     - mas
     - brew install mas
@@ -190,4 +195,68 @@ $ brew search slack                     # Searches all known Casks for a partial
 $ brew info --cask slack                # Displays information about the given Cask
 $ brew install --cask slack             # Install the given cask.
 $ brew cleanup    
+```
+
+# mas
+
+- mas
+- mas upgrade
+
+
+# xcode
+
+
+The executables from Apple are installed two separate ways. Each has a separate install procedure. Imagine a Venn diagram of overlapping circles:
+- CommandLineTools at /Library/Developer/CommandLineTools
+- Xcode IDE at ~/Applications/Xcode.app
+- https://wilsonmar.github.io/xcode/#xcode-ide-upgrade
+
+
+Xcode is Apple’s free IDE developers use to create custom programs for all Apple devices (macOS, iPhone, iPad, Apple Watch). Increasingly, Machine Learning developers are using the Swift language.
+
+Because XCode.app is very large (several Gigabytes), developers who do not create Apple programs can save disk space by not installing it. Instead, they install just the CommandLineTools needed by Homebrew and others.
+
+## xcode1
+
+- wilsonmar.github.io
+  - To verify XCode CLI install:
+    - /usr/bin/xcodebuild -version 
+    - xcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance
+  - xcode-select --install
+    - xcode-select -p
+    - 
+- softwareupdate --list
+
+
+
+## xcode2
+
+- https://gist.github.com/dcondrey/fec86d6ecedaf37c622cc4d9ba5c5413
+
+```
+# Install Command-line tools as dependency for Homebrew
+xcode-select --install # Sets the development directory path to /Library/Developer/CommandLineTools
+
+# Install Homebrew
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+# Install Mas (command-line interface for Mac App Store)
+brew install mas
+
+# Search for Xcode showing only the first 5 results
+mas search xcode | head -5
+# Install Xcode using App ID
+mas install 497799835 # The appid for Xcode shown when doing search
+
+sudo xcode-select -r  # Reset the development directory path to put to Xcode /Applications/Xcode.app/Contents/Developer
+
+#sudo xcodebuild -license
+
+# Updaate all Apple software and auto agree to any licenses and restart if necessary
+sudo softwareupdate --install --agree-to-license -aR
+```
+
+
+
+```
+
 ```
