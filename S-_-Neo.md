@@ -2,6 +2,7 @@
 
 
 - https://web.stanford.edu/~vinayc/
+- https://www.youtube.com/watch?v=25UIgiiYqsE
 - M1mac
   - https://astr0baby.wordpress.com/2021/06/26/compiling-and-running-native-neo4j-on-apple-m1-arm64/
 - neosemantics
