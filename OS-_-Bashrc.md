@@ -48,3 +48,19 @@ done
 
 
 # zshrc
+
+- f(){echo $funcstack[1];}
+- in bash 
+  - $funcname[0]
+
+```
+# Print the name of the function calling me
+function func_name () {
+  if [[ -n $BASH_VERSION ]]; then
+    printf "%s\n" "${FUNCNAME[1]}"
+  else  # zsh
+    # Use offset:length as array indexing may start at 1 or 0
+    printf "%s\n" "${funcstack[@]:1:1}"
+  fi
+}
+```
