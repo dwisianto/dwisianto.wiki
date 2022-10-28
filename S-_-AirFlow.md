@@ -3,6 +3,9 @@
 - drag-and-drop
   - https://developer.ibm.com/articles/create-ai-pipelines-using-elyra-and-apache-airflow/
   - https://stackoverflow.com/questions/61881956/why-airflow-does-not-have-features-for-building-dags-and-tasks-with-uis-like-dra
+- book
+  - https://github.com/BasPH/data-pipelines-with-apache-airflow
+  - 
 
 
 ## Installation
