@@ -15,6 +15,23 @@
 - piano
   - http://www.juliawu.me/about/#Voltaire
 
+
+# November
+
+Today, an interviewer finally asked the question I've been waiting for: Can you explain what a p-value means in the context of an A/B Test?
+
+My answer:
+
+The p-value represents the conditional probability that we would arrive at our results (or more extreme results) given that the null hypothesis is true.
+
+If this probability is less than our alpha, there are low odds of finding our results under the conditions of the null hypothesis, and we can reject it.
+
+If the p-value is greater than our alpha, we fail to reject the null hypothesis.
+
+Assuming the alternative hypothesis represents a new feature we're testing, a low p-value indicates that this feature is achieving its goal.
+
+
+
 # October
 
 - https://research.utk.edu/oried/2022/09/29/qa-with-artificial-intelligence-expert-lynne-parker/
