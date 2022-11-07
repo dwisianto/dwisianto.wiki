@@ -630,6 +630,17 @@ https://gist.github.com/jioo/eebe4c39d800baf99c0db703ded4842c
 - https://www.stevestreeting.com/2018/11/29/self-hosting-vanilla-git-on-a-synology-nas/
 
 
+# MobaXterm
+
+> https://superuser.com/questions/1728958/how-to-use-mingw64-instead-of-msys-when-using-git-bash-in-mobaxterm
+
+When I try to use Git Bash inside MobaXTerm, it shows it as being MSYS. However, when I open Git-Bash directly (not via MobaXTerm), it shows it as being MINGW64. Going with the first approach, I am severely limited (does not recognize "git --version" as a command). Is there a way to switch MobaXTerm git-bash terminal to be MINGW64 instead of MSYS?
+
+Background: I created a "Shell" user session, selected "Bash (external)" terminal shell, and in Advanced Shell Settings, I set the Distribution directory to "C:\Program Files\Git\bin". In Terminal Settings, I selected "Use Windows PATH". Also, I created 2 environment variables in PATH (windows 11), set to "C:\Program Files\Git\bin", one for system and one for my personal path.
+
+
+
+
 # Work
 
 #### d23
