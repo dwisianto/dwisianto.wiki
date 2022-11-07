@@ -38,6 +38,13 @@
 - [Synology1](#synology1)
 - [Synology2](#synology2)
 - [Backup Bundle](#backup-bundle)
+- GitForWindows
+  - Portable
+  - https://github.com/git-for-windows/git
+  - https://git-scm.com/
+  - https://gitforwindows.org/
+  - https://phoenixnap.com/kb/how-to-install-git-windows
+  - https://sourceforge.net/projects/git-for-windows.mirror/files/
 - ToDo: GitFlow
   - https://docs.gitlab.com/ee/topics/gitlab_flow.html
   - [git flow](https://nvie.com/posts/a-successful-git-branching-model/)
