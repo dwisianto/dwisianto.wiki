@@ -5,7 +5,7 @@
   - https://stackoverflow.com/questions/61881956/why-airflow-does-not-have-features-for-building-dags-and-tasks-with-uis-like-dra
 - book
   - https://github.com/BasPH/data-pipelines-with-apache-airflow
-  - 
+  - https://airflow-tutorial.readthedocs.io/en/latest/
 
 
 ## Installation
