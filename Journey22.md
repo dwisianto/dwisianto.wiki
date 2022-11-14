@@ -16,6 +16,11 @@
   - http://www.juliawu.me/about/#Voltaire
 
 
+# December
+
+
+
+
 # November
 
 Today, an interviewer finally asked the question I've been waiting for: Can you explain what a p-value means in the context of an A/B Test?
