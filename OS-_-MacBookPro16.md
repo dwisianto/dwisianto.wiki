@@ -21,6 +21,11 @@
 - mac15 smc reset
   - left hand > press 3 button at the same time > shift&control&option 
   - right hand > press the power button
+- bash
+  - brew install bash
+  - iterm2 > Profiles > Open Profile > Light
+    - Command > Custom Shell: 
+    - send text at start: source ~/.bashrc
 
 ## ToDo
 
