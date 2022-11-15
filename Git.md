@@ -306,6 +306,15 @@ git checkout <myTag>
 git switch -c <myTagmyBranch>
 ```
 
+| action | | command |
+|-|-|-|
+| to list all | | git tag |
+| add tag     | | git tag -a v2022.11.15 -m "comment here" |
+| push to origin | | git push --tags |
+| check log | | git log --one-line |
+
+
+
 
 ## GitHub Configuration
 
