@@ -37,7 +37,22 @@ function func_name () {
 - alias example='f() { echo Your arg was $1. };f'
 - 
 
+#### rc setup
 
+```
+source_scripts(){
+  arg_list=( "$@" )
+  for (( c=1; c<$#; c++)); do
+    full=${arg_list[0]}/${arg_list[$c]}.sh
+    echo -n "$full" && [[ -f ${full} ]] || echo " [x] " && echo " [o] " && source ${full}
+  done
+
+}
+
+export on_loc="~/"
+export on_list=( on_pi_ana on_jv_neo )
+source_scripts "${on_loc}" "${on_list[@]}"
+```
 
 
 #### Loop
