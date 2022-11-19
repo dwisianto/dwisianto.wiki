@@ -1,4 +1,6 @@
 
+- ERD - OWL
+  - https://link.springer.com/content/pdf/10.1007/978-0-387-87685-6_6.pdf
 -  Book: An Introduction to Ontology Engineering (Keet) 
   - https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Book%3A_An_Introduction_to_Ontology_Engineering_(Keet)
   - http://www.meteck.org/
