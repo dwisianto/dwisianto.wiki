@@ -4,6 +4,7 @@
 -  Book: An Introduction to Ontology Engineering (Keet) 
   - https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Book%3A_An_Introduction_to_Ontology_Engineering_(Keet)
   - http://www.meteck.org/
+  - https://people.cs.uct.ac.za/~mkeet/files/OEbook.pdf
 - erik t mueller
   - https://alumni.media.mit.edu/~mueller/
 - https://users.cs.duke.edu/~rongge/research.html
