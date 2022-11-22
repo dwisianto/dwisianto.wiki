@@ -11,6 +11,8 @@
 - date_val & date_str
   - export date_val='%Y%m%d_%H%S'
   - alias date_str='date +${date_val}'
+- disk size of the home directory
+  - du -sh .[^.]*
 
 
 # zshrc
