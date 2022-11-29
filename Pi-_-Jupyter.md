@@ -36,6 +36,15 @@ echo "         JUPY_WORK $JUPY_WORK"
 
 # Convert Notebook to python script
 
+## one file
+
+```
+which jupyter-nbconvert
+jupyter nbconvert --to python my_notebook.ipynb
+```
+
+## all notebooks in the directory
+
 
 ```
 pyt_exe="/mlstorage/mansjurd/d21/apps/ana/c202106a/envs/og21a/bin/pytest"
