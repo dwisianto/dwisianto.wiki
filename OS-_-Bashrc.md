@@ -142,3 +142,31 @@ act(){
 act "$@"
 ```
 ```
+
+
+## Associative Array
+
+https://kb.novaordis.com/index.php/Bash_Return_Multiple_Values_from_a_Function_using_an_Associative_Array
+
+### Associative Array1
+
+```
+declare -A CONFIG
+load-config
+echo ${CONFIG["SOMETHING"]}
+```
+
+```
+
+```
+
+### Associative Array2
+
+```
+function load-config() {
+  declare -A | grep -q "declare -A CONFIG" || fail "no CONFIG associative array declared"
+  local key="SOMETHING"
+  local value="BLAH"
+  CONFIG[${key}]=${value}
+}
+```
