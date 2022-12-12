@@ -141,7 +141,6 @@ act(){
 }
 act "$@"
 ```
-```
 
 
 ## Associative Array
