@@ -1,5 +1,6 @@
 
-
+- https://tsrml2022.github.io/
+- https://www.huan-zhang.com/
 - https://www.mkbergman.com/
 - ERD - OWL
   - https://link.springer.com/content/pdf/10.1007/978-0-387-87685-6_6.pdf
