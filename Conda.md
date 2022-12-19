@@ -13,6 +13,7 @@
   - Download from https://repo.anaconda.com/archive/
 - https://stackoverflow.com/questions/58513745/create-virtual-environment-with-all-packages-shown-in-conda-list
 - netstat -nlp | grep 8888
+- https://atmamani.github.io/cheatsheets/conda_cheat_sheet/
 
 
 
