@@ -50,7 +50,11 @@
   - [git flow](https://nvie.com/posts/a-successful-git-branching-model/)
   - https://danielkummer.github.io/git-flow-cheatsheet/
   - https://gist.github.com/JamesMGreene/cdd0ac49f90c987e45ac
-
+- Git Branch
+  - https://stackoverflow.com/questions/26024586/how-can-i-merge-a-branch-into-master-but-continue-working-on-the-branch
+  - git branch -d
+  - git branch -m
+  - git branch -u
 
 ## Routine
 
