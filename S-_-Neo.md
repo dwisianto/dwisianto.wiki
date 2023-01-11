@@ -1,5 +1,6 @@
 # TOC
 
+- neo4j-map: https://lyonwj.com/blog/making-sense-of-geospatial-data-with-knowledge-graphs-neo4j?utm_campaign=Twin4j&utm_content=UI&utm_medium=social&utm_source=LinkedIn&utm_tag=Graph+Database&utm_term=Link
 
 - https://web.stanford.edu/~vinayc/
 - https://www.youtube.com/watch?v=25UIgiiYqsE
