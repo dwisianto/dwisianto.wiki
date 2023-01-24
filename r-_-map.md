@@ -4,7 +4,6 @@
 - https://plotly.com/python
 - https://plotly.com/python/maps/
 - https://plotly.com/python/choropleth-maps/
-- https://plotly.com/python/mapbox-county-choropleth/
 - https://plotly.com/python/county-choropleth/
 
 # Data
