@@ -8,6 +8,7 @@
 
 # Data
 
+- https://www.huduser.gov/portal/datasets/usps_crosswalk.html
 - https://data.world/nrippner/fips-to-zip-code-crosswalk
 - https://opendata.stackexchange.com/questions/4335/mapping-counties-to-zip-codes
 - Summary: The Geospatial Data Abstraction Library (GDAL)
