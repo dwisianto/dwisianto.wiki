@@ -1,13 +1,24 @@
+
+# Plotly
+
+- https://plotly.com/python
+- https://plotly.com/python/maps/
+- https://plotly.com/python/choropleth-maps/
+- https://plotly.com/python/mapbox-county-choropleth/
+- https://plotly.com/python/county-choropleth/
+
+# Data
+
+- https://data.world/nrippner/fips-to-zip-code-crosswalk
+- https://opendata.stackexchange.com/questions/4335/mapping-counties-to-zip-codes
 - Summary: The Geospatial Data Abstraction Library (GDAL)
 - https://gdal.org/download.html
 - https://opensourceoptions.com/blog/how-to-install-gdal-with-anaconda/
-
-
 - https://github.com/fitnr/get-tiger
 - https://github.com/fitnr/censusgeocode
 - https://github.com/OpenDataDE/State-zip-code-GeoJSON
 - https://www.census.gov/cgi-bin/geo/shapefiles2010/main
--
+
 
 ```
 import json
