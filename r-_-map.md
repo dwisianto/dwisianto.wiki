@@ -6,6 +6,10 @@
 - https://plotly.com/python/choropleth-maps/
 - https://plotly.com/python/county-choropleth/
 
+# Zip Code to State
+
+- https://www.kaggle.com/datasets/danofer/zipcodes-county-fips-crosswalk
+
 ## ZCTA
 
 - zip-code tabulated area
