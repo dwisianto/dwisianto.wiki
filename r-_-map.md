@@ -10,6 +10,10 @@
 
 - https://www.kaggle.com/datasets/danofer/zipcodes-county-fips-crosswalk
 
+# PUMAs
+
+- https://www.census.gov/programs-surveys/geography/guidance/geo-areas/pumas/2020pumas.html
+
 ## ZCTA
 
 - zip-code tabulated area
