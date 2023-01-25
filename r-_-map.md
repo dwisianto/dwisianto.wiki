@@ -6,9 +6,16 @@
 - https://plotly.com/python/choropleth-maps/
 - https://plotly.com/python/county-choropleth/
 
-# Data
+## ZCTA
+
+- zip-code tabulated area
+- https://www.census.gov/programs-surveys/geography/guidance/geo-areas/zctas.html
+
+# Zip-Code County
 
 - https://www.huduser.gov/portal/datasets/usps_crosswalk.html
+
+
 - https://data.world/nrippner/fips-to-zip-code-crosswalk
 - https://opendata.stackexchange.com/questions/4335/mapping-counties-to-zip-codes
 - Summary: The Geospatial Data Abstraction Library (GDAL)
