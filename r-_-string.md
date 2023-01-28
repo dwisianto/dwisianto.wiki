@@ -9,3 +9,7 @@
 
 - https://github.com/google/pygtrie
 - https://stackoverflow.com/questions/11015320/how-to-create-a-trie-in-python/11015381#11015381
+
+# Pickle Encryption
+
+- https://github.com/marcobellaccini/pyAesCrypt
