@@ -11,6 +11,6 @@
 - Services - [neo](S-_-Neo) - [neos](s-_-neo_semantic)
    - [Label Studio](S-_-label-studio) - [Airflow](S-_-Airflow) 
 - [Research](research) - [regex](r-_-regex)
-  - [map](r-_-map)
+  - [map](r-_-map) - [string](r-_-string)
   - [kq](r-_-kq)
   - [opt](r-_-opt) - [cvx](r-_-cvx) - [cvx_non](r-_-cvx-non)
