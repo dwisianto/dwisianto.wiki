@@ -13,7 +13,7 @@
 - [full-stack-rdf](https://ontola.io/blog/full-stack-linked-data/)
 
 
-      
+# [meta2023](https://neo4j.com/video/going-meta-a-series-on-graphs-semantics-and-knowledge/)      
 
 # [goingmeta](https://github.com/jbarrasa/goingmeta)
 
