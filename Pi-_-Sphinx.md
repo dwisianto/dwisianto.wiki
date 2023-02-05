@@ -1,4 +1,6 @@
 
+- autogen
+- https://jugmac00.github.io/til/how-to-add-a-menu-to-the-sidebar-with-sphinx/
 
 ## tox
 
