@@ -13,6 +13,20 @@
 ## index
 
 ```
+.. a documentation master file                                                           
+                                                                                                        
+   Welcome                                                                                              
+==========
+
+first line
+
+.. toctree::
+   :hidden:
+   :caption: Contents
+
+   Home<self>
+   pages/sec01/sec.rst
+   pages/sec02/sec02.rst
 ```
 
 
@@ -37,4 +51,5 @@
 
 ## Themes
 
+- https://sphinxthemes.com/#featured-themes
 - https://piccolo-theme.readthedocs.io/en/latest/
