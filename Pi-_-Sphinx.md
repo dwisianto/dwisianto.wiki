@@ -17,20 +17,27 @@
 ## index
 
 ```
-.. a documentation master file                                                           
-                                                                                                        
-   Welcome                                                                                              
-==========
+.. a documentation master file
 
-first line
+Welcome
+=======
+
+Introduction goes here
 
 .. toctree::
+   :maxdepth: 1
    :hidden:
-   :caption: Contents
 
    Home<self>
    pages/sec01/sec.rst
    pages/sec02/sec02.rst
+
+
+Indices
+=======
+
+* :ref:`genindex`
+* :ref:`modindex`
 ```
 
 
