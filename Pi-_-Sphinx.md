@@ -33,4 +33,8 @@
 - https://www.sphinx-doc.org/en/master/usage/extensions/doctest.html
 - https://sphinx-test-reports.readthedocs.io/en/latest/
 - https://sphinx-needs.readthedocs.io/en/latest/
-- https://readthedocs.org/projects/sphinx-test-reports/downloads/pdf/latest/
+- https://readthedocs.org/projects/sphinx-test-reports/downloads/pdf/latest
+
+## Themes
+
+- https://piccolo-theme.readthedocs.io/en/latest/
