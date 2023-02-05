@@ -1,6 +1,7 @@
 
 - autogen
 - https://jugmac00.github.io/til/how-to-add-a-menu-to-the-sidebar-with-sphinx/
+- https://stackoverflow.com/questions/16123951/how-do-i-include-the-homepage-in-the-sphinx-toc
 
 ## tox
 
