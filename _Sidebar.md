@@ -7,7 +7,7 @@
 - Python
   - [Pytest](Pi-_-Pytest-_-Coverage-_-Sphinx) - [Coverage](Pi-_-Coverage) 
   - [PyPi](Pi-_-PyPi)
-  - Doc - [Sphinx](Pi-_-Sphinx) - [MkDocs](Pi-_-doc-_-MkDocs)
+  - Doc - [Sphinx](Pi-_-Sphinx) - [MkDocs](Pi_doc_MkDocs)
 - Java
 - Services - [neo](S-_-Neo) - [neos](s-_-neo_semantic)
    - [Label Studio](S-_-label-studio) - [Airflow](S-_-Airflow) 
