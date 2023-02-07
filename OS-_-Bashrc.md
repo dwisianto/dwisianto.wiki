@@ -169,3 +169,18 @@ function load-config() {
   CONFIG[${key}]=${value}
 }
 ```
+
+## Conda
+
+- https://blog.ianpreston.ca/posts/2020-05-13-conda_envs.html
+
+```
+#!/bin/bash
+
+echo "This is my test bash script"
+echo "Activating conda environment"
+eval "$($(which conda) 'shell.bash' 'hook')"
+conda activate eg_env
+echo "Running python script"
+python eg.py
+```
