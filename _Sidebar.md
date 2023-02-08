@@ -2,7 +2,7 @@
   - [Journey](journey22) - [jn22q3](jn22q3)
 - OS - [win](OS-_-Windows) - [mac](os-_-macbookpro16) - [bash](OS-_-Bashrc) - [make](OS-_-makefile)
   - [Git](git) - [Conda](conda) - [Jupyter](pi-_-jupyter) 
-  - [Anaconda](pi-_-anaconda) - [Anaconda And Jupyter](pi-_-anaconda-_-jupyter)
+  - [Anaconda](pi-_-anaconda) - [Anaconda & Jupyter](pi-_-anaconda-_-jupyter)
   - [docker](os-_-docker) - [dk-compose](os-_-docker-_-compose)
 - [SQL](sql) - [sqlite](ql-_-sqlite) - [mysql](ql-_-mysql) - [postgres](ql-_-postgres)
 - Python
