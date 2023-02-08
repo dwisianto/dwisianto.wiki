@@ -1,9 +1,12 @@
 - [home](home)
   - [Journey](journey22) - [jn22q3](jn22q3)
 - OS - [win](OS-_-Windows) - [mac](os-_-macbookpro16) - [bash](OS-_-Bashrc) - [make](OS-_-makefile)
-  - [Git](git) - [Conda](conda) - [Jupyter](pi-_-jupyter) 
-  - [Anaconda](pi-_-anaconda) - [Anaconda & Jupyter](pi-_-anaconda-_-jupyter)
+  - [Git](git)
   - [docker](os-_-docker) - [dk-compose](os-_-docker-_-compose)
+- [Anaconda](pi-_-anaconda)
+  - [Conda](conda) - [Jupyter](pi-_-jupyter) 
+  - pytest
+  - kernelspec
 - [SQL](sql) - [sqlite](ql-_-sqlite) - [mysql](ql-_-mysql) - [postgres](ql-_-postgres)
 - Python
   - [Pytest](Pi-_-Pytest-_-Coverage-_-Sphinx) - [Coverage](Pi-_-Coverage) 
