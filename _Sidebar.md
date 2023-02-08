@@ -5,8 +5,7 @@
   - [docker](os-_-docker) - [dk-compose](os-_-docker-_-compose)
 - [Anaconda](pi-_-anaconda)
   - [Conda](conda) - [Jupyter](pi-_-jupyter) 
-  - pytest
-  - kernelspec
+  - kernelspec - ipytest - nbmake
 - [SQL](sql) - [sqlite](ql-_-sqlite) - [mysql](ql-_-mysql) - [postgres](ql-_-postgres)
 - Python
   - [Pytest](Pi-_-Pytest-_-Coverage-_-Sphinx) - [Coverage](Pi-_-Coverage) 
