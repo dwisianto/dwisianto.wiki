@@ -1,4 +1,12 @@
 
+
+- ipykernel
+- ipynb
+- nbmake
+- nbsphinx
+- 
+
+
 - Location 
   - cd d2/s2/c2/pj
   - jupy.sh
