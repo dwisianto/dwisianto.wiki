@@ -33,6 +33,13 @@ echo "         JUPY_WORK $JUPY_WORK"
   - 
 
 
+# Kernelspec
+
+https://queirozf.com/entries/jupyter-kernels-how-to-add-change-remove
+- jupyter kernelspec list
+- jupyter kernelspec add
+- jupyter kernelspec remove
+
 
 # Convert Notebook to python script
 
