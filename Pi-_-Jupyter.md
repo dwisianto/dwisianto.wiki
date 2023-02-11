@@ -5,9 +5,27 @@
 - nbmake
 - nbsphinx
 
-## Jupyter in a Conda Environment
+# Jupyter in a Conda Environment
 
 - https://www.python-engineer.com/posts/setup-jupyter-notebook-in-conda-environment/
+
+## KernelSpec3
+
+```
+$ conda activate ml
+(ml) $ conda install ipykernel
+(ml) $ ipython kernel install --user --name=<any_name_for_kernel>
+(ml) $ conda deactivate
+```
+
+- How To Install Jupyter Notebook And The Kernel In Your Conda Environment[¶](https://www.python-engineer.com/posts/setup-jupyter-notebook-in-conda-environment/#how-to-install-jupyter-notebook-and-the-kernel-in-your-conda-environment)
+- Assuming your conda-env is named ml, it is as simple as:
+- conda install ipykernel installs all dependencies needed to use jupyter.
+- ipython kernel install --user --name=<any_name_for_kernel> installs the kernel for this environment. I usually use the same kernel name as the environment name here (i.e. ml in this example).
+- Run jupyter kernelspec list to get the paths of all your kernels.
+- jupyter kernelspec list 
+- Then simply uninstall your unwanted-kernel: 
+- jupyter kernelspec uninstall unwanted-kernel
 
 
 ## Kernelspec1
