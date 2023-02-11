@@ -2,6 +2,9 @@
 
 # Pytest
 
+- pytest ipykernel -vv -s --cov ipykernel --cov-branch --cov-report term-missing:skip-covered --durations 10
+
+
 ## Hi
 
 ### h1-conftest.py
