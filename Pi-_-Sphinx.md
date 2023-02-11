@@ -1,4 +1,6 @@
 
+- [sphinx-jupyter_notebook](https://github.com/spatialaudio/nbsphinx)
+
 # QuickStart
 
 
