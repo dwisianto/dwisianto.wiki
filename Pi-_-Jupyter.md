@@ -4,7 +4,12 @@
 - ipynb
 - nbmake
 - nbsphinx
-- 
+- https://www.python-engineer.com/posts/setup-jupyter-notebook-in-conda-environment/
+
+
+## Machine One
+
+
 
 
 - Location 
@@ -49,7 +54,20 @@ https://queirozf.com/entries/jupyter-kernels-how-to-add-change-remove
 - jupyter kernelspec remove
 - python -m ipykernel install --user --name mycustomkernel
 
+How To Install Jupyter Notebook And The Kernel In Your Conda Environment[¶](https://www.python-engineer.com/posts/setup-jupyter-notebook-in-conda-environment/#how-to-install-jupyter-notebook-and-the-kernel-in-your-conda-environment)
 
+Assuming your conda-env is named ml, it is as simple as:
+
+```
+$ conda activate ml
+(ml) $ conda install ipykernel
+(ml) $ ipython kernel install --user --name=<any_name_for_kernel>
+(ml) $ conda deactivate
+```
+
+conda install ipykernel installs all dependencies needed to use jupyter.
+
+ipython kernel install --user --name=<any_name_for_kernel> installs the kernel for this environment. I usually use the same kernel name as the environment name here (i.e. ml in this example).
 
 # Convert Notebook to python script
 
