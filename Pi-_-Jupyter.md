@@ -39,6 +39,8 @@ https://queirozf.com/entries/jupyter-kernels-how-to-add-change-remove
 - jupyter kernelspec list
 - jupyter kernelspec add
 - jupyter kernelspec remove
+- python -m ipykernel install --user --name mycustomkernel
+
 
 
 # Convert Notebook to python script
