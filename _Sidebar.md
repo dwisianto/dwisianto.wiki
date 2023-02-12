@@ -14,6 +14,7 @@
 - Java
 - Graph
   - [rdflib](Graph-_-RDFLib) - [Protoge](Graph-_-Protoge)
+  - [semantic1](Graph-_-Semantic1)
 - Services - [neo](S-_-Neo) - [neos](s-_-neo_semantic)
    - [Label Studio](S-_-label-studio) - [Airflow](S-_-Airflow) 
 - [Research](research) - [regex](r-_-regex)
