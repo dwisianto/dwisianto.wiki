@@ -5,10 +5,13 @@ A semantic Web is a network in which data can be processed by machines. In other
 
 Since the advent of online publishing and the digital marketing of products and services, search engines have been used to get accurate information. Nowadays, most services and products are searched for by people from search engines, using different search tricks and specific keywords.
 
-According to data analytics reports of InternetLiveStats.com, Google processes more than 40,000 search queries per second. Around 20 per cent of these queries are new, having never been entered in the search engine before. The major challenge with search engines is to get accurate results without irrelevant outcomes.
+According to data analytics reports of InternetLiveStats.com, Google processes more than 40,000 search queries per second. 
+Around 20 per cent of these queries are new, having never been entered in the search engine before. 
+The major challenge with search engines is to get accurate results without irrelevant outcomes.
 
 
-The semantic Web broadly refers to ‘a Web with meaning, using interconnections’. The ‘Web’ in a semantic Web is able to describe things in a way that computers can understand the actual meaning that resides in the search query or browsing behaviour.
+The semantic Web broadly refers to ‘a Web with meaning, using interconnections’. 
+The ‘Web’ in a semantic Web is able to describe things in a way that computers can understand the actual meaning that resides in the search query or browsing behaviour.
 
 The wonderful powers of the semantic Web can be seen on websites like Skyscanner.net and Trivago.com. These portals compare the real-time prices from different service provider portals and give the best results in the form of price comparisons. The back-end libraries of these portals communicate with different websites and then fetch the results so that users can see the minimum price of flights or hotels. The protocols of the semantic Web work with these websites to fetch the related information from multiple locations.
 
@@ -53,16 +56,18 @@ corresponding metadata, and the knowledge can be stored in the
 databases. The creation of ontology is required so that association in 
 the data objects is possible.</p>
 
-
+```
 A knows B B knows C C is a friend of A B may be knowing D D met C D is a friend of A
---
+```
 
 
 
 
 
 Limitations of websites without the semantic Web
-Without the semantic Web, websites do not have accurate and interrelated information. In general, the base programming language of Web pages is HTML, in which different mark-ups are defined and then the websites are programmed. Yet, there are various limitations and disadvantages with HTML. One of its major limitations is that it is just a mark-up language to render and display Web pages on the Web browser. The text or content written in HTML does not have any relationship. This means that anything can be displayed on the Web browser using HTML, whether it has any association or not.
+
+Without the semantic Web, websites do not have accurate and interrelated information. 
+In general, the base programming language of Web pages is HTML, in which different mark-ups are defined and then the websites are programmed. Yet, there are various limitations and disadvantages with HTML. One of its major limitations is that it is just a mark-up language to render and display Web pages on the Web browser. The text or content written in HTML does not have any relationship. This means that anything can be displayed on the Web browser using HTML, whether it has any association or not.
 
 For example, text like ‘A is the spouse of B’ and ‘B is the son of A’ can also be displayed on a Web browser using simple HTML tags. But these types of associations do not occur using knowledge representation techniques in semantic Web based apps.
 
@@ -73,13 +78,16 @@ There are different types of standards associated with knowledge representation 
 
 The following are the data formats and standards of the semantic Web.
 
+```
     XML: eXtensible Markup Language
     RDF: Resource Description Framework
     OWL: Web Ontology Language
     FOAF: Friend Of A Friend
     SPARQL: Recursively known as SPARQL Protocol and RDF Query Language
+```
 
 Friend Of A Friend (FOAF)
+
 This standard defines the ontology in machine readable format so that the description of different objects and their relationships can be specified.
 
 For example, as in social media portals, the relationships are defined and extracted by the algorithms. In Facebook, Twitter and Instagram, these associations are grouped and then predicted. Generally, in social media, users receive suggestions like, “You may know these persons,” or “You may be interested in following these people,” and so on. These types of relationships are extracted using FOAF profiles.
@@ -96,6 +104,7 @@ The FOAF search engine (https://www.foaf-search.net/ ) is available and can be u
 
 Open source tools and libraries for the semantic Web include:
 
+```
     Apache TinkerPop: https://tinkerpop.apache.org
     RDFLib: https://github.com/RDFLib/rdflib
     Apache Jena: http://jena.apache.org/
@@ -106,27 +115,31 @@ Open source tools and libraries for the semantic Web include:
     D2R: http://d2rq.org/d2r-server
     Paget: http://code.google.com/p/paget/
     Semantic Media: http://semantic-mediawiki.org/wiki/Semantic_MediaWiki
+```
 
 
 
 <p><strong>Installing Apache TinkerPop on Windows</strong><br>
 Apache TinkerPop is one of the multi-featured and powerful frameworks 
 for the development and programming of semantic Web applications. 
-Available as a free and open source distribution, it is primarily used 
-for graph computing and ontology based programming, which is quite 
-useful in online transaction processing and graph analysis in social 
+Available as a free and open source distribution, 
+it is primarily used 
+for graph computing and ontology based programming, 
+which is quite useful in online transaction processing and graph analysis in social 
 media based applications.</p>
+
 <p>The dynamic graph of people, and their relationships/relevance to a 
 particular topic, can be created. These graphs are used for the 
-predictive mining of relationships in social media, as shown in Figures 3
- and 4.</p>
+predictive mining of relationships in social media, as shown in Figures 3 and 4.</p>
+
 <p><strong>RDFLib: Python based library for the semantic Web</strong><br>
-RDFLib is a powerful Python package for RDF semantic Web programming. It
- contains the standards required to work with RDF. It includes the 
-parsers and serialisers for RDF/XML, NTriples, N-Quads, N3, RDFa, 
-Turtle, TriX, Microdata and many others. RDFLib has the Graph interface 
-so that the creation of connections and visualisation is quite easy to 
-implement.</p>
+
+RDFLib is a powerful Python package for RDF semantic Web programming.
+ It contains the standards required to work with RDF.
+ It includes the parsers and serialisers for RDF/XML, NTriples, N-Quads, N3, RDFa, Turtle, TriX, Microdata and many others.
+ RDFLib has the Graph interface so that the creation of connections and visualisation is quite easy to implement.</p>
+
+
 <p>The features of RDFLib are:</p>
 <ul>
 <li>Loads and saves RDF</li>
