@@ -161,21 +161,22 @@ Anaconda Prompt > pip install rdflib
 
 
 </div></div>
-<p>In traditional RDBMS databases, an SQL query is used for query 
-processing. In case of semantic Web applications, the SPARQL query 
-extracts the information associated from the ontology file and FOAF 
-association data set. This type of data extraction is used to extract 
-hidden associations for digital forensic applications.</p>
-<p><strong>Scope of research and development</strong><br>
-Semantic Web programming is typically dependent on the associations and 
-relationships mentioned in RDF, FOAF and OWL. These knowledge 
-representation standards and protocols can be enhanced so that hidden 
-fingerprints in the data items and their relationships can be 
-associated. Using this approach, indirect relationships about a specific
- person or object in the database can be extracted.</p>
+
+
+<p>In traditional RDBMS databases, an SQL query is used for query processing. 
+In case of semantic Web applications, the SPARQL query extracts the information associated from the ontology file and FOAF association data set.
+This type of data extraction is used to extract hidden associations for digital forensic applications.</p>
+
+
+## Scope of research and development
+
+Semantic Web programming is typically dependent on the associations and relationships mentioned in RDF, FOAF and OWL. 
+These knowledge representation standards and protocols can be enhanced so that hidden fingerprints in the data items and their relationships can be associated. 
+Using this approach, indirect relationships about a specific person or object in the database can be extracted.
 
 
 [Dr Kumar Gaurav](https://www.opensourceforu.com/author/dr-gaurav-kumar/)
+
 The author is the managing director of Magma Research and Consultancy Pvt Ltd, Ambala Cantonment, Haryana. He has 16 years experience in teaching, in industry and in research. He is a projects contributor for the Web-based source code repository SourceForge.net. He is associated with various central, state and deemed universities in India as a research guide and consultant. He is also an author and consultant reviewer/member of advisory panels for various journals, magazines and periodicals. The author can be reached at kumargaurav.in@gmail.com.
 
 
