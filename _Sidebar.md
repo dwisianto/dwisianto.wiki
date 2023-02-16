@@ -1,5 +1,6 @@
-- [home](home)
-  - [Journey](journey22) - [jn22q3](jn22q3)
+- [home](home)  - [Journey](journey22) - [jn22q3](jn22q3)
+- Semantic - [s1](Graph-_-Semantic1)
+  - [rdflib](Graph-_-RDFLib) - [Protoge](Graph-_-Protoge)
 - OS - [win](OS-_-Windows) - [mac](os-_-macbookpro16) - [bash](OS-_-Bashrc) - [make](OS-_-makefile)
   - [Git](git)
   - [docker](os-_-docker) - [dk-compose](os-_-docker-_-compose)
@@ -9,12 +10,9 @@
 - [SQL](sql) - [sqlite](ql-_-sqlite) - [mysql](ql-_-mysql) - [postgres](ql-_-postgres)
 - Python
   - [Pytest](Pi-_-Pytest-_-Coverage-_-Sphinx) - [Coverage](Pi-_-Coverage) 
-  - [PyPi](Pi-_-PyPi)
+  - Packages - [PyPi](Pi-_-PyPi)
   - Doc - [Sphinx](Pi-_-Sphinx) - [MkDocs](Pi_doc_MkDocs)
 - Java
-- Graph
-  - [rdflib](Graph-_-RDFLib) - [Protoge](Graph-_-Protoge)
-  - [semantic1](Graph-_-Semantic1)
 - Services - [neo](S-_-Neo) - [neos](s-_-neo_semantic)
    - [Label Studio](S-_-label-studio) - [Airflow](S-_-Airflow) 
 - [Research](research) - [regex](r-_-regex)
