@@ -2,6 +2,17 @@
 
 - [msys2.org](https://www.msys2.org/)
 
+
+## GitBash 
+
+### Make
+
+Go to [ezwinports](https://sourceforge.net/projects/ezwinports/files/).
+Download make-4.1-2-without-guile-w32-bin.zip (get the version without guile).
+Extract zip.
+Copy the contents to your Git\mingw64\ merging the folders, but do NOT overwrite/replace any existing files.
+
+
 # Cmd-Exe
 
 
