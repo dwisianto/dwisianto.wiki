@@ -1,6 +1,8 @@
 [home](home)  - [Journey22](journey22) - [jn22q3](Jn-jn22q3)
 
-Semantic - [s1](Semantic-_-Web1) - RDF - OWL - SKOS - FOAF - [rdflib](Graph-_-RDFLib) - [Protoge](Graph-_-Protoge)
+Semantic - [s1](Semantic-_-Web1) - RDF - OWL - SKOS - FOAF  - [Protoge](Graph-_-Protoge)
+- [rdflib](Graph-_-RDFLib) - [owlready](Semantic-_-owlready) - [swrl](Semantic-_-swrl)
+
 
 - OS - [win](OS-_-Windows) - [mac](os-_-macbookpro16) - [bash](OS-_-Bashrc) - [make](OS-_-makefile)
   - [Git](git)
