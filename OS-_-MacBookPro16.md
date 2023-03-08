@@ -278,3 +278,20 @@ sudo softwareupdate --install --agree-to-license -aR
 
 ## Neo
 
+
+## PDF
+
+
+### Combine Multiple PDFs
+
+Install Ghostscript with brew:
+
+```
+brew install gs
+```
+
+Combine the PDF’s with GhostScript:
+
+```
+gs -q -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -sOutputFile=out_joined.pdf file1.pdf file2.pdf
+```
