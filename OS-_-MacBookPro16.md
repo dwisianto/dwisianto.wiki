@@ -26,6 +26,8 @@
   - iterm2 > Profiles > Open Profile > Light
     - Command > Custom Shell: 
     - send text at start: source ~/.bashrc
+- [pdf](#pdf)
+
 
 ## ToDo
 
