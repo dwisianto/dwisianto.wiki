@@ -9,7 +9,7 @@ AWS - [awscli](aws-_-cli)
 - OS - [win](OS-_-Windows) - [mac](os-_-macbookpro16) - [bash](OS-_-Bashrc) - [make](OS-_-makefile)
   - [Git](git)
   - [docker](os-_-docker) - [dk-compose](os-_-docker-_-compose)
-- [Anaconda](pi-_-anaconda)
+- [Anaconda](pi-_-anaconda) - [AnacondaOffline](pi-_-anaconda_offline)
   - [Conda](conda) - [Jupyter](pi-_-jupyter) 
   - kernelspec - ipytest - nbmake
 - [SQL](sql) - [sqlite](ql-_-sqlite) - [mysql](ql-_-mysql) - [postgres](ql-_-postgres)
