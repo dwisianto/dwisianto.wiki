@@ -4,6 +4,14 @@
 - https://github.com/darribas
 - https://harryreeve.medium.com/how-to-connect-plotly-dash-to-a-sql-database-e9a7fbdf1673
 
+- 
+
+### 
+
+- https://nbviewer.org/github/carnot-technologies/MapVisualizations/tree/master/
+
+
+### Shapefile to PlotlyDash
 
 1 - Install geopandas (This can be tricky, it’s easier if you use Anaconda, otherwise you have to install some components manually with pip - [python - how to successfully install pyproj and geopandas? - Stack Overflow 112](https://stackoverflow.com/questions/34427788/how-to-successfully-install-pyproj-and-geopandas)). geopandas is helpful to read a shapefile as a pandas DataFrame.
 
