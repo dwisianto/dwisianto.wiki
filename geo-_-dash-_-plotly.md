@@ -4,6 +4,11 @@
 - https://github.com/darribas
 - https://harryreeve.medium.com/how-to-connect-plotly-dash-to-a-sql-database-e9a7fbdf1673
 
+### Plotly-geo-pandas
+
+- http://geoffboeing.com/2014/09/using-geopandas-windows/
+- https://pypi.org/project/plotly-geo/#files
+
 
 ### Multipage plotly dash
 
