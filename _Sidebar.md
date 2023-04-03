@@ -1,6 +1,6 @@
 [home](home)  - [Journey22](journey22) - [jn22q3](Jn-jn22q3)
 
-Geo - [geo_course_gds](https://darribas.org/gds15/)
+Geo - [geo_course_gds16](geo-_-course-_-gds16) - [geo_course_gds](https://darribas.org/gds15/)
 G_tools [pysal](http://pysal.org/)
 G_data  [geo_data](geo-_-data-_-usmap)
 G_format [geo_format_shapefile](geo-_-format-_-shapefile)
