@@ -1,5 +1,8 @@
 [home](home)  - [Journey22](journey22) - [jn22q3](Jn-jn22q3)
 
+Geo - [gds](https://darribas.org/gds15/)
+
+
 Semantic - [s1](Semantic-_-Web1) - [s2](Semantic-_-Web2)  - RDF - OWL - SKOS - FOAF  - [Protoge](Graph-_-Protoge) - [rdflib](Graph-_-RDFLib) - [owlready](Semantic-_-owlready)  - [swrl1](Semantic-_-swrl) - [sql1](Semantic-_-sql1)
 
 Graph - [g1](Graph-_-Graph1)  
