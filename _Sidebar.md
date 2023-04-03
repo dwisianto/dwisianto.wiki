@@ -4,7 +4,7 @@ Geo - [gds](https://darribas.org/gds15/)
 G_tools [pysal](http://pysal.org/)
 G_data  [geo_data](geo-_-data-_-usmap)
 G_format [geo_format_shapefile](geo-_-format-_-shapefile)
-
+g_db [geo_db](geo-_-db-_-spatialite)
 
 
 Semantic - [s1](Semantic-_-Web1) - [s2](Semantic-_-Web2)  - RDF - OWL - SKOS - FOAF  - [Protoge](Graph-_-Protoge) - [rdflib](Graph-_-RDFLib) - [owlready](Semantic-_-owlready)  - [swrl1](Semantic-_-swrl) - [sql1](Semantic-_-sql1)
