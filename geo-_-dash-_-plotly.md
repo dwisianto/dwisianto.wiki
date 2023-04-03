@@ -4,7 +4,10 @@
 - https://github.com/darribas
 - https://harryreeve.medium.com/how-to-connect-plotly-dash-to-a-sql-database-e9a7fbdf1673
 
-- 
+
+### Multipage plotly dash
+
+- https://github.com/AnnMarieW/dash-multi-page-app-demos
 
 ### 
 
