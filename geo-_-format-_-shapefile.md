@@ -13,3 +13,5 @@ The shapefile format is a geospatial vector data format for geographic informati
 
 [Wikipedia](https://en.wikipedia.org/wiki/Shapefile)
 ```
+
+- https://jcutrer.com/python/learn-geopandas-plotting-usmaps
