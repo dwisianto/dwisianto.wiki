@@ -1,5 +1,6 @@
 
 
+- [Standalone MSVC compiler, libraries, and scripts](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
 - [msys2.org](https://www.msys2.org/)
 
 
