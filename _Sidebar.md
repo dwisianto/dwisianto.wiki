@@ -1,5 +1,7 @@
 [home](home)  - [Journey22](journey22) - [jn22q3](Jn-jn22q3)
 
+AirFlow - [airflow_install_anaconda](airflow-_-install-_-anaconda)
+
 Geo - [geo_course_gds16](geo-_-course-_-gds16) - [geo_course_gds](https://darribas.org/gds15/)
 G_tools [pysal](http://pysal.org/)
 G_data  [geo_data](geo-_-data-_-usmap)
