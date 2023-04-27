@@ -1,5 +1,9 @@
 Welcome to the dwisianto wiki!
 
+- sqlite fts
+- https://saraswatmks.github.io/2020/04/sqlite-fts-search-queries.html
+[sqlite_fts5.pdf](https://github.com/dwisianto/dwisianto/files/11339101/sqlite_fts5.pdf)
+
 
 
 
