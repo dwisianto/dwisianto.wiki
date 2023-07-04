@@ -1,9 +1,6 @@
 [home](home)  - [Journey22](journey22) - [jn22q3](Jn-jn22q3)
 
-OS - [win](OS-_-Windows) - [mac](os-_-macbookpro16) - [bash](OS-_-Bashrc) - [make](OS-_-makefile)
- - [Git](git)
- - [vscode](vscode) - [settings](vscode_settings)
- - [docker](os-_-docker) - [dk-compose](os-_-docker-_-compose)
+OS - [win](OS-_-Windows) - [mac](os-_-macbookpro16) - [bash](OS-_-Bashrc) - [make](OS-_-makefile) Git - [Git](git) [GitHub](git_hub) - VSC - [vscode](vscode) - [settings](vscode_settings) - Docker - [docker](os-_-docker) - [dk-compose](os-_-docker-_-compose)
 
 
 AirFlow - [airflow_install_anaconda](airflow-_-install-_-anaconda)
