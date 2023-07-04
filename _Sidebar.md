@@ -1,6 +1,4 @@
-[home](home)  
-- [Journey22](journey22) - [jn22q3](Jn-jn22q3)
-- [vscode](vscode) - [settings](vscode_settings)
+[home](home)  - [Journey22](journey22) - [jn22q3](Jn-jn22q3)
 
 AirFlow - [airflow_install_anaconda](airflow-_-install-_-anaconda)
 
@@ -22,6 +20,7 @@ AWS - [awscli](aws-_-cli) - [iam](aws-_-iam)
 
 - OS - [win](OS-_-Windows) - [mac](os-_-macbookpro16) - [bash](OS-_-Bashrc) - [make](OS-_-makefile)
   - [Git](git)
+  - [vscode](vscode) - [settings](vscode_settings)
   - [docker](os-_-docker) - [dk-compose](os-_-docker-_-compose)
 - [Anaconda](pi-_-anaconda) - [AnacondaOffline](pi-_-anaconda_offline)
   - [Conda](conda) - [Jupyter](pi-_-jupyter) 
