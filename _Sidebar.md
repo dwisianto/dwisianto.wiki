@@ -1,5 +1,6 @@
-[home](home)  - [Journey22](journey22) - [jn22q3](Jn-jn22q3)
-[vscode](vscode) - [settings](vscode_settings)
+[home](home)  
+- [Journey22](journey22) - [jn22q3](Jn-jn22q3)
+- [vscode](vscode) - [settings](vscode_settings)
 
 AirFlow - [airflow_install_anaconda](airflow-_-install-_-anaconda)
 
