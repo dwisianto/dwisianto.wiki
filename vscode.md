@@ -1,0 +1,3 @@
+- sudo apt update vscode
+- Extension: Bash IDE 
+  - bash outline view
