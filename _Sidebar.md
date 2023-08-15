@@ -1,7 +1,7 @@
 [home](home)  - [Journey22](journey22) - [jn22q3](Jn-jn22q3)
 
 OS - [win](OS-_-Windows) - [mac](os-_-macbookpro16) - [bash](OS-_-Bashrc) - [make](OS-_-makefile) - Git - [Git](git) [GitHub](git_hub) - VSCode - [vscode](vscode) - [settings](vscode_settings) - Docker - [docker](os-_-docker) - [dk-compose](os-_-docker-_-compose)
-
+Ubuntu - [tigervnc](https://bytexd.com/how-to-install-configure-vnc-server-on-ubuntu/) - https://gist.github.com/indyfromoz/739cd53d47b91ba1d3b540ab53b1f46c
 
 AirFlow - [airflow_install_anaconda](airflow-_-install-_-anaconda)
 
