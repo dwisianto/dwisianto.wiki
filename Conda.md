@@ -38,6 +38,15 @@ conda config --set auto_active_base false
 - conda env create --name envname --file=environments.yml
 ```
 
+## Routine3
+
+```
+export SSL_CERT_FILE=/etc/ssl/certs/ca-bundle.crt
+export REQUESTS_CA_BUNDLE=/etc/ssl/certs/ca-bundle.crt
+export PIP_DEFAULT_TIMEOUT=1000
+
+```
+
 ### Duplicate
 
 would recommend that you try the method as shown on this [official documentation](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#building-identical-conda-environments). In summary, you can get all the list of modules installed in the virtual environment, save it as a .txt file, and create a new environment from that .txt file. For example,
