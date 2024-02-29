@@ -4,6 +4,13 @@
 - [msys2.org](https://www.msys2.org/)
 
 
+## Command Line
+
+```
+call s.bat
+```
+
+
 ## GitBash 
 
 ### Make
