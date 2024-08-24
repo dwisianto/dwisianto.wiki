@@ -1,0 +1,4 @@
+- networkx
+- pandas
+- groupby
+- confusion matrix
