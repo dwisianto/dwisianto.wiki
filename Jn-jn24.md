@@ -7,3 +7,10 @@
 https://stackoverflow.com/questions/17679089/pandas-dataframe-groupby-two-columns-and-get-counts
 df.groupby(['col5', 'col2']).size()
 ```
+- name
+- https://github.com/Cheukting/fuzzy-match-company-name
+- https://bergvca.github.io/2017/10/14/super-fast-string-matching.html
+- https://github.com/sachinchaturvedi93/Company-Name-Standardization?tab=readme-ov-file
+- https://github.com/ing-bank/sparse_dot_topn
+- https://github.com/sachinchaturvedi93/Company-Name-Standardization
+- https://github.com/ing-bank/sparse_dot_topn
