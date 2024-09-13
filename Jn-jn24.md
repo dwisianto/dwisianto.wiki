@@ -14,4 +14,5 @@ df.groupby(['col5', 'col2']).size()
 - https://github.com/ing-bank/sparse_dot_topn
 - https://github.com/sachinchaturvedi93/Company-Name-Standardization
 - https://github.com/ing-bank/sparse_dot_topn
--https://github.com/franklingu/comp-match/tree/master/comp_match
+- https://github.com/franklingu/comp-match/tree/master/comp_match
+- https://github.com/asamat/compsim/tree/master/compsim
