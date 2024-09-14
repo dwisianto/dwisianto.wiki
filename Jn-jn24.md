@@ -16,3 +16,7 @@ df.groupby(['col5', 'col2']).size()
 - https://github.com/ing-bank/sparse_dot_topn
 - https://github.com/franklingu/comp-match/tree/master/comp_match
 - https://github.com/asamat/compsim/tree/master/compsim
+
+## sqlalchemy and networkx
+
+- https://github.com/aplbrain/grand
