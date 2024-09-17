@@ -1,3 +1,5 @@
+- ldap
+- https://soshace.com/2021/01/25/integrate-ldap-authentication-with-flask/
 - networkx
 - pandas
 - groupby
