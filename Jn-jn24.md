@@ -1,5 +1,6 @@
 - ldap
 - https://soshace.com/2021/01/25/integrate-ldap-authentication-with-flask/
+- https://stackoverflow.com/questions/26214955/setup-local-ldap-server-in-mac-osx
 - networkx
 - pandas
 - groupby
