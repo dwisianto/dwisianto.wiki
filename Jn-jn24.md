@@ -1,3 +1,5 @@
+- gunicorn
+- https://stackoverflow.com/questions/70396641/how-to-run-gunicorn-inside-python-not-as-a-command-line
 - ldap
 - https://soshace.com/2021/01/25/integrate-ldap-authentication-with-flask/
 - https://stackoverflow.com/questions/26214955/setup-local-ldap-server-in-mac-osx
