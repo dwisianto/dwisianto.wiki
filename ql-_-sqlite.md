@@ -82,3 +82,16 @@ ORDER BY
 # Tutorial2
 
 - https://www.youtube.com/playlist?list=PLcUid3OP_4OVkl8WY9QtdRqPL0i9NrDLi
+
+
+
+
+## FTS
+- sqlite fts
+- https://saraswatmks.github.io/2020/04/sqlite-fts-search-queries.html
+[sqlite_fts5.pdf](https://github.com/dwisianto/dwisianto/files/11339101/sqlite_fts5.pdf)
+- https://www.anushridixit.com/about
+- https://caam37830.github.io/book/02_linear_algebra/blas_lapack.html
+
+
+
