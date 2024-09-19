@@ -27,9 +27,7 @@ df.groupby(['col5', 'col2']).size()
 - https://github.com/aplbrain/grand
 
 
-## Sept
 
-- 
 
 ## Title
 
@@ -44,6 +42,15 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 ### Place's 3: other example
 
 Place one has the fun times of linking here, but I can also link back [here](#places-3-other-example).
+
+### Sept
+
+- https://charuaggarwal.net/text-content.pdf
+- https://core.ac.uk/download/pdf/14343534.pdf
+- https://dawn.cs.stanford.edu/2019/10/10/noneuclidean/
+- https://www.geeksforgeeks.org/text-mining-in-data-mining/
+- 
+
 
 
 
