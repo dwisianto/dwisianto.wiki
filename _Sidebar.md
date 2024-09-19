@@ -42,3 +42,9 @@ TinkerPopInstallation =
   - [map](r-_-map) - [string](r-_-string)
   - [kq](r-_-kq)
   - [opt](r-_-opt) - [cvx](r-_-cvx) - [cvx_non](r-_-cvx-non)
+
+
+
+- Edit Distance
+- https://labuladong.gitbook.io/algo-en
+- https://aclanthology.org/2022.spnlp-1.6.pdf
