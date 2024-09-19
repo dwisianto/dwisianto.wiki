@@ -49,7 +49,9 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 - https://core.ac.uk/download/pdf/14343534.pdf
 - https://dawn.cs.stanford.edu/2019/10/10/noneuclidean/
 - https://www.geeksforgeeks.org/text-mining-in-data-mining/
-- 
+####
+#### Knowledge Graph
+- https://github.com/LIANGKE23/Awesome-Knowledge-Graph-Reasoning
 
 
 
