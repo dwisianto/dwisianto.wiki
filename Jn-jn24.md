@@ -52,6 +52,8 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 ####
 #### Knowledge Graph
 - https://github.com/LIANGKE23/Awesome-Knowledge-Graph-Reasoning
+- https://github.com/rahulnyk/knowledge_graph
+- https://github.com/rahulnyk/graph_maker
 
 
 
