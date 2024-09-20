@@ -60,6 +60,7 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 
 - https://aclanthology.org/2020.coling-main.84.pdf
 - https://github.com/LIANGKE23/Awesome-Knowledge-Graph-Reasoning
+- https://github.com/polakowo/oscarobber
 
 ### Sentiment Analysis
 - https://www.kaggle.com/code/caractacus/thematic-text-analysis-using-spacy-networkx
@@ -68,4 +69,6 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 
 ### Flask and Jupyter - NBViewer
 - https://github.com/jupyter/nbviewer/tree/main
+
+
 
