@@ -66,5 +66,6 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 - Lexicon-based TextBlob
 - Machine-Learning Base
 
-
+### Flask and Jupyter - NBViewer
+- https://github.com/jupyter/nbviewer/tree/main
 
