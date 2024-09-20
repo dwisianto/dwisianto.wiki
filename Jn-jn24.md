@@ -49,7 +49,7 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 - https://core.ac.uk/download/pdf/14343534.pdf
 - https://dawn.cs.stanford.edu/2019/10/10/noneuclidean/
 - https://www.geeksforgeeks.org/text-mining-in-data-mining/
-####
+#### Semantic Network
 - https://www.rahulnayak.com/about/
 - https://github.com/rahulnyk/knowledge_graph
 - https://github.com/rahulnyk/graph_maker
@@ -57,6 +57,9 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 - https://github.com/LIANGKE23/Awesome-Knowledge-Graph-Reasoning
 - https://github.com/rahulnyk/knowledge_graph
 - https://github.com/rahulnyk/graph_maker
+
+- https://aclanthology.org/2020.coling-main.84.pdf
+- https://github.com/LIANGKE23/Awesome-Knowledge-Graph-Reasoning
 
 
 
