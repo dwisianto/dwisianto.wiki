@@ -50,6 +50,9 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 - https://dawn.cs.stanford.edu/2019/10/10/noneuclidean/
 - https://www.geeksforgeeks.org/text-mining-in-data-mining/
 ####
+- https://www.rahulnayak.com/about/
+- https://github.com/rahulnyk/knowledge_graph
+- https://github.com/rahulnyk/graph_maker
 #### Knowledge Graph
 - https://github.com/LIANGKE23/Awesome-Knowledge-Graph-Reasoning
 - https://github.com/rahulnyk/knowledge_graph
