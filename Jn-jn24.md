@@ -61,7 +61,10 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 - https://aclanthology.org/2020.coling-main.84.pdf
 - https://github.com/LIANGKE23/Awesome-Knowledge-Graph-Reasoning
 
-
+### Sentiment Analysis
+- https://www.kaggle.com/code/caractacus/thematic-text-analysis-using-spacy-networkx
+- Lexicon-based TextBlob
+- Machine-Learning Base
 
 
 
