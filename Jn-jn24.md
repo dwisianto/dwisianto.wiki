@@ -65,13 +65,18 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 
 
 #### Knowledge Graph
-- https://github.com/LIANGKE23/Awesome-Knowledge-Graph-Reasoning
+
 - https://github.com/rahulnyk/knowledge_graph
 - https://github.com/rahulnyk/graph_maker
 
 - https://aclanthology.org/2020.coling-main.84.pdf
 - https://github.com/LIANGKE23/Awesome-Knowledge-Graph-Reasoning
 - https://github.com/polakowo/oscarobber
+- https://github.com/npubird/KnowledgeGraphCourse
+
+### Medical Data
+
+- https://github.com/liuhuanyong/QASystemOnMedicalKG
 
 ### Sentiment Analysis
 
@@ -85,6 +90,7 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 
 ### Flask and Jupyter - NBViewer
 - https://github.com/jupyter/nbviewer/tree/main
+
 
 
 ### 10 October
