@@ -79,6 +79,8 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 - https://github.com/liuhuanyong/QASystemOnMedicalKG
 - https://github.com/jm199504/Financial-Knowledge-Graphs
 - https://github.com/Accenture/AmpliGraph
+- https://github.com/lemonhu/stock-knowledge-graph
+- https://github.com/shaoxiongji/knowledge-graphs
 
 ### Sentiment Analysis
 
