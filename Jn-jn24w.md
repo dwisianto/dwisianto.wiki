@@ -25,5 +25,6 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 #### Representation
 
 - https://caminao.blog/knowledge-management-booklet/the-new-cabalists/
+- [cabalist.pdf](https://github.com/user-attachments/files/17083579/cabalist.pdf)
 - [content](#content)
 
