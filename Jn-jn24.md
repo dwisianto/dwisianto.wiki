@@ -74,9 +74,10 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 - https://github.com/polakowo/oscarobber
 - https://github.com/npubird/KnowledgeGraphCourse
 
-### Medical Data
+### Domain Specific Knowledge Graph
 
 - https://github.com/liuhuanyong/QASystemOnMedicalKG
+- https://github.com/jm199504/Financial-Knowledge-Graphs
 
 ### Sentiment Analysis
 
