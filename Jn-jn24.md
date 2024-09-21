@@ -1,3 +1,5 @@
+- Journal
+- Journey - [Sept](#9-september)
 - gunicorn
 - https://stackoverflow.com/questions/70396641/how-to-run-gunicorn-inside-python-not-as-a-command-line
 - ldap
@@ -43,16 +45,25 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 
 Place one has the fun times of linking here, but I can also link back [here](#places-3-other-example).
 
-### Sept
+
+### 9 September
 
 - https://charuaggarwal.net/text-content.pdf
 - https://core.ac.uk/download/pdf/14343534.pdf
 - https://dawn.cs.stanford.edu/2019/10/10/noneuclidean/
 - https://www.geeksforgeeks.org/text-mining-in-data-mining/
+
+#### Graph
+
+- Chain Of Thought
+- Graph Reasoning vs Graph Retrieval - 
+
 #### Semantic Network
 - https://www.rahulnayak.com/about/
 - https://github.com/rahulnyk/knowledge_graph
 - https://github.com/rahulnyk/graph_maker
+
+
 #### Knowledge Graph
 - https://github.com/LIANGKE23/Awesome-Knowledge-Graph-Reasoning
 - https://github.com/rahulnyk/knowledge_graph
@@ -75,4 +86,5 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 - https://github.com/jupyter/nbviewer/tree/main
 
 
+### 10 October
 
