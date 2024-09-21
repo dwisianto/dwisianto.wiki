@@ -16,8 +16,19 @@
 
 #### Graph Reasoning vs Graph Retrieval
 
-- Graph in Information Retrieval before LLM
-- 
+- Should we do graph Reasoning instead of Graph Retrieval
+```
+However, a Graph Reasoning framework may have a more abstract schema, around pages, documents, and SOPs, instead of a graph of concepts, entities, etc. A Graph Retrieval framework is more likely to have a 
+graph of your concepts and entities, since it requires a structured search of your underlying information.
+```
+- [RAG_Retrieval_Reasoning.pdf](https://github.com/user-attachments/files/17083757/RAG_Retrieval_Reasoning.pdf)
+
+
+#### Graph in Information Retrieval before LLM
+
+- How do ppl use graph before LLM?
+- Question Answering (IBM-Jeopardy)
+
 
 #### Representation
 
