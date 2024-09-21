@@ -6,7 +6,6 @@
 - [Sept](#september)
 
 
-
 ### September
 
 #### Graph Retrieval Augmented Generation
