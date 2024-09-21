@@ -1,8 +1,17 @@
 
 # Content
 
+- 
 - [September](# september)
 - [October](# october)
+
+# Anaconda
+
+- acd_hook
+
+```
+acd_hook="$($(which conda) 'shell.bash' 'hook')"
+```
 
 # September
 
