@@ -78,6 +78,7 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 - If you are looking for the most accurate sentiment analysis results, then BERT is the best choice. However, if you are working with a large dataset or you need to perform sentiment analysis in real time, then spaCy is a better choice. If you are a beginner or non-expert, then TextBlob is a good choice. If you need a library that is efficient and easy to use, then NLTK is a good choice.
 - https://realpython.com/python-nltk-sentiment-analysis/#extracting-concordance-and-collocations
 
+- https://github.com/polakowo/oscarobber
 - https://www.kaggle.com/code/caractacus/thematic-text-analysis-using-spacy-networkx
 - Lexicon-based TextBlob
 - Machine-Learning Base
