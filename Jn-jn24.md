@@ -97,7 +97,11 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 ### Flask and Jupyter - NBViewer
 - https://github.com/jupyter/nbviewer/tree/main
 
+#### java parser
+- https://pubs.acs.org/doi/10.1021/acs.jcim.1c01198
 
 
 ### 10 October
+
+
 
