@@ -61,22 +61,19 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 - Graph Reasoning vs Graph Retrieval - 
 
 #### Semantic Network
+
 - https://www.rahulnayak.com/about/
 - https://github.com/rahulnyk/knowledge_graph
 - https://github.com/rahulnyk/graph_maker
 
-
 #### Knowledge Graph
-
-- https://github.com/rahulnyk/knowledge_graph
-- https://github.com/rahulnyk/graph_maker
 
 - https://aclanthology.org/2020.coling-main.84.pdf
 - https://github.com/LIANGKE23/Awesome-Knowledge-Graph-Reasoning
 - https://github.com/polakowo/oscarobber
 - https://github.com/npubird/KnowledgeGraphCourse
 
-### Domain Specific Knowledge Graph
+#### Domain Specific Knowledge Graph
 
 - https://github.com/liuhuanyong/QASystemOnMedicalKG
 - https://github.com/jm199504/Financial-Knowledge-Graphs
@@ -84,12 +81,11 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 - https://github.com/lemonhu/stock-knowledge-graph
 - https://github.com/shaoxiongji/knowledge-graphs
 
-### Sentiment Analysis
+#### Sentiment Analysis
 
 - If you are looking for the most accurate sentiment analysis results, then BERT is the best choice. However, if you are working with a large dataset or you need to perform sentiment analysis in real time, then spaCy is a better choice. If you are a beginner or non-expert, then TextBlob is a good choice. If you need a library that is efficient and easy to use, then NLTK is a good choice.
 - https://realpython.com/python-nltk-sentiment-analysis/#extracting-concordance-and-collocations
 
-- https://github.com/polakowo/oscarobber
 - https://www.kaggle.com/code/caractacus/thematic-text-analysis-using-spacy-networkx
 - Lexicon-based TextBlob
 - Machine-Learning Base
