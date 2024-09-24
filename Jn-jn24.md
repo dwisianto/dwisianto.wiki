@@ -3,6 +3,8 @@
 - Judgment - [Hear_the_Wind_Sing](https://en.wikipedia.org/wiki/Hear_the_Wind_Sing) - [audio](https://www.youtube.com/watch?v=okUvOGXsOx0)
 
 - https://www.producthunt.com/
+- https://github.com/lazyFrogLOL/llmdocparser
+
 
 - gunicorn
 - https://stackoverflow.com/questions/70396641/how-to-run-gunicorn-inside-python-not-as-a-command-line
