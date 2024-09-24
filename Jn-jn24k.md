@@ -13,6 +13,11 @@
 acd_hook="$($(which conda) 'shell.bash' 'hook')"
 ```
 
+# Git
+
+- git bare
+- 
+
 # September
 
 ### Sentiment Analysis
