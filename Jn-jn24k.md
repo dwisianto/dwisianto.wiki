@@ -17,6 +17,10 @@ acd_hook="$($(which conda) 'shell.bash' 'hook')"
 
 - git bare
 - https://stackoverflow.com/questions/3959924/whats-the-difference-between-git-clone-mirror-and-git-clone-bare
+```
+git clone --mirror URL
+git remote set-url --push origin NEWURL 
+```
 
 # September
 
