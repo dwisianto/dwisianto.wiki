@@ -101,6 +101,10 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 - https://pubs.acs.org/doi/10.1021/acs.jcim.1c01198
 - https://grobid.readthedocs.io/en/latest/
 
+##### LLM Hallucination
+
+- https://www.lamini.ai/blog/lamini-memory-tuning
+
 ### 10 October
 
 
