@@ -99,9 +99,9 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 
 #### java parser
 
-
 - https://pubs.acs.org/doi/10.1021/acs.jcim.1c01198
 - https://grobid.readthedocs.io/en/latest/
+- https://github.com/unclecode/crawl4ai
 
 ##### LLM Hallucination
 
