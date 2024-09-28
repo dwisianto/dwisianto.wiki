@@ -59,6 +59,11 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 - https://dawn.cs.stanford.edu/2019/10/10/noneuclidean/
 - https://www.geeksforgeeks.org/text-mining-in-data-mining/
 
+
+#### WebScrapper
+
+- https://github.com/lorien/awesome-web-scraping/blob/master/python.md
+
 #### Graph
 
 - Chain Of Thought
