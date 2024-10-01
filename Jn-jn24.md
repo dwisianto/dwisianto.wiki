@@ -119,6 +119,7 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 
 - https://github.com/lolipopshock
 - https://github.com/lazyFrogLOL/llmdocparser
+- https://facebookresearch.github.io/nougat/
 - https://www.datalab.to
 - https://rmanluo.github.io/
 - https://github.com/zahta/graph_ml
