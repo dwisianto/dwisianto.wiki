@@ -130,4 +130,9 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 - https://github.com/zahta/graph_ml
 - https://github.com/stellargraph/
 
+##### LLM
+
+- https://www.liquid.ai/about
+- 
+
 
