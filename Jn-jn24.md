@@ -117,6 +117,7 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 
 #### PDF 
 
+- https://www.youtube.com/watch?v=puOKTFXRyr4
 - https://github.com/lazyFrogLOL/llmdocparser
 - https://github.com/lolipopshock
 - https://github.com/allenai/pawls
