@@ -133,6 +133,7 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 ##### LLM
 
 - https://www.liquid.ai/about
+- https://www.getroe.ai/
 - 
 
 
