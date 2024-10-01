@@ -2,8 +2,6 @@
 - Journey - [Sept](#9-september)
 - Judgment - [Hear_the_Wind_Sing](https://en.wikipedia.org/wiki/Hear_the_Wind_Sing) - [audio](https://www.youtube.com/watch?v=okUvOGXsOx0)
 
-- https://www.producthunt.com/
-- https://github.com/lazyFrogLOL/llmdocparser
 
 
 - gunicorn
@@ -124,6 +122,8 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 - https://facebookresearch.github.io/nougat/
 - https://www.datalab.to
 - https://rmanluo.github.io/
+
+- https://www.producthunt.com/
 
 
 #### OCR
