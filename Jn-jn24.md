@@ -125,6 +125,12 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 - https://www.datalab.to
 - https://rmanluo.github.io/
 
+
+#### OCR
+
+- https://github.com/ocrmypdf
+-
+
 #### Graph
 
 - https://github.com/zahta/graph_ml
