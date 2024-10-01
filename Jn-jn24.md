@@ -115,6 +115,10 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 
 #### PDF 
 
+
+
+Parsing PDFs is very non-trivial process. Google and Amazon parses are largely based on OCRing. There are some advanced state-of-the-art NN-based OCR approaches but they are not very stable, but a stable industry standard is Tesseract, and nice all-in-one open source tools that brings a ton of tools together is https://github.com/axa-group/Parsr 
+
 - https://www.youtube.com/watch?v=puOKTFXRyr4
 - https://github.com/lazyFrogLOL/llmdocparser
 - https://github.com/lolipopshock
@@ -124,7 +128,6 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 - https://rmanluo.github.io/
 
 - https://www.producthunt.com/
-
 
 #### OCR
 
