@@ -117,8 +117,9 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 
 #### PDF 
 
-- https://github.com/lolipopshock
 - https://github.com/lazyFrogLOL/llmdocparser
+- https://github.com/lolipopshock
+- https://github.com/allenai/pawls
 - https://facebookresearch.github.io/nougat/
 - https://www.datalab.to
 - https://rmanluo.github.io/
