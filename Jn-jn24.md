@@ -124,5 +124,10 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 - https://facebookresearch.github.io/nougat/
 - https://www.datalab.to
 - https://rmanluo.github.io/
+
+#### Graph
+
 - https://github.com/zahta/graph_ml
+- https://github.com/stellargraph/
+
 
