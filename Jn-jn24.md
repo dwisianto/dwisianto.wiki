@@ -117,6 +117,7 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 
 #### PDF 
 
+- https://github.com/lazyFrogLOL/llmdocparser
 - https://www.datalab.to
 - https://rmanluo.github.io/
 - https://github.com/zahta/graph_ml
