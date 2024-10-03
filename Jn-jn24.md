@@ -113,6 +113,12 @@ Place one has the fun times of linking here, but I can also link back [here](#pl
 ### 10 October
 
 
+#### Grobid
+
+- https://komax.github.io/blog/text/python/xml/parsing_tei_xml_python/
+- https://gitlab.com/internetarchive/grobid_tei_xml
+- https://komax.github.io/blog/text/mining/grobid/
+
 #### PDF 
 
 
