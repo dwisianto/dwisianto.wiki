@@ -4,7 +4,9 @@
 
 - pymupdf
   - https://github.com/pymupdf/PyMuPDF/discussions/2114
+  - 
 - gensim
+  - https://radimrehurek.com/gensim/auto_examples/index.html#documentation
 
 ### Practical Solution
 
