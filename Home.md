@@ -1,8 +1,10 @@
 ## Welcome to the dwisianto wiki!
 
-### Fundamental 
+### Conversion
 
-Discrete Mathematics
+- pymupdf
+  - https://github.com/pymupdf/PyMuPDF/discussions/2114
+- gensim
 
 ### Practical Solution
 
