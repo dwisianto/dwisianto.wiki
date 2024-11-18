@@ -2,6 +2,8 @@
 
 ### Conversion
 
+= VSCode
+  - https://stackoverflow.com/questions/42796887/switch-focus-between-editor-and-integrated-terminal
 - pymupdf
   - https://github.com/pymupdf/PyMuPDF/discussions/2114
   - 
