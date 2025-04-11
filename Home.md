@@ -1,5 +1,7 @@
 ## Welcome to the dwisianto wiki!
 
+[d25](https://github.com/dwisianto/d25ocean/wiki)
+
 ### Conversion
 
 = VSCode
